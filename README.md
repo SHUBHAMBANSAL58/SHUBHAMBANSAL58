@@ -1,48 +1,96 @@
 <div align="center">
-  <a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-banner.svg" width="100%" alt="Shubham Bansal — Orbital Engineering Profile"/></a>
+  <a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/">
+    <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-banner.svg" width="100%" alt="Shubham Bansal — Full-Stack Development and Applied AI"/>
+  </a>
   <br/>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2600&pause=900&color=C7F464&center=true&vCenter=true&width=900&height=38&lines=FULL-STACK+DEVELOPMENT;APPLIED+AI+%26+PRODUCT+ENGINEERING;LEARN.+BUILD.+SHIP.+IMPROVE." alt="Developer focus"/>
-  <p><strong>Computer Science student · Full-stack development · Applied AI</strong></p>
-  <p>Ghaziabad, India · B.Tech in Computer Science</p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=C7F464&center=true&vCenter=true&width=850&height=42&lines=Hi+there%2C+I%27m+Shubham+Bansal+%F0%9F%91%8B;Computer+Science+Student;Full-Stack+Development+%7C+Applied+AI;Learn+%7C+Build+%7C+Improve" alt="Typing introduction"/>
+  <p><strong>Computer Science Student · Full-Stack Development · Applied AI</strong></p>
+  <p>Ghaziabad, India · B.Tech in Computer Science · IMS Engineering College</p>
   <p>
     <a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/">Portfolio ↗</a>
     &nbsp;·&nbsp;
     <a href="https://www.linkedin.com/in/shubham-bansal-600099424">LinkedIn ↗</a>
     &nbsp;·&nbsp;
-    <a href="https://github.com/SHUBHAMBANSAL58?tab=repositories">All repositories ↗</a>
+    <a href="https://github.com/SHUBHAMBANSAL58?tab=repositories">All Repositories ↗</a>
   </p>
   <p>
-    <img src="https://komarev.com/ghpvc/?username=SHUBHAMBANSAL58&label=PROFILE+VIEWS&color=C7F464&style=flat-square" alt="Profile views"/>
-    <a href="https://github.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/actions/workflows/repository-auto-sync.yml"><img src="https://img.shields.io/github/actions/workflow/status/SHUBHAMBANSAL58/SHUBHAMBANSAL58/repository-auto-sync.yml?label=REPOSITORY%20SYNC&style=flat-square" alt="Repository sync status"/></a>
-    <a href="https://github.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/actions/workflows/profile-quality-gate.yml"><img src="https://img.shields.io/github/actions/workflow/status/SHUBHAMBANSAL58/SHUBHAMBANSAL58/profile-quality-gate.yml?label=QUALITY%20GATE&style=flat-square" alt="Profile quality gate status"/></a>
+    <img src="https://komarev.com/ghpvc/?username=SHUBHAMBANSAL58&label=PROFILE%20VIEWS&color=C7F464&style=for-the-badge" alt="Profile views"/>
+    <a href="https://github.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/actions/workflows/repository-auto-sync.yml"><img src="https://img.shields.io/github/actions/workflow/status/SHUBHAMBANSAL58/SHUBHAMBANSAL58/repository-auto-sync.yml?label=REPOSITORY%20SYNC&style=for-the-badge" alt="Repository sync status"/></a>
+    <a href="https://github.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/actions/workflows/profile-quality-gate.yml"><img src="https://img.shields.io/github/actions/workflow/status/SHUBHAMBANSAL58/SHUBHAMBANSAL58/profile-quality-gate.yml?label=PROFILE%20QUALITY&style=for-the-badge" alt="Profile quality status"/></a>
+    <a href="https://github.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/actions/workflows/profile-stats.yml"><img src="https://img.shields.io/github/actions/workflow/status/SHUBHAMBANSAL58/SHUBHAMBANSAL58/profile-stats.yml?label=LIVE%20STATS&style=for-the-badge" alt="Profile statistics workflow status"/></a>
   </p>
 </div>
 
-<p align="center">
-  <a href="#about">About</a> &nbsp;·&nbsp;
-  <a href="#projects">Project Atlas</a> &nbsp;·&nbsp;
-  <a href="#stack">Stack</a> &nbsp;·&nbsp;
-  <a href="#engineering">Engineering</a> &nbsp;·&nbsp;
-  <a href="#intelligence">Live Intelligence</a> &nbsp;·&nbsp;
-  <a href="#connect">Connect</a>
-</p>
+---
+
+## 🧑‍💻 About Me
+
+- 🎓 Pursuing **B.Tech in Computer Science** at **IMS Engineering College**, Ghaziabad.
+- 💻 Interested in **full-stack development**, practical software engineering and applied AI.
+- 🚀 Building product-focused projects that combine useful features, thoughtful interfaces and intelligent workflows.
+- 🌱 Currently strengthening **C++**, **Data Structures & Algorithms**, and core computer science fundamentals.
+- 🤝 Interested in learning with other developers, meaningful collaboration and open-source contributions.
 
 ---
 
-## About <a id="about"></a>
-
-I enjoy turning ideas into useful digital products — combining thoughtful interfaces, full-stack workflows and practical AI-powered features.
-
-My current focus is strengthening engineering fundamentals, learning C++ and DSA, and growing across frontend, backend and applied AI.
-
----
-
-## Project Atlas <a id="projects"></a>
+## 🌐 Connect With Me
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/project-radar.svg" width="100%" alt="Automatically generated project atlas with public builds, deployment states, languages and stars"/>
+  <a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/shubham-bansal-600099424"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/SHUBHAMBANSAL58"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+</div>
+
+---
+
+## 🛠️ Tech Stack
+
+### 💻 Languages & Foundations
+<p align="left">
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+</p>
+
+### ⚛️ Frontend & Interactive UI
+<p align="left">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+  <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js"/>
+</p>
+
+### 🔧 Backend & Data
+<p align="left">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase"/>
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
+</p>
+
+### 🧰 Tools & Platforms
+<p align="left">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code"/>
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
+  <img src="https://img.shields.io/badge/Google_AI_Studio-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google AI Studio"/>
+</p>
+
+<p align="center"><sub>Technologies explored and used across projects. Proficiency varies, and the stack continues to grow through hands-on learning.</sub></p>
+
+---
+
+## 🚀 Featured Projects
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/project-radar.svg" width="100%" alt="Automatically generated project radar with repository and deployment metadata"/>
   <br/><br/>
-  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/project-constellation.svg" width="100%" alt="Automatically generated visual gallery of the latest public projects, their stack and deployment status"/>
+  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/project-constellation.svg" width="100%" alt="Visual gallery of public projects, technology stacks and deployment states"/>
 </div>
 
 <!-- AUTO_REPOSITORIES_START -->
@@ -65,109 +113,32 @@ My current focus is strengthening engineering fundamentals, learning C++ and DSA
 
 <!-- AUTO_REPOSITORIES_END -->
 
----
-
-## Technology Stack <a id="stack"></a>
-
-<div align="center">
-
-**LANGUAGES & WEB FOUNDATIONS**  
-<img src="https://skillicons.dev/icons?i=cpp,python,js,ts,html,css&theme=dark" alt="C++, Python, JavaScript, TypeScript, HTML and CSS"/>
-
-**FRONTEND & INTERACTIVE UI**  
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,threejs,figma&theme=dark" alt="React, Vite, Tailwind CSS, Three.js and Figma"/>
-
-**BACKEND, DATA & DEVELOPER TOOLS**  
-<img src="https://skillicons.dev/icons?i=nodejs,express,firebase,sqlite,postgres,git,github,githubactions,vercel,vscode&theme=dark" alt="Node.js, Express, Firebase, SQLite, PostgreSQL, Git, GitHub, GitHub Actions, Vercel and VS Code"/>
-
-</div>
-
-<p align="center"><sub>Technologies used across projects and current learning; proficiency varies by tool.</sub></p>
+<p align="center"><sub><strong>Auto-updating repository showcase</strong> · New public, non-fork repositories are discovered automatically every hour. Deployment links are detected from repository metadata or project documentation; previews are labelled separately and links are not uptime-monitored.</sub></p>
 
 ---
 
-## Engineering Focus <a id="engineering"></a>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/engineering-orbit.svg" width="100%" alt="Engineering orbit across product UX, full-stack systems, applied AI and core systems"/>
-</div>
-
-
-<table>
-  <tr>
-    <td width="50%" valign="top"><strong>01 / PRODUCT EXPERIENCE</strong><br/><sub>Responsive interfaces, usability, visual hierarchy and interaction design.</sub></td>
-    <td width="50%" valign="top"><strong>02 / FULL-STACK SYSTEMS</strong><br/><sub>Frontend applications, APIs, backend workflows and data persistence.</sub></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><strong>03 / APPLIED AI</strong><br/><sub>Useful model integrations and AI-assisted product workflows.</sub></td>
-    <td width="50%" valign="top"><strong>04 / CORE COMPUTER SCIENCE</strong><br/><sub>C++, data structures, algorithms and core CS foundations.</sub></td>
-  </tr>
-</table>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/engineering-terminal.svg" width="100%" alt="Engineering terminal with current learning focus"/>
-  <br/>
-  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/build-pipeline.svg" width="100%" alt="Discover, architect, design, build and verify product workflow"/>
-
-### The Profile Automation Engine
-
-This profile is maintained as a small engineering system—not a manually curated list.
-
-| Pipeline stage | Automated responsibility |
-|---|---|
-| **DISCOVER** | Find every public, owned, non-fork repository across paginated GitHub results. |
-| **RESOLVE** | Detect configured homepages, GitHub Pages, deployment links and clearly labelled browser previews. |
-| **ENRICH** | Collect project descriptions, primary language, stars and last-push metadata. |
-| **GENERATE** | Rebuild the project directory and deployment radar from repository data. |
-| **VERIFY** | Run regression tests, validate README anchors and links, check local assets and parse every SVG. |
-| **PUBLISH** | Commit only when generated content changes; rebuild against the latest branch if another update lands first. |
-
-<div align="center">
-  <a href="https://github.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/actions/workflows/repository-auto-sync.yml"><img src="https://img.shields.io/github/actions/workflow/status/SHUBHAMBANSAL58/SHUBHAMBANSAL58/repository-auto-sync.yml?label=REPOSITORY%20ENGINE&style=for-the-badge" alt="Repository automation workflow"/></a>
-  <a href="https://github.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/actions/workflows/profile-quality-gate.yml"><img src="https://img.shields.io/github/actions/workflow/status/SHUBHAMBANSAL58/SHUBHAMBANSAL58/profile-quality-gate.yml?label=PROFILE%20QA&style=for-the-badge" alt="Profile quality workflow"/></a>
-  <a href="https://github.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/actions/workflows/profile-stats.yml"><img src="https://img.shields.io/github/actions/workflow/status/SHUBHAMBANSAL58/SHUBHAMBANSAL58/profile-stats.yml?label=TELEMETRY&style=for-the-badge" alt="Profile telemetry workflow"/></a>
-</div>
-
-<details>
-  <summary><strong>Automation contract & update cadence</strong></summary>
-  <br/>
-  - Repository discovery runs hourly and can also be triggered manually from GitHub Actions.
-  - Profile statistics, language distribution, public activity and contribution visuals refresh daily.
-  - New public repositories are added without editing this README.
-  - A project is labelled **LIVE** only when a deployment URL is discovered; a browser preview is labelled separately.
-  - Private repositories and forks are intentionally excluded.
-  - Deployment links are discovered, not continuously uptime-monitored.
-</details>
-
-
-</div>
-
-<details>
-  <summary><strong>Current learning roadmap</strong></summary>
-  <br/>
-  - C++ and DSA: problem-solving, data structures and algorithms.  
-  - Core CS: OOP, operating systems, DBMS and computer networks.  
-  - Full-stack: API design, authentication, data modelling, testing and deployment.  
-  - Applied AI: grounded model integration and reliable product workflows.  
-  - Creative engineering: motion, Three.js and data visualization.
-</details>
-
----
-
-## GitHub Intelligence <a id="intelligence"></a>
+## 📊 GitHub Stats
 
 <div align="center">
   <table>
     <tr>
-      <td width="50%" valign="top"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-stats.svg" width="100%" alt="Live public GitHub repository statistics"/></td>
+      <td width="50%" valign="top"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-stats.svg" width="100%" alt="Public GitHub profile statistics"/></td>
       <td width="50%" valign="top"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/language-landscape.svg" width="100%" alt="Programming language distribution across public repositories"/></td>
     </tr>
   </table>
   <br/>
-  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/activity-heatmap.svg" width="100%" alt="90-day public activity heatmap and recent event timeline"/>
+  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/activity-heatmap.svg" width="100%" alt="Recent public GitHub activity heatmap"/>
 </div>
 
-### Contribution Matrix
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=SHUBHAMBANSAL58&theme=dark&hide_border=true&ring=C7F464&fire=FF835C&currStreakLabel=C7F464" width="90%" alt="GitHub contribution streak"/>
+  <br/><br/>
+  <img src="https://github-profile-trophy.vercel.app/?username=SHUBHAMBANSAL58&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" width="100%" alt="GitHub achievement trophies"/>
+</div>
+
+---
+
+## 🐍 Contribution Activity
 
 <div align="center">
   <picture>
@@ -178,38 +149,19 @@ This profile is maintained as a small engineering system—not a manually curate
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-3d-contrib/github-contribution-grid-snake-dark.svg"/>
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-3d-contrib/github-contribution-grid-snake.svg"/>
-    <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-3d-contrib/github-contribution-grid-snake.svg" width="100%" alt="Animated contribution snake"/>
+    <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-3d-contrib/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub contribution snake"/>
   </picture>
 </div>
 
-### Contribution Streak & Achievements
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=SHUBHAMBANSAL58&theme=transparent&hide_border=true&ring=C7F464&fire=FF835C&currStreakLabel=C7F464&sideLabels=9AA6B5&dates=8793A3&currStreakNum=F4F5F7&sideNums=F4F5F7" width="90%" alt="GitHub contribution streak"/>
-  <br/><br/>
-  <img src="https://github-profile-trophy.vercel.app/?username=SHUBHAMBANSAL58&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" width="100%" alt="GitHub achievement trophies"/>
-</div>
-
 ---
 
-## Portfolio
+## 🤝 Let's Connect
 
 <div align="center">
-  <a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/portfolio-spotlight.svg" width="100%" alt="Explore the interactive portfolio"/></a>
-</div>
-
----
-
-## Connect <a id="connect"></a>
-
-<div align="center">
-  <a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/">Portfolio ↗</a>
+  <p>Interested in building useful products, learning together and exploring new ideas.</p>
+  <a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/">Explore my portfolio ↗</a>
   &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/shubham-bansal-600099424">LinkedIn ↗</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/SHUBHAMBANSAL58">GitHub ↗</a>
-  <br/><br/>
-  <sub>Stay curious. Build useful things. Keep improving.</sub>
+  <a href="https://www.linkedin.com/in/shubham-bansal-600099424">Connect on LinkedIn ↗</a>
   <br/><br/>
   <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-footer.svg" width="100%" alt="Stay curious. Ship the work."/>
 </div>
