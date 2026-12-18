@@ -137,7 +137,12 @@ def main() -> int:
         "profile-banner.svg",
         "profile-stats.svg",
         "language-landscape.svg",
+        "project-radar.svg",
+        "activity-heatmap.svg",
         "profile-3d-contrib/profile-night-green.svg",
+        "profile-3d-contrib/profile-green.svg",
+        "profile-3d-contrib/github-contribution-grid-snake.svg",
+        "profile-3d-contrib/github-contribution-grid-snake-dark.svg",
     )
     for relative in required_visuals:
         if not (ROOT / relative).is_file():
@@ -145,10 +150,17 @@ def main() -> int:
 
     if "profile-night-rainbow.svg" in readme:
         errors.append("README still references the retired rainbow contribution theme.")
-    if "project-radar.svg" in readme or "project-constellation.svg" in readme:
-        errors.append("README still contains redundant project overview graphics.")
-    if "activity-heatmap.svg" in readme or "github-contribution-grid-snake" in readme:
-        errors.append("README still contains extra activity widgets that clutter the page.")
+    if "project-constellation.svg" in readme:
+        errors.append("README still embeds a duplicate project gallery alongside the project table.")
+    if readme.count("<img ") > 18:
+        errors.append("README exceeds the 18-image visual-density budget.")
+
+    light_snake = ROOT / "profile-3d-contrib/github-contribution-grid-snake.svg"
+    dark_snake = ROOT / "profile-3d-contrib/github-contribution-grid-snake-dark.svg"
+    if light_snake.is_file() and "#C7F464" not in light_snake.read_text(encoding="utf-8"):
+        errors.append("Light contribution snake is missing the Orbital lime accent.")
+    if dark_snake.is_file() and "#73E3FF" not in dark_snake.read_text(encoding="utf-8"):
+        errors.append("Dark contribution snake is missing the Orbital cyan accent.")
     for svg_path in ROOT.rglob("*.svg"):
         try:
             ET.parse(svg_path)
