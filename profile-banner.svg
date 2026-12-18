@@ -1,9 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560" role="img" aria-labelledby="title desc">
-<title id="title">Shubham Bansal — Build beyond the obvious</title><desc id="desc">Editorial dark engineering identity with glowing orange orbital geometry and a technical grid.</desc>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080B10"/><stop offset=".58" stop-color="#111923"/><stop offset="1" stop-color="#090D12"/></linearGradient><linearGradient id="hot"><stop stop-color="#FF6B35"/><stop offset=".55" stop-color="#FFB15C"/><stop offset="1" stop-color="#F4E6C8"/></linearGradient><pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#B6C4D1" stroke-opacity=".08"/></pattern><filter id="glow"><feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><filter id="soft"><feGaussianBlur stdDeviation="38"/></filter></defs>
-<rect width="1600" height="560" rx="26" fill="url(#bg)"/><rect width="1600" height="560" rx="26" fill="url(#grid)"/><ellipse cx="1260" cy="270" rx="260" ry="210" fill="#FF6B35" opacity=".12" filter="url(#soft)"/><path d="M0 460H1600" stroke="#FF8B4D" stroke-opacity=".28"/>
-<g fill="none" stroke="#FF9257"><circle cx="1240" cy="255" r="190" stroke-opacity=".55"/><circle cx="1240" cy="255" r="148" stroke-opacity=".4" stroke-dasharray="4 10"/><ellipse cx="1240" cy="255" rx="240" ry="90" transform="rotate(-32 1240 255)" stroke-opacity=".7" stroke-width="2"/><ellipse cx="1240" cy="255" rx="240" ry="90" transform="rotate(58 1240 255)" stroke-opacity=".45"/></g>
-<g filter="url(#glow)"><path d="M1240 118 1360 187 1360 325 1240 394 1120 325 1120 187Z" fill="#101923" stroke="#FF9257" stroke-width="2"/><path d="M1240 118 1240 255 1360 325M1240 255 1120 325M1240 255 1360 187M1240 255 1120 187" stroke="#FF9A5D" stroke-opacity=".8"/><path d="M1240 118 1360 187 1240 255 1120 187Z" fill="#FF743D" fill-opacity=".16"/><circle cx="1240" cy="255" r="7" fill="#FFE1B5"/></g>
-<circle cx="1010" cy="194" r="5" fill="#FF9A5D"><animate attributeName="opacity" values=".2;1;.2" dur="2.2s" repeatCount="indefinite"/></circle><circle cx="1437" cy="335" r="4" fill="#FFE1B5"><animate attributeName="opacity" values="1;.25;1" dur="1.7s" repeatCount="indefinite"/></circle>
-<g font-family="Arial,Helvetica,sans-serif"><text x="88" y="82" fill="#FF9B63" font-size="16" letter-spacing="5" font-weight="700">INDEPENDENT BUILDER / INDIA</text><text x="82" y="218" fill="#F3F5F7" font-size="100" font-weight="800" letter-spacing="-5">SHUBHAM</text><text x="82" y="320" fill="#F3F5F7" font-size="100" font-weight="800" letter-spacing="-5">BANSAL<tspan fill="#FF8B4D">.</tspan></text><text x="90" y="374" fill="#B9C3CE" font-size="23" letter-spacing="2">SOFTWARE × AI × CREATIVE TECHNOLOGY</text><rect x="90" y="420" width="250" height="42" rx="5" fill="#FF874B"/><text x="110" y="447" fill="#11151B" font-size="14" font-weight="800" letter-spacing="2">BUILD BEYOND ORDINARY ↗</text><text x="90" y="510" fill="#73808D" font-size="13" letter-spacing="3">CSE STUDENT / FULL-STACK EXPLORER / ALWAYS ITERATING</text><text x="1510" y="520" fill="#65717D" font-size="12" text-anchor="end" letter-spacing="3">SB — 001 / 2026</text></g></svg>
+<title id="title">Shubham Bansal — Engineer the extraordinary</title><desc id="desc">A cinematic midnight interface with electric cyan, ultraviolet and acid-lime light, an animated geometric core and engineering identity.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070A14"/><stop offset=".52" stop-color="#10172B"/><stop offset="1" stop-color="#080D17"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#54F6FF"/><stop offset=".48" stop-color="#A68BFF"/><stop offset="1" stop-color="#C8FF55"/></linearGradient>
+ <radialGradient id="aura"><stop stop-color="#6A5CFF" stop-opacity=".42"/><stop offset="1" stop-color="#6A5CFF" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#B6C8E8" stroke-opacity=".075"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="10" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="blur"><feGaussianBlur stdDeviation="44"/></filter>
+</defs>
+<rect width="1600" height="560" rx="28" fill="url(#bg)"/><rect width="1600" height="560" rx="28" fill="url(#grid)"/>
+<ellipse cx="1250" cy="265" rx="340" ry="270" fill="url(#aura)" filter="url(#blur)"/>
+<path d="M0 478H1600" stroke="url(#edge)" stroke-opacity=".45"/><path d="M930 0V560M0 90H1600" stroke="#A5B6D2" stroke-opacity=".09" stroke-dasharray="3 10"/>
+<g fill="none" stroke="url(#edge)" stroke-width="1.6">
+ <ellipse cx="1240" cy="266" rx="258" ry="92" transform="rotate(-28 1240 266)" opacity=".8"/>
+ <ellipse cx="1240" cy="266" rx="258" ry="92" transform="rotate(48 1240 266)" opacity=".55"/>
+ <circle cx="1240" cy="266" r="194" stroke-dasharray="2 11" opacity=".6"><animateTransform attributeName="transform" type="rotate" from="0 1240 266" to="360 1240 266" dur="46s" repeatCount="indefinite"/></circle>
+</g>
+<g filter="url(#glow)">
+ <path d="M1240 116 1370 191 1370 341 1240 416 1110 341 1110 191Z" fill="#111A2C" stroke="url(#edge)" stroke-width="2.5"/>
+ <path d="M1240 116V266L1370 341M1240 266 1110 341M1240 266 1370 191M1240 266 1110 191" fill="none" stroke="url(#edge)" stroke-width="2"/>
+ <path d="M1240 116 1370 191 1240 266 1110 191Z" fill="#6A5CFF" fill-opacity=".23"/>
+ <path d="M1240 266 1370 341 1240 416 1110 341Z" fill="#54F6FF" fill-opacity=".08"/>
+ <circle cx="1240" cy="266" r="10" fill="#C8FF55"/>
+</g>
+<g fill="#54F6FF"><circle cx="1010" cy="190" r="4"><animate attributeName="opacity" values=".15;1;.15" dur="2.3s" repeatCount="indefinite"/></circle><circle cx="1480" cy="345" r="5"><animate attributeName="opacity" values="1;.2;1" dur="1.8s" repeatCount="indefinite"/></circle><circle cx="1320" cy="68" r="3"/></g>
+<g font-family="Arial,Helvetica,sans-serif">
+ <text x="88" y="78" fill="#8D9BB5" font-size="15" font-weight="700" letter-spacing="5">INDEPENDENT BUILDER / GHAZIABAD, INDIA</text>
+ <text x="78" y="226" fill="#F4F7FF" font-size="108" font-weight="800" letter-spacing="-6">SHUBHAM</text>
+ <text x="78" y="332" fill="#F4F7FF" font-size="108" font-weight="800" letter-spacing="-6">BANSAL<tspan fill="#C8FF55">.</tspan></text>
+ <text x="88" y="385" fill="#AAB8D1" font-size="22" letter-spacing="3">SOFTWARE  ×  AI  ×  CREATIVE ENGINEERING</text>
+ <rect x="88" y="423" width="278" height="44" rx="7" fill="#C8FF55"/><text x="109" y="451" fill="#09101A" font-size="14" font-weight="800" letter-spacing="2">ENGINEER THE EXTRAORDINARY ↗</text>
+ <text x="88" y="514" fill="#74829B" font-size="13" letter-spacing="3">CSE STUDENT / FULL-STACK EXPLORER / ALWAYS IN BUILD MODE</text>
+ <text x="1510" y="520" fill="#71809A" font-size="12" text-anchor="end" letter-spacing="3">SB — SYSTEM 001 / 2026</text>
+</g></svg>
