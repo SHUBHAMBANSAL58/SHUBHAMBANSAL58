@@ -203,8 +203,9 @@ def detect_screenshot(repo: dict) -> str:
             score += 45
         if "/docs/" in lower or lower.startswith("docs/"):
             score += 15
-        if "/assets/" in lower or lower.startswith("assets/"):
-            score += 8
+        # Do not mistake ordinary product imagery for a screenshot.
+        if score <= 0:
+            continue
         if score <= 0:
             continue
         choices.append((score, len(path), path))
