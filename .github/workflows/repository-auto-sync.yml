@@ -15,7 +15,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: repository-auto-sync
+  group: profile-repository-updates
   cancel-in-progress: false
 
 jobs:
