@@ -179,15 +179,15 @@ def build_activity_svg(events, updated: str) -> str:
         if day > today:
             fill = "#0A1428"
         elif amount == 0:
-            fill = "#18243A"
+            fill = "#13223A"
         elif amount == 1:
-            fill = "#164E63"
+            fill = "#164F51"
         elif amount <= 3:
-            fill = "#0E7490"
+            fill = "#16786D"
         elif amount <= 6:
-            fill = "#0891B2"
+            fill = "#26B99C"
         else:
-            fill = "#B89CFF"
+            fill = "#D1FF70"
         x = grid_x + week * (cell + gap)
         y = grid_y + weekday * (cell + gap)
         title = f"{day.isoformat()}: {amount} public event(s)"
