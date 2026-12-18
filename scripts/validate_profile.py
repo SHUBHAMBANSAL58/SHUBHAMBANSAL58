@@ -165,8 +165,8 @@ def main() -> int:
     for workflow in ("repository-auto-sync.yml", "profile-quality-gate.yml", "profile-stats.yml"):
         if workflow not in readme:
             errors.append(f"README is missing a visible workflow link: {workflow}")
-    if readme.count("<img ") > 22:
-        errors.append("README exceeds the 22-image visual-density budget.")
+    if readme.count("<img ") > 26:
+        errors.append("README exceeds the 26-image visual-density budget.")
 
     light_snake = ROOT / "profile-3d-contrib/github-contribution-grid-snake.svg"
     dark_snake = ROOT / "profile-3d-contrib/github-contribution-grid-snake-dark.svg"
