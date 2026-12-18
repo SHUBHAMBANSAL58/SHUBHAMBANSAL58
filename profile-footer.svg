@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="190" viewBox="0 0 1440 190" role="img" aria-labelledby="title desc">
+<title id="title">Build, learn, ship and repeat</title>
+<desc id="desc">A graphite footer with layered electric-lime and cyan flowing signal waves.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080C10"/><stop offset="1" stop-color="#141A21"/></linearGradient><linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#B6F36C"/><stop offset=".55" stop-color="#55DDE0"/><stop offset="1" stop-color="#A78BFA"/></linearGradient><filter id="blur"><feGaussianBlur stdDeviation="12"/></filter></defs>
+<rect width="1440" height="190" rx="22" fill="url(#bg)"/>
+<path d="M0 78 C170 18 300 145 490 78 S810 20 1000 78 S1280 140 1440 68" fill="none" stroke="url(#line)" stroke-width="2" stroke-opacity=".42"/>
+<path d="M0 100 C180 42 320 162 510 100 S840 42 1030 100 S1290 162 1440 92" fill="none" stroke="url(#line)" stroke-width="1.3" stroke-opacity=".28"/>
+<path d="M0 122 C190 66 340 180 530 122 S860 66 1050 122 S1300 180 1440 116" fill="none" stroke="url(#line)" stroke-width="1" stroke-opacity=".18"/>
+<ellipse cx="1120" cy="80" rx="240" ry="70" fill="#B6F36C" fill-opacity=".14" filter="url(#blur)"/>
+<text x="70" y="158" fill="#F4F7F2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="800" letter-spacing="2">BUILD WITH PURPOSE.</text>
+<text x="1370" y="158" text-anchor="end" fill="#B6F36C" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="800" letter-spacing="3">LEARN / BUILD / SHIP / REPEAT</text>
+<rect x="1" y="1" width="1438" height="188" rx="21" fill="none" stroke="#B6F36C" stroke-opacity=".2"/>
+</svg>
