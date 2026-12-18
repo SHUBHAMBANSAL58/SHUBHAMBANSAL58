@@ -177,6 +177,20 @@ class ShowcaseGenerationTests(unittest.TestCase):
         self.assertNotIn("<img ", generated)
         self.assertNotIn("for-the-badge", generated)
 
+    def test_unchanged_repositories_produce_identical_project_table_output(self):
+        first = sync.build_repository_cards(self.repositories, self.metadata)
+        second = sync.build_repository_cards(self.repositories, self.metadata)
+        self.assertEqual(first, second)
+        self.assertIn("Automatically discovered every hour", first)
+
+    def test_project_overview_svgs_do_not_create_hourly_timestamp_commits(self):
+        first_gallery = sync.build_project_gallery_svg(self.repositories, self.metadata, "2026-12-18 10:00 UTC")
+        second_gallery = sync.build_project_gallery_svg(self.repositories, self.metadata, "2026-12-18 11:00 UTC")
+        first_radar = sync.build_project_radar_svg(self.repositories, self.metadata, "2026-12-18 10:00 UTC")
+        second_radar = sync.build_project_radar_svg(self.repositories, self.metadata, "2026-12-18 11:00 UTC")
+        self.assertEqual(first_gallery, second_gallery)
+        self.assertEqual(first_radar, second_radar)
+
     def test_generated_project_svgs_are_valid_xml(self):
         gallery = sync.build_project_gallery_svg(self.repositories, self.metadata, "2026-12-18 12:00 UTC")
         radar = sync.build_project_radar_svg(self.repositories, self.metadata, "2026-12-18 12:00 UTC")
