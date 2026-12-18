@@ -41,6 +41,8 @@ My current focus is strengthening engineering fundamentals, learning C++ and DSA
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/project-radar.svg" width="100%" alt="Automatically generated project atlas with public builds, deployment states, languages and stars"/>
+  <br/><br/>
+  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/project-constellation.svg" width="100%" alt="Automatically generated visual gallery of the latest public projects, their stack and deployment status"/>
 </div>
 
 <!-- AUTO_REPOSITORIES_START -->
