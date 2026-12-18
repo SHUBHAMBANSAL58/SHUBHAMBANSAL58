@@ -47,5 +47,6 @@ jobs:
             echo "Repository showcase is already up to date."
           else
             git commit -m "chore(profile): auto-sync public repositories and demos"
+            git pull --rebase origin main
             git push
           fi
