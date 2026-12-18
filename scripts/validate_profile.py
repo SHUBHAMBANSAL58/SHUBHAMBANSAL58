@@ -133,6 +133,36 @@ def main() -> int:
             if not (ROOT / asset).is_file():
                 errors.append(f"README references a missing local asset: {asset}")
 
+    required_visuals = (
+        "profile-banner.svg",
+        "profile-footer.svg",
+        "engineering-terminal.svg",
+        "engineering-orbit.svg",
+        "build-pipeline.svg",
+        "portfolio-spotlight.svg",
+        "profile-stats.svg",
+        "language-landscape.svg",
+        "activity-heatmap.svg",
+        "project-constellation.svg",
+        "project-radar.svg",
+        "profile-3d-contrib/profile-night-green.svg",
+        "profile-3d-contrib/profile-green-animate.svg",
+        "profile-3d-contrib/github-contribution-grid-snake.svg",
+        "profile-3d-contrib/github-contribution-grid-snake-dark.svg",
+    )
+    for relative in required_visuals:
+        if not (ROOT / relative).is_file():
+            errors.append(f"Required profile visual is missing: {relative}")
+
+    light_snake = ROOT / "profile-3d-contrib/github-contribution-grid-snake.svg"
+    dark_snake = ROOT / "profile-3d-contrib/github-contribution-grid-snake-dark.svg"
+    if light_snake.is_file() and "#C7F464" not in light_snake.read_text(encoding="utf-8"):
+        errors.append("Light contribution snake is missing the Orbital lime accent.")
+    if dark_snake.is_file() and "#73E3FF" not in dark_snake.read_text(encoding="utf-8"):
+        errors.append("Dark contribution snake is missing the Orbital cyan accent.")
+    if "profile-night-rainbow.svg" in readme:
+        errors.append("README still references the retired rainbow contribution theme.")
+
     for svg_path in ROOT.rglob("*.svg"):
         try:
             ET.parse(svg_path)
