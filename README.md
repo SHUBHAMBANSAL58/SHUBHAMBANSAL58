@@ -75,29 +75,26 @@ A task management project focused on priorities, deadlines, and personal workflo
 
 ## ⌘ Technology landscape
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,nodejs,express,python,cpp,git,github,vercel,vscode&perline=7" alt="Technologies explored" />
-</p>
+| Area | Technologies explored |
+|:--|:--|
+| **Frontend** | HTML · CSS · JavaScript · TypeScript · React · Tailwind CSS |
+| **Backend** | Node.js · Express |
+| **Programming** | Python · C++ |
+| **AI & product work** | Google Gemini · AI-assisted workflows |
+| **Tools** | Git · GitHub · Vercel · VS Code |
+
+**Current focus:** C++ · Data Structures & Algorithms · Computer Science fundamentals
+
+<sub>Technologies listed are tools explored or used across project work; proficiency varies.</sub>
+
+## ◉ GitHub activity
+
+Explore my latest repositories, source code, and contribution activity directly on GitHub:
 
 <p align="center">
-  <sub>Tools and technologies explored or used across project work; proficiency varies. Currently focusing on C++ and DSA.</sub>
-</p>
-
-## ◉ GitHub snapshot
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SHUBHAMBANSAL58&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" height="165" alt="GitHub statistics"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SHUBHAMBANSAL58&layout=compact&hide_border=true&theme=transparent&langs_count=6" height="165" alt="Most used languages"/>
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=SHUBHAMBANSAL58&hide_border=true&theme=transparent" height="165" alt="Contribution streak"/>
-</div>
-
-<p align="center">
-  <a href="https://github.com/SHUBHAMBANSAL58?tab=repositories">Browse code</a> ·
-  <a href="https://github.com/SHUBHAMBANSAL58">View contribution activity</a> ·
-  <a href="https://www.linkedin.com/in/shubham-bansal-600099424">Connect on LinkedIn</a>
+  <a href="https://github.com/SHUBHAMBANSAL58?tab=repositories"><b>EXPLORE ALL REPOSITORIES →</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/SHUBHAMBANSAL58"><b>VIEW GITHUB PROFILE →</b></a>
 </p>
 
 ---
