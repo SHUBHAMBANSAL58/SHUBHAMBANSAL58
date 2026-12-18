@@ -6,8 +6,8 @@ import re
 import sys
 import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
-from pathlib import Path
-from urllib.parse import urlparse
+from pathlib import Path, PurePosixPath
+from urllib.parse import unquote, urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
 README = ROOT / "README.md"
@@ -30,6 +30,8 @@ class ReadmeAuditParser(HTMLParser):
 
     def handle_starttag(self, tag: str, attrs) -> None:
         values = dict(attrs)
+        if tag.lower() == "img" and not str(values.get("alt") or "").strip():
+            self.errors.append(f"Image is missing descriptive alt text: {values.get('src') or '<unknown source>'}")
         identifier = values.get("id")
         if identifier:
             if identifier in self.ids:
@@ -119,8 +121,15 @@ def main() -> int:
             errors.append(f"Unsafe or non-HTTPS external URL: {url}")
         elif url.startswith("https://"):
             parsed = urlparse(url)
-            if not parsed.netloc:
+            if not parsed.netloc or not parsed.hostname:
                 errors.append(f"Malformed external URL: {url}")
+            elif parsed.username or parsed.password:
+                errors.append(f"External URL must not contain embedded credentials: {url}")
+            else:
+                try:
+                    _ = parsed.port
+                except ValueError:
+                    errors.append(f"External URL contains an invalid port: {url}")
         elif url.startswith("#"):
             anchor = url[1:]
             if anchor and anchor not in parser.ids:
@@ -131,10 +140,15 @@ def main() -> int:
     local_assets = []
     for url in parser.sources + parser.hrefs + [u for s in parser.srcsets for u in srcset_urls(s)]:
         if url.startswith(RAW_PREFIX):
-            asset = url[len(RAW_PREFIX):].split("?", 1)[0].split("#", 1)[0]
+            asset = unquote(url[len(RAW_PREFIX):].split("?", 1)[0].split("#", 1)[0])
             local_assets.append(asset)
-            if not (ROOT / asset).is_file():
-                errors.append(f"README references a missing local asset: {asset}")
+            relative_asset = PurePosixPath(asset)
+            if relative_asset.is_absolute() or ".." in relative_asset.parts:
+                errors.append(f"README local asset path escapes the repository: {asset}")
+                continue
+            candidate = ROOT.joinpath(*relative_asset.parts).resolve()
+            if ROOT.resolve() not in candidate.parents or not candidate.is_file():
+                errors.append(f"README references a missing or unsafe local asset: {asset}")
 
     required_visuals = (
         "profile-banner.svg",
