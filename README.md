@@ -1,181 +1,192 @@
 <!--
-  SHUBHAM BANSAL — GITHUB PROFILE
-  Self-hosted SVG visuals; no external statistics widgets or fragile badge services.
+  SHUBHAM BANSAL | SIGNATURE GITHUB PROFILE
+  Visual assets are self-hosted in this repository.
+  GitHub profile READMEs support Markdown and sanitized HTML, not custom JS/React/WebGL runtime.
 -->
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-banner.svg" width="100%" alt="Shubham Bansal — Engineering, AI and Creative Technology" />
+  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-banner.svg" width="100%" alt="Shubham Bansal — Developer Command Deck" />
   <br/><br/>
-  <a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/"><strong>↗ OPEN LIVE PORTFOLIO</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/SHUBHAMBANSAL58?tab=repositories"><strong>EXPLORE REPOSITORIES</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/shubham-bansal-600099424"><strong>CONNECT ON LINKEDIN</strong></a>
+  <a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/"><strong>✦ ENTER MY PORTFOLIO</strong></a>
+  &nbsp;&nbsp;◈&nbsp;&nbsp;
+  <a href="https://github.com/SHUBHAMBANSAL58?tab=repositories"><strong>EXPLORE THE LAB</strong></a>
+  &nbsp;&nbsp;◈&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/shubham-bansal-600099424"><strong>CONNECT</strong></a>
 </div>
 
-<h2 align="center">Turning ideas into thoughtful digital experiences.</h2>
+<h2 align="center">I turn ambitious ideas into things people can actually use.</h2>
 
 <p align="center">
-  B.Tech Computer Science &amp; Engineering student interested in <strong>full-stack development</strong>,
-  <strong>AI-powered products</strong>, <strong>interactive 3D experiences</strong>, and
-  <strong>creative engineering</strong>.
+  <b>Computer Science student</b> · <b>Full-Stack Development</b> · <b>Applied AI</b> · <b>Creative Technology</b>
+</p>
+
+<p align="center">
+  <a href="#-featured-builds">FEATURED BUILDS</a> &nbsp; / &nbsp;
+  <a href="#-technology-universe">TECHNOLOGY</a> &nbsp; / &nbsp;
+  <a href="#-what-drives-the-builds">BUILD PHILOSOPHY</a> &nbsp; / &nbsp;
+  <a href="#-connect--explore">CONNECT</a>
 </p>
 
 ---
 
-## ✦ The portfolio — beyond a static profile
+## ◈ 00 / Portfolio launch
 
 <div align="center">
   <a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/">
-    <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/portfolio-spotlight.svg" width="100%" alt="Open Shubham Bansal's interactive developer portfolio" />
+    <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/portfolio-spotlight.svg" width="100%" alt="Launch the interactive Shubham Bansal portfolio" />
   </a>
 </div>
 
-My portfolio is the main place to explore my work, project stories, and engineering interests.
+My portfolio is the interactive home for my work — not just a list of technologies. It brings together project showcases, engineering case studies, architecture walkthroughs, and an AI-powered portfolio assistant.
 
-**Portfolio experience and documented capabilities:** an interactive Three.js hero environment, dark/light design system, AI portfolio assistant, featured project explorer, responsive preview experiences, case studies, a four-layer architecture explorer, and contact workflows.
+**Explore the documented experience:** Three.js hero visuals · dark/light theme system · AI assistant · project explorer · responsive preview experiences · case studies · four-layer architecture explorer.
 
-<p align="center">
-  <a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/"><strong>VISIT THE LIVE PORTFOLIO →</strong></a>
+<div align="center">
+  <a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/"><strong>OPEN LIVE PORTFOLIO ↗</strong></a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/SHUBHAMBANSAL58/Shubham-Bansal--Portfolio"><strong>VIEW PORTFOLIO SOURCE CODE →</strong></a>
-</p>
+  <a href="https://github.com/SHUBHAMBANSAL58/Shubham-Bansal--Portfolio"><strong>INSPECT THE SOURCE ↗</strong></a>
+</div>
 
 ---
 
-## ◈ About
+## 🚀 01 / Featured builds
 
-- 🎓 B.Tech Computer Science &amp; Engineering student at **IMS Engineering College**.
-- 🧩 Interested in building complete products — from interface and APIs to data, integrations, and deployment.
-- 🧠 Exploring practical AI integration, intelligent workflows, and human-centered product experiences.
-- 🌌 Interested in interactive graphics, Three.js, data visualization, and polished motion design.
-- 📚 Strengthening **C++**, **Data Structures &amp; Algorithms**, and core computer science fundamentals.
-- 🤝 Open to meaningful collaborations, project-building opportunities, and learning from other engineers.
-
-> I value useful functionality, clear engineering decisions, honest documentation, accessible design, and continuous improvement.
-
-## 🚀 Selected projects
-
-A selection of projects across environmental intelligence, career technology, product safety, education, commerce, scientific computing, and productivity.
+I like exploring problems across different domains — environmental intelligence, career development, product safety, commerce, education, and scientific computing.
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>🌍 AETHERGRID</h3>
-      <strong>Planetary &amp; Urban Environmental Intelligence</strong><br/>
-      Environmental data exploration, 3D WebGL Earth visualization, multi-source context, explainable risk analytics, and research-oriented decision intelligence.<br/><br/>
-      <a href="https://github.com/SHUBHAMBANSAL58/AETHERGRID">SOURCE CODE ↗</a>
+      <strong>Planetary &amp; Urban Environmental Intelligence</strong><br/><br/>
+      An environmental intelligence observatory bringing together multi-source data, 3D WebGL Earth exploration, explainable risk analysis, and research-oriented decision workflows.<br/><br/>
+      <sub>3D · Geospatial Data · AI Evaluation · Analytics</sub><br/><br/>
+      <a href="https://github.com/SHUBHAMBANSAL58/AETHERGRID"><strong>REPOSITORY ↗</strong></a>
       &nbsp;·&nbsp;
-      <a href="https://aethergrid-rouge.vercel.app/">LIVE EXPERIENCE ↗</a>
+      <a href="https://aethergrid-rouge.vercel.app/"><strong>LIVE ↗</strong></a>
     </td>
     <td width="50%" valign="top">
-      <h3>🧭 SkillSync AI</h3>
-      <strong>AI Career Intelligence &amp; Job Readiness</strong><br/>
-      Career readiness workflows, resume and ATS tooling, skill intelligence, interview practice, multi-agent workflows, and AI-assisted career guidance.<br/><br/>
-      <a href="https://github.com/SHUBHAMBANSAL58/SKILLSYNC-AI">SOURCE CODE ↗</a>
+      <h3>🧭 SKILLSYNC AI</h3>
+      <strong>AI Career Intelligence &amp; Job Readiness</strong><br/><br/>
+      A career-readiness ecosystem exploring resume intelligence, skill discovery, job matching, interview practice, learning workflows, and multi-agent assistance.<br/><br/>
+      <sub>React · Gemini · Firebase · GraphRAG · Three.js</sub><br/><br/>
+      <a href="https://github.com/SHUBHAMBANSAL58/SKILLSYNC-AI"><strong>REPOSITORY ↗</strong></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🛡️ TRACENEST</h3>
-      <strong>Product Safety &amp; Recall Intelligence</strong><br/>
-      Product lifecycle and safety workflows, recall discovery, digital product passports, investigation tools, and 3D information experiences.<br/><br/>
-      <a href="https://github.com/SHUBHAMBANSAL58/TRACENEST">SOURCE CODE ↗</a>
+      <strong>Product Safety &amp; Recall Intelligence</strong><br/><br/>
+      A product lifecycle and safety platform exploring recall discovery, digital product passports, investigation workflows, structured evidence, and spatial product experiences.<br/><br/>
+      <sub>Full-Stack · Gemini · Firebase · Three.js · Data Workflows</sub><br/><br/>
+      <a href="https://github.com/SHUBHAMBANSAL58/TRACENEST"><strong>REPOSITORY ↗</strong></a>
       &nbsp;·&nbsp;
-      <a href="https://tracenest.ai.studio/">LIVE EXPERIENCE ↗</a>
+      <a href="https://tracenest.ai.studio/"><strong>LIVE ↗</strong></a>
     </td>
     <td width="50%" valign="top">
       <h3>🛒 NEXORA V3</h3>
-      <strong>AI-Assisted Multi-Vendor Marketplace</strong><br/>
-      Commerce workflows spanning customer, seller, and administration experiences, with product discovery, marketplace operations, and intelligent assistance concepts.<br/><br/>
-      <a href="https://github.com/SHUBHAMBANSAL58/NEXORA-V3-AI-Multi-Vendor-Marketplace">SOURCE CODE ↗</a>
+      <strong>AI-Assisted Multi-Vendor Marketplace</strong><br/><br/>
+      A commerce platform with customer, seller, and administration journeys, product discovery, marketplace operations, and intelligent shopping assistance concepts.<br/><br/>
+      <sub>React · Express · PostgreSQL · Firebase · Gemini</sub><br/><br/>
+      <a href="https://github.com/SHUBHAMBANSAL58/NEXORA-V3-AI-Multi-Vendor-Marketplace"><strong>REPOSITORY ↗</strong></a>
       &nbsp;·&nbsp;
-      <a href="https://nexora-v3-ai-multi-vendor-marketpla.vercel.app/">LIVE EXPERIENCE ↗</a>
+      <a href="https://nexora-v3-ai-multi-vendor-marketpla.vercel.app/"><strong>LIVE ↗</strong></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧠 QuizVerse Nexus</h3>
-      <strong>Interactive Assessment &amp; Learning Platform</strong><br/>
-      Assessment authoring, real-time multiplayer quiz experiences, learning analytics, adaptive practice, and 3D educational environments.<br/><br/>
-      <a href="https://github.com/SHUBHAMBANSAL58/QuizVerse-Nexus">SOURCE CODE ↗</a>
+      <h3>🧠 QUIZVERSE NEXUS</h3>
+      <strong>Assessment &amp; Interactive Learning Arena</strong><br/><br/>
+      An assessment and learning platform exploring multiplayer quiz rooms, adaptive practice, learning analytics, educational simulations, and AI-assisted workflows.<br/><br/>
+      <sub>React · WebSockets · SQLite · D3 · Three.js</sub><br/><br/>
+      <a href="https://github.com/SHUBHAMBANSAL58/QuizVerse-Nexus"><strong>REPOSITORY ↗</strong></a>
       &nbsp;·&nbsp;
-      <a href="https://quiz-verse-nexus.vercel.app/">LIVE EXPERIENCE ↗</a>
+      <a href="https://quiz-verse-nexus.vercel.app/"><strong>LIVE ↗</strong></a>
     </td>
-    <td width="50%" valign="top">
-      <h3>✍️ INKWAVE NEXUS</h3>
-      <strong>AI Publishing &amp; Multi-Agent Workspace</strong><br/>
-      A social publishing and creator workspace with AI-assisted content workflows, task orchestration, knowledge views, and interactive visualizations.<br/><br/>
-      <a href="https://github.com/SHUBHAMBANSAL58/INKWAVE-NEXUS">SOURCE CODE ↗</a>
-    </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>⚛️ QUANTUM CORE</h3>
-      <strong>Scientific Computing &amp; Engineering Workspace</strong><br/>
-      Mathematics, physics and engineering tools, simulations, computational workflows, interactive graphs, and 3D visualization experiments.<br/><br/>
-      <a href="https://github.com/SHUBHAMBANSAL58/QUANTUM-CORE">SOURCE CODE ↗</a>
+      <strong>Scientific Computing &amp; Engineering Workspace</strong><br/><br/>
+      An interactive collection of mathematical, physics, engineering, simulation, computational, and visualization tools.<br/><br/>
+      <sub>Scientific Computing · Simulations · 3D · Data Visualization</sub><br/><br/>
+      <a href="https://github.com/SHUBHAMBANSAL58/QUANTUM-CORE"><strong>REPOSITORY ↗</strong></a>
       &nbsp;·&nbsp;
-      <a href="https://quantum-core-weld.vercel.app/">LIVE EXPERIENCE ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚡ TaskFlow Pro</h3>
-      <strong>Productivity &amp; Task Management</strong><br/>
-      A responsive browser-based task manager with priority handling, deadline tracking, filtering, productivity summaries, and local persistence.<br/><br/>
-      <a href="https://github.com/SHUBHAMBANSAL58/TaskFlow-Pro">SOURCE CODE ↗</a>
+      <a href="https://quantum-core-weld.vercel.app/"><strong>LIVE ↗</strong></a>
     </td>
   </tr>
 </table>
 
-<p align="center">
-  <a href="https://github.com/SHUBHAMBANSAL58?tab=repositories"><strong>DISCOVER ALL REPOSITORIES →</strong></a>
-</p>
+<details>
+  <summary><strong>＋ Explore more builds</strong></summary>
+  <br/>
 
-## ⌘ Technology landscape
+  **✍️ INKWAVE NEXUS — AI Publishing &amp; Creator Workspace**  
+  Social publishing, creator workflows, task orchestration, knowledge views, and interactive visualizations.  
+  <a href="https://github.com/SHUBHAMBANSAL58/INKWAVE-NEXUS">Explore repository ↗</a>
 
-Tools and technologies represented across selected projects. Experience and proficiency vary by technology.
-
-| Domain | Technologies |
-|:--|:--|
-| **Frontend** | HTML5 · CSS3 · JavaScript · TypeScript · React · Tailwind CSS |
-| **Backend** | Node.js · Express · REST APIs · WebSockets |
-| **Programming &amp; fundamentals** | Python · C++ (learning) |
-| **AI &amp; intelligent systems** | Google Gemini · Google GenAI SDK · AI-assisted workflows · retrieval and agent patterns |
-| **3D &amp; visualization** | Three.js · WebGL · D3.js · Recharts |
-| **Data &amp; persistence** | Firebase · Firestore · SQLite · PostgreSQL · Drizzle ORM |
-| **Developer tools** | Git · GitHub · VS Code · Vite · Vercel |
-
-**Current learning focus:** C++ · Data Structures &amp; Algorithms · problem-solving · core CS fundamentals.
-
-## 🧭 Engineering interests
-
-- **Product engineering:** Build coherent workflows rather than disconnected feature demos.
-- **AI integration:** Make AI useful, grounded, transparent, and resilient to missing services.
-- **Visual computing:** Explore 3D, motion, graphics, and meaningful data visualization.
-- **Reliable systems:** Prioritize validation, security, observability, performance, and maintainable architecture.
-- **User experience:** Make interfaces responsive, accessible, understandable, and genuinely usable.
-
-## ◉ Explore my work
+  **⚡ TaskFlow Pro — Productivity &amp; Task Management**  
+  A responsive browser-based task manager with priorities, deadlines, filtering, productivity summaries, and local persistence.  
+  <a href="https://github.com/SHUBHAMBANSAL58/TaskFlow-Pro">Explore repository ↗</a>
+</details>
 
 <p align="center">
-  <a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/"><strong>LIVE PORTFOLIO</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/SHUBHAMBANSAL58?tab=repositories"><strong>ALL PROJECTS</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/SHUBHAMBANSAL58"><strong>GITHUB PROFILE</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/shubham-bansal-600099424"><strong>LINKEDIN</strong></a>
+  <a href="https://github.com/SHUBHAMBANSAL58?tab=repositories"><strong>VIEW ALL REPOSITORIES →</strong></a>
 </p>
 
 ---
 
+## 🧬 02 / Technology universe
+
+Technologies represented across my projects and learning journey. Hands-on experience and proficiency vary by tool.
+
+| FIELD | TECHNOLOGIES |
+|:--|:--|
+| **Frontend systems** | HTML5 · CSS3 · JavaScript · TypeScript · React · Tailwind CSS |
+| **Backend systems** | Node.js · Express · REST APIs · WebSockets |
+| **Programming** | Python · C++ *(actively learning)* |
+| **AI &amp; intelligence** | Google Gemini · GenAI SDK · AI-assisted workflows · Retrieval &amp; agent patterns |
+| **Graphics &amp; visualization** | Three.js · WebGL · D3.js · Recharts |
+| **Data &amp; persistence** | Firebase · Firestore · SQLite · PostgreSQL · Drizzle ORM |
+| **Tools &amp; delivery** | Git · GitHub · VS Code · Vite · Vercel |
+
 <div align="center">
-  <h3>Thanks for stopping by.</h3>
-  <strong>Stay curious. Build with purpose. Keep improving. ✦</strong>
+  <code>DESIGN</code> ◈ <code>ENGINEER</code> ◈ <code>INTEGRATE</code> ◈ <code>TEST</code> ◈ <code>SHIP</code>
+</div>
+
+## 🎯 03 / Current learning vector
+
+**Main focus:** C++ · Data Structures &amp; Algorithms · problem-solving · computer science fundamentals.
+
+I am working toward stronger foundations so I can reason about, build, debug, and explain software independently — not just assemble tools.
+
+## ⚡ 04 / What drives the builds
+
+| PRINCIPLE | WHAT IT MEANS IN PRACTICE |
+|:--|:--|
+| **Useful over flashy** | Features should solve a real problem, not just inflate a feature list. |
+| **AI with integrity** | Ground outputs, show uncertainty, handle failures, and never fake live integrations. |
+| **Visuals with purpose** | Use motion, 3D, and graphics to improve understanding and interaction. |
+| **Engineering that holds up** | Care about validation, security, accessibility, performance, and maintainability. |
+| **Keep learning** | Understand the code, test assumptions, and improve through building. |
+
+<details>
+  <summary><strong>⌘ A little more about how I approach a project</strong></summary>
+  <br/>
+  I like starting with the problem and the existing system, mapping the important user journeys, then improving the architecture and interface together. I value clear failure states, honest documentation, reusable components, and a working product over impressive-looking mock functionality.
+</details>
+
+---
+
+## ◉ 05 / Connect &amp; explore
+
+<div align="center">
+  <a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/"><strong>🌐 LIVE PORTFOLIO</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/SHUBHAMBANSAL58?tab=repositories"><strong>💻 ALL PROJECTS</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/shubham-bansal-600099424"><strong>🤝 LINKEDIN</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/SHUBHAMBANSAL58"><strong>⌘ GITHUB</strong></a>
   <br/><br/>
-  <a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/">Portfolio</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/SHUBHAMBANSAL58">GitHub</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/shubham-bansal-600099424">LinkedIn</a>
+  <sub>Thanks for exploring. Stay curious, build with purpose, and keep shipping. ✦</sub>
+  <br/><br/>
+  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-banner.svg" width="100%" alt="Build, learn, ship and repeat" />
 </div>
