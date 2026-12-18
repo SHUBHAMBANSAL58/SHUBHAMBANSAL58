@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Generate self-hosted GitHub profile analytics from public GitHub API data.
 
+ORBITAL_THEME_REVISION = "2026-12-18"
+
 Outputs:
   profile-stats.svg       Public repository, star, fork and follower metrics.
   language-landscape.svg Aggregated language bytes across owned public repos.
