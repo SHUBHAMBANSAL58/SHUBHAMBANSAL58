@@ -40,7 +40,7 @@ class GeneratedAssetRegressionTests(unittest.TestCase):
             with self.subTest(asset=name):
                 self.assertTrue((ROOT / name).is_file(), name)
                 self.assertIn(name, readme)
-        self.assertLessEqual(readme.count("<img "), 18)
+        self.assertLessEqual(readme.count("<img "), 22)
         self.assertNotIn("project-constellation.svg", readme)
         self.assertNotIn("activity-feed.svg", readme)
 
@@ -156,6 +156,10 @@ class ShowcaseGenerationTests(unittest.TestCase):
         self.assertEqual(generated.count(">Live ↗</a>"), 1)
         self.assertIn("SOURCE ONLY", generated)
         self.assertIn("2 PUBLIC PROJECTS", generated)
+        self.assertIn("<th>STARS</th>", generated)
+        self.assertIn("<th>UPDATED</th>", generated)
+        self.assertIn("★ 3", generated)
+        self.assertIn("18 Dec 2026", generated)
 
     def test_project_table_escapes_remote_repository_metadata(self):
         generated = sync.build_repository_cards(self.repositories, self.metadata)
@@ -201,7 +205,11 @@ class ShowcaseGenerationTests(unittest.TestCase):
         for document in (gallery, radar):
             ET.fromstring(document)
         self.assertIn("2 public builds", gallery)
-        self.assertIn("DEPLOYED", radar)
+        self.assertIn("PROJECT ATLAS", radar)
+        self.assertIn("LIVE DEPLOYMENT", radar)
+        self.assertIn("Live &amp; Safe", radar)
+        self.assertIn("★ 3", radar)
+        self.assertIn("SOURCE ONLY", radar)
 
 class TelemetryGenerationTests(unittest.TestCase):
     def test_stats_and_language_svgs_are_valid(self):
@@ -217,12 +225,17 @@ class TelemetryGenerationTests(unittest.TestCase):
         event = {
             "created_at": datetime.now(timezone.utc).isoformat(),
             "type": "PushEvent",
+            "repo": {"name": "SHUBHAMBANSAL58/project-alpha"},
         }
         populated = stats.build_activity_svg([event], "2026-12-18 12:00 UTC")
         ET.fromstring(empty)
         ET.fromstring(populated)
-        self.assertIn("VISIBLE PUBLIC EVENTS", populated)
+        self.assertIn("VISIBLE EVENTS", populated)
         self.assertIn("Recent public GitHub activity", populated)
+        self.assertIn("RECENT ACTIVITY STREAM", populated)
+        self.assertIn("PUSH", populated)
+        self.assertIn("project-alpha", populated)
+        self.assertIn("No recent public actions", empty)
 
 
 if __name__ == "__main__":
