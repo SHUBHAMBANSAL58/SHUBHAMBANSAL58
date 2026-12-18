@@ -14,7 +14,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: profile-repository-updates
+# Keep telemetry refreshes in their own queue so repository-sync runs cannot cancel them.
+  group: profile-stats-refresh
   cancel-in-progress: false
 
 jobs:
