@@ -329,9 +329,11 @@ def build_repository_cards(repositories: list[dict], metadata: dict[str, dict]) 
     else:
         table = "<p>No public repositories yet. New public projects will appear here automatically.</p>"
 
+    preview_label = "PREVIEW" if previews == 1 else "PREVIEWS"
+    live_label = "LIVE APP" if deployed == 1 else "LIVE APPS"
     return (
         f'<div align="center"><strong>{len(repositories)} PUBLIC PROJECTS · '
-        f'{deployed} LIVE APPS · {previews} PREVIEWS</strong>'
+        f'{deployed} {live_label} · {previews} {preview_label}</strong>'
         f'<br/><sub>Automatically discovered every hour · No manual project-card edits</sub></div>\n\n'
         + table
         + "\n\n<sub>Only public, non-fork repositories are listed. Live links are discovered from repository settings, GitHub Pages or explicit deployment links; browser previews are labelled separately.</sub>"
