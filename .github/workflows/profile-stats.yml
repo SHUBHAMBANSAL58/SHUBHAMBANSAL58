@@ -69,7 +69,7 @@ jobs:
                 echo "Profile telemetry pushed successfully."
                 exit 0
               fi
-              echo "Push race detected; retrying (\${attempt}/5)."
+              echo "Push race detected; retrying (${attempt}/5)."
               sleep $((attempt * 2))
             done
             echo "Unable to push profile telemetry after five attempts."
