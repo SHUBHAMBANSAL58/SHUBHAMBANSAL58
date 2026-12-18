@@ -18,7 +18,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: profile-repository-updates
+# This workflow writes the project showcase; telemetry has an independent queue.
+  group: profile-repository-sync
   cancel-in-progress: false
 
 jobs:
