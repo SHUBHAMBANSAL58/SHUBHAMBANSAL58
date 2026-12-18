@@ -115,7 +115,7 @@ def fetch_readme(repo: dict) -> str:
 
 
 def normalise_url(value: str) -> str:
-    """Return a safe HTTP(S) URL; reject javascript:, mailto: and malformed hosts."""
+    """Return a safe HTTPS URL; reject insecure, active and malformed URL schemes."""
     value = value.strip().rstrip(".,;:!?)\\\\]}")
     if not value:
         return ""
@@ -125,7 +125,7 @@ def normalise_url(value: str) -> str:
     else:
         value = "https://" + value
     parsed = urlparse(value)
-    if parsed.scheme.lower() not in ("http", "https") or not parsed.netloc:
+    if parsed.scheme.lower() != "https" or not parsed.netloc:
         return ""
     if parsed.username or parsed.password or any(char.isspace() for char in parsed.netloc):
         return ""
@@ -161,6 +161,8 @@ def detect_demo_url(repo: dict, readme: str) -> tuple[str, str]:
     if homepage:
         host = urlparse(homepage).netloc.lower()
         if not host_is_reserved(host):
+            if is_browser_preview_host(host):
+                return homepage, "Repository homepage browser preview"
             return homepage, "Repository homepage"
 
     if repo.get("has_pages"):
