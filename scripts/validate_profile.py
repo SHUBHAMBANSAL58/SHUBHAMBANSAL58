@@ -165,6 +165,25 @@ def main() -> int:
     for workflow in ("repository-auto-sync.yml", "profile-quality-gate.yml", "profile-stats.yml"):
         if workflow not in readme:
             errors.append(f"README is missing a visible workflow link: {workflow}")
+
+    # Write-producing workflows must not share a concurrency group. GitHub allows
+    # only one running and one pending run per group; unrelated refreshes can
+    # otherwise cancel each other's pending run and leave a red status badge.
+    sync_workflow = ROOT / ".github/workflows/repository-auto-sync.yml"
+    stats_workflow = ROOT / ".github/workflows/profile-stats.yml"
+    def workflow_group(path: Path) -> str:
+        if not path.is_file():
+            return ""
+        match = re.search(r"(?m)^  group:\\s*([^#\\s]+)", path.read_text(encoding="utf-8"))
+        return match.group(1) if match else ""
+
+    sync_group = workflow_group(sync_workflow)
+    stats_group = workflow_group(stats_workflow)
+    if not sync_group or not stats_group:
+        errors.append("Repository sync and profile stats workflows must declare concurrency groups.")
+    elif sync_group == stats_group:
+        errors.append("Repository sync and profile stats workflows must use separate concurrency groups.")
+
     if readme.count("<img ") > 40:
         errors.append("README exceeds the 40-image visual-density budget.")
 
