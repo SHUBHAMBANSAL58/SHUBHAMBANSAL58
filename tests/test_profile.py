@@ -41,7 +41,8 @@ class GeneratedAssetRegressionTests(unittest.TestCase):
                 self.assertTrue((ROOT / name).is_file(), name)
                 self.assertIn(name, readme)
         self.assertLessEqual(readme.count("<img "), 22)
-        self.assertNotIn("project-constellation.svg", readme)
+        self.assertIn("project-constellation.svg", readme)
+        self.assertTrue((ROOT / "project-constellation.svg").is_file())
         self.assertNotIn("activity-feed.svg", readme)
 
 
