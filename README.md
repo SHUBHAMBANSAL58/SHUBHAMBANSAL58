@@ -86,6 +86,11 @@ My current focus is strengthening engineering fundamentals, learning C++ and DSA
 
 ## Engineering Focus <a id="engineering"></a>
 
+<div align="center">
+  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/engineering-orbit.svg" width="100%" alt="Engineering orbit across product UX, full-stack systems, applied AI and core systems"/>
+</div>
+
+
 <table>
   <tr>
     <td width="50%" valign="top"><strong>01 / PRODUCT EXPERIENCE</strong><br/><sub>Responsive interfaces, usability, visual hierarchy and interaction design.</sub></td>
@@ -101,6 +106,38 @@ My current focus is strengthening engineering fundamentals, learning C++ and DSA
   <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/engineering-terminal.svg" width="100%" alt="Engineering terminal with current learning focus"/>
   <br/>
   <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/build-pipeline.svg" width="100%" alt="Discover, architect, design, build and verify product workflow"/>
+
+### The Profile Automation Engine
+
+This profile is maintained as a small engineering system—not a manually curated list.
+
+| Pipeline stage | Automated responsibility |
+|---|---|
+| **DISCOVER** | Find every public, owned, non-fork repository across paginated GitHub results. |
+| **RESOLVE** | Detect configured homepages, GitHub Pages, deployment links and clearly labelled browser previews. |
+| **ENRICH** | Collect project descriptions, primary language, stars and last-push metadata. |
+| **GENERATE** | Rebuild the project directory and deployment radar from repository data. |
+| **VERIFY** | Run regression tests, validate README anchors and links, check local assets and parse every SVG. |
+| **PUBLISH** | Commit only when generated content changes; rebuild against the latest branch if another update lands first. |
+
+<div align="center">
+  <a href="https://github.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/actions/workflows/repository-auto-sync.yml"><img src="https://img.shields.io/github/actions/workflow/status/SHUBHAMBANSAL58/SHUBHAMBANSAL58/repository-auto-sync.yml?label=REPOSITORY%20ENGINE&style=for-the-badge" alt="Repository automation workflow"/></a>
+  <a href="https://github.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/actions/workflows/profile-quality-gate.yml"><img src="https://img.shields.io/github/actions/workflow/status/SHUBHAMBANSAL58/SHUBHAMBANSAL58/profile-quality-gate.yml?label=PROFILE%20QA&style=for-the-badge" alt="Profile quality workflow"/></a>
+  <a href="https://github.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/actions/workflows/profile-stats.yml"><img src="https://img.shields.io/github/actions/workflow/status/SHUBHAMBANSAL58/SHUBHAMBANSAL58/profile-stats.yml?label=TELEMETRY&style=for-the-badge" alt="Profile telemetry workflow"/></a>
+</div>
+
+<details>
+  <summary><strong>Automation contract & update cadence</strong></summary>
+  <br/>
+  - Repository discovery runs hourly and can also be triggered manually from GitHub Actions.
+  - Profile statistics, language distribution, public activity and contribution visuals refresh daily.
+  - New public repositories are added without editing this README.
+  - A project is labelled **LIVE** only when a deployment URL is discovered; a browser preview is labelled separately.
+  - Private repositories and forks are intentionally excluded.
+  - Deployment links are discovered, not continuously uptime-monitored.
+</details>
+
+
 </div>
 
 <details>
