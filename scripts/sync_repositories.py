@@ -263,7 +263,6 @@ def short_date(value: str) -> str:
 
 def build_repository_cards(repositories: list[dict], metadata: dict[str, dict]) -> str:
     """Render the repository archive as a compact, readable project table."""
-    updated = datetime.now(timezone.utc).strftime("%d %b %Y, %H:%M UTC")
     rows = []
 
     for repo in repositories:
@@ -333,7 +332,7 @@ def build_repository_cards(repositories: list[dict], metadata: dict[str, dict]) 
     return (
         f'<div align="center"><strong>{len(repositories)} PUBLIC PROJECTS · '
         f'{deployed} LIVE APPS · {previews} PREVIEWS</strong>'
-        f'<br/><sub>Updated {updated} · Automatically discovered every hour</sub></div>\n\n'
+        f'<br/><sub>Automatically discovered every hour · No manual project-card edits</sub></div>\n\n'
         + table
         + "\n\n<sub>Only public, non-fork repositories are listed. Live links are discovered from repository settings, GitHub Pages or explicit deployment links; browser previews are labelled separately.</sub>"
     )
@@ -374,7 +373,7 @@ def build_project_gallery_svg(repositories: list[dict], metadata: dict[str, dict
             f'<text x="{x + 176}" y="{y + 101}" fill="#A78BFA" font-family="Arial,sans-serif" font-size="9">STAR {stars}</text>'
         )
     body.append(
-        f'<text x="1165" y="{height - 15}" text-anchor="end" fill="#7F8B9B" font-family="Arial,sans-serif" font-size="8">SYNCED {html.escape(updated)} · SHOWING {len(visible)} OF {len(repositories)}</text>'
+        f'<text x="1165" y="{height - 15}" text-anchor="end" fill="#7F8B9B" font-family="Arial,sans-serif" font-size="8">AUTOMATIC HOURLY SYNC · SHOWING {len(visible)} OF {len(repositories)}</text>'
     )
     return svg_doc("Project universe", "Automatically discovered public repositories, deployment links and browser previews.", 1200, height, "".join(body))
 
@@ -406,7 +405,7 @@ def build_project_radar_svg(repositories: list[dict], metadata: dict[str, dict],
         f'<g><rect x="980" y="102" width="175" height="104" rx="15" fill="#111822" stroke="#A78BFA" stroke-opacity=".7"/>'
         f'<text x="1002" y="135" fill="#A78BFA" font-family="Arial,sans-serif" font-size="10" font-weight="800" letter-spacing="1.5">TOTAL STARS</text>'
         f'<text x="1002" y="180" fill="#F4F5F7" font-family="Arial,sans-serif" font-size="34" font-weight="900">{stars}</text></g>'
-        f'<text x="1158" y="238" text-anchor="end" fill="#7F8B9B" font-family="Arial,sans-serif" font-size="8">REFRESHED {html.escape(updated)} · LINKS DISCOVERED, NOT UPTIME-MONITORED</text>'
+        f'<text x="1158" y="238" text-anchor="end" fill="#7F8B9B" font-family="Arial,sans-serif" font-size="8">AUTOMATIC HOURLY SYNC · LINKS DISCOVERED, NOT UPTIME-MONITORED</text>'
     )
     return svg_doc("Deployment radar", f"{total} public projects, {deployed} deployed apps, {previews} browser previews and {source_only} source-only repositories.", 1200, 260, body)
 
