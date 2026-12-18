@@ -1,23 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="370" viewBox="0 0 1280 370" role="img" aria-labelledby="t d">
-<title id="t">Neon Forge engineering terminal</title><desc id="d">A terminal-inspired identity panel showing the user's build philosophy, current engineering focus and product principles.</desc>
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#060B16"/><stop offset=".55" stop-color="#0D1930"/><stop offset="1" stop-color="#17112D"/></linearGradient><linearGradient id="line"><stop stop-color="#66F2CF"/><stop offset=".52" stop-color="#66D9FF"/><stop offset="1" stop-color="#B89CFF"/></linearGradient></defs>
-<rect x="1" y="1" width="1278" height="368" rx="22" fill="url(#bg)" stroke="#536987"/><path d="M2 60H1278" stroke="#536987" stroke-opacity=".55"/>
-<circle cx="32" cy="30" r="6" fill="#FF7F8E"/><circle cx="54" cy="30" r="6" fill="#FFD166"/><circle cx="76" cy="30" r="6" fill="#66F2CF"/>
-<text x="108" y="36" fill="#91A8C8" font-family="monospace" font-size="14">shubham@neon-forge : ~/build-lab</text>
-<g font-family="monospace" font-size="20">
- <text x="48" y="112" fill="#66F2CF">$ <tspan fill="#F4F7FF">whoami</tspan></text><text x="48" y="145" fill="#B6C6DF">computer science student · product-minded builder</text>
- <text x="48" y="198" fill="#66D9FF">$ <tspan fill="#F4F7FF">focus --now</tspan></text><text x="48" y="231" fill="#B6C6DF">full-stack fundamentals · applied AI · C++ / DSA</text>
- <text x="48" y="284" fill="#B89CFF">$ <tspan fill="#F4F7FF">ship --with-purpose</tspan></text><text x="48" y="317" fill="#B6C6DF">solve a real problem · polish the flow · verify the result</text>
- <text x="48" y="347" fill="#66F2CF" font-size="15">SYSTEM MESSAGE: curiosity is the permanent runtime.<tspan><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/> ▌</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="190" viewBox="0 0 1440 190" role="img" aria-labelledby="title desc">
+<title id="title">Builder terminal</title><desc id="desc">A compact terminal-style summary of Shubham Bansal's engineering focus.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090C12"/><stop offset="1" stop-color="#171D28"/></linearGradient><linearGradient id="line"><stop stop-color="#C7F464"/><stop offset=".55" stop-color="#73E3FF"/><stop offset="1" stop-color="#FF835C"/></linearGradient></defs>
+<rect width="1440" height="190" rx="20" fill="url(#bg)" stroke="#343F4E"/>
+<rect x="1" y="1" width="1438" height="188" rx="19" fill="none" stroke="#C7F464" stroke-opacity=".18"/>
+<path d="M0 45H1440" stroke="#394655"/>
+<circle cx="28" cy="23" r="5" fill="#FF835C"/><circle cx="48" cy="23" r="5" fill="#C7F464"/><circle cx="68" cy="23" r="5" fill="#73E3FF"/>
+<text x="96" y="28" fill="#8793A3" font-family="monospace" font-size="11" letter-spacing="2">BUILDER TERMINAL / SESSION 001</text>
+<g font-family="monospace">
+ <text x="44" y="81" fill="#C7F464" font-size="13">$ whoami</text>
+ <text x="44" y="108" fill="#F4F5F7" font-size="16" font-weight="700">shubham@builder</text>
+ <text x="44" y="145" fill="#8793A3" font-size="11">turning ideas into useful digital products<span fill="#C7F464">_</span></text>
 </g>
-<g transform="translate(900 88)"><rect width="330" height="238" rx="16" fill="#081323" stroke="#66D9FF" stroke-opacity=".45"/>
- <text x="24" y="38" fill="#66F2CF" font-family="monospace" font-size="12" font-weight="800" letter-spacing="2">PRODUCT PRINCIPLES / 04</text>
- <g font-family="Arial,sans-serif" font-size="16" font-weight="700">
-  <text x="24" y="83" fill="#F4F7FF">01 <tspan fill="#91A8C8" font-weight="400">User-first thinking</tspan></text>
-  <text x="24" y="126" fill="#F4F7FF">02 <tspan fill="#91A8C8" font-weight="400">Clear system design</tspan></text>
-  <text x="24" y="169" fill="#F4F7FF">03 <tspan fill="#91A8C8" font-weight="400">Reliable interactions</tspan></text>
-  <text x="24" y="212" fill="#F4F7FF">04 <tspan fill="#91A8C8" font-weight="400">Iterate with evidence</tspan></text>
- </g><path d="M24 224H306" stroke="url(#line)" stroke-width="3"><animate attributeName="stroke-dasharray" values="0 280;280 0;0 280" dur="5s" repeatCount="indefinite"/></path>
+<path d="M500 63V162" stroke="#394655"/>
+<g font-family="Arial,sans-serif">
+ <text x="548" y="78" fill="#C7F464" font-size="10" font-weight="800" letter-spacing="2">CURRENT SYSTEM FOCUS</text>
+ <text x="548" y="112" fill="#F4F5F7" font-size="18" font-weight="800">FULL-STACK</text>
+ <text x="548" y="137" fill="#8793A3" font-size="11">Web apps · APIs · data flows</text>
+ <text x="850" y="112" fill="#73E3FF" font-size="18" font-weight="800">APPLIED AI</text>
+ <text x="850" y="137" fill="#8793A3" font-size="11">Useful features · grounded workflows</text>
+ <text x="1160" y="112" fill="#FF835C" font-size="18" font-weight="800">CORE CS</text>
+ <text x="1160" y="137" fill="#8793A3" font-size="11">C++ · DSA · fundamentals</text>
 </g>
+<path d="M520 160H1385" stroke="url(#line)" stroke-opacity=".65" stroke-width="2"/>
 </svg>
