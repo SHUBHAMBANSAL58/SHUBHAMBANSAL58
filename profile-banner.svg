@@ -1,39 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="570" viewBox="0 0 1600 570" role="img" aria-labelledby="title desc">
-<title id="title">Shubham Bansal — Software, AI and product engineering</title>
-<desc id="desc">Premium obsidian hero with a sculpted SB monogram, animated orbital rings and warm gold and ice-blue accents.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="540" viewBox="0 0 1600 540" role="img" aria-labelledby="title desc">
+<title id="title">Shubham Bansal — Neon Forge</title>
+<desc id="desc">A futuristic engineering identity banner with a luminous geometric core, orbital paths, circuit traces and neon typography.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070A10"/><stop offset=".5" stop-color="#111827"/><stop offset="1" stop-color="#080E18"/></linearGradient>
- <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F3D58B"/><stop offset=".48" stop-color="#D6A84F"/><stop offset="1" stop-color="#8B6B33"/></linearGradient>
- <linearGradient id="ice" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#58D6FF"/><stop offset="1" stop-color="#A7DDF2"/></linearGradient>
- <radialGradient id="halo"><stop stop-color="#D6A84F" stop-opacity=".28"/><stop offset=".55" stop-color="#58D6FF" stop-opacity=".08"/><stop offset="1" stop-color="#58D6FF" stop-opacity="0"/></radialGradient>
- <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#B7C8DE" stroke-opacity=".07"/></pattern>
- <filter id="glow"><feGaussianBlur stdDeviation="13" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <filter id="soft"><feGaussianBlur stdDeviation="36"/></filter>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050914"/><stop offset=".52" stop-color="#0A1427"/><stop offset="1" stop-color="#11102A"/></linearGradient>
+ <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#66F2CF"/><stop offset=".48" stop-color="#66D9FF"/><stop offset="1" stop-color="#B89CFF"/></linearGradient>
+ <linearGradient id="lime" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#D1FF70"/><stop offset="1" stop-color="#66F2CF"/></linearGradient>
+ <radialGradient id="aura"><stop stop-color="#66D9FF" stop-opacity=".22"/><stop offset="1" stop-color="#66D9FF" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#A8C7E8" stroke-opacity=".08" stroke-width="1"/></pattern>
+ <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<rect width="1600" height="570" rx="28" fill="url(#bg)"/><rect width="1600" height="570" rx="28" fill="url(#grid)"/>
-<ellipse cx="1250" cy="270" rx="360" ry="285" fill="url(#halo)" filter="url(#soft)"/>
-<path d="M0 480H1600" stroke="url(#gold)" stroke-opacity=".38"/><path d="M0 92H1600M910 0V570" stroke="#8EA6C9" stroke-opacity=".13" stroke-dasharray="3 10"/>
-<g fill="none" stroke="url(#gold)" stroke-width="1.7">
- <ellipse cx="1240" cy="264" rx="260" ry="96" transform="rotate(-29 1240 264)" opacity=".8"/>
- <ellipse cx="1240" cy="264" rx="260" ry="96" transform="rotate(51 1240 264)" opacity=".58"/>
- <circle cx="1240" cy="264" r="190" stroke-dasharray="2 12" opacity=".5"><animateTransform attributeName="transform" type="rotate" from="0 1240 264" to="360 1240 264" dur="52s" repeatCount="indefinite"/></circle>
+<rect width="1600" height="540" rx="28" fill="url(#bg)"/><rect width="1600" height="540" rx="28" fill="url(#grid)"/>
+<ellipse cx="1250" cy="270" rx="430" ry="330" fill="url(#aura)"/>
+<path d="M0 450H1600M0 96H1600" stroke="#91A8C8" stroke-opacity=".12" stroke-dasharray="2 12"/>
+<path d="M840 0V540M1540 0V540" stroke="#91A8C8" stroke-opacity=".08" stroke-dasharray="3 12"/>
+<g fill="none" stroke="url(#neon)" stroke-width="1.6" opacity=".66">
+ <ellipse cx="1250" cy="270" rx="295" ry="112" transform="rotate(-28 1250 270)"/>
+ <ellipse cx="1250" cy="270" rx="295" ry="112" transform="rotate(55 1250 270)"/>
+ <ellipse cx="1250" cy="270" rx="220" ry="82" transform="rotate(90 1250 270)" stroke-dasharray="3 13"/>
+ <circle cx="1250" cy="270" r="194" stroke-dasharray="2 15" opacity=".6"><animateTransform attributeName="transform" type="rotate" from="0 1250 270" to="360 1250 270" dur="48s" repeatCount="indefinite"/></circle>
 </g>
 <g filter="url(#glow)">
- <path d="M1240 98 1385 182 1385 350 1240 434 1095 350 1095 182Z" fill="#111A29" stroke="url(#gold)" stroke-width="2.4"/>
- <path d="M1240 98V266L1385 350M1240 266 1095 350M1240 266 1385 182M1240 266 1095 182" fill="none" stroke="url(#ice)" stroke-opacity=".9" stroke-width="2"/>
- <path d="M1240 98 1385 182 1240 266 1095 182Z" fill="#D6A84F" fill-opacity=".15"/>
- <path d="M1240 266 1385 350 1240 434 1095 350Z" fill="#58D6FF" fill-opacity=".08"/>
- <text x="1240" y="285" text-anchor="middle" fill="#F5E6BF" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="62" letter-spacing="-5">SB</text>
+ <path d="M1250 82 1405 172 1405 352 1250 442 1095 352 1095 172Z" fill="#0B172B" stroke="url(#neon)" stroke-width="2.5"/>
+ <path d="M1250 82V262L1405 352M1250 262 1095 352M1250 262 1405 172M1250 262 1095 172" fill="none" stroke="url(#lime)" stroke-width="2" stroke-opacity=".85"/>
+ <path d="M1250 82 1405 172 1250 262 1095 172Z" fill="#66D9FF" fill-opacity=".10"/>
+ <path d="M1250 262 1405 352 1250 442 1095 352Z" fill="#B89CFF" fill-opacity=".10"/>
+ <circle cx="1250" cy="262" r="53" fill="#0B172B" stroke="#66F2CF" stroke-width="2"/>
+ <text x="1250" y="281" text-anchor="middle" fill="#F4F7FF" font-family="Arial,Helvetica,sans-serif" font-size="54" font-weight="900" letter-spacing="-5">SB</text>
 </g>
-<g fill="#58D6FF"><circle cx="1000" cy="178" r="4"><animate attributeName="opacity" values=".15;1;.15" dur="2.2s" repeatCount="indefinite"/></circle><circle cx="1470" cy="358" r="5"><animate attributeName="opacity" values="1;.2;1" dur="1.7s" repeatCount="indefinite"/></circle><circle cx="1320" cy="72" r="3"/></g>
+<g fill="#66F2CF">
+ <circle cx="935" cy="175" r="4"><animate attributeName="opacity" values=".2;1;.2" dur="2.1s" repeatCount="indefinite"/></circle>
+ <circle cx="1510" cy="380" r="5"><animate attributeName="opacity" values="1;.2;1" dur="1.7s" repeatCount="indefinite"/></circle>
+ <circle cx="1380" cy="74" r="3"/><circle cx="1060" cy="420" r="3"/>
+</g>
+<g stroke="url(#neon)" stroke-width="1.5" fill="none" opacity=".55">
+ <path d="M890 115H1000L1050 165H1100"/><path d="M900 425H1015L1065 375H1110"/>
+ <path d="M1415 115H1490V155H1550"/><path d="M1415 425H1500V390H1560"/><path d="M825 270H920L960 230H1010"/>
+</g>
 <g font-family="Arial,Helvetica,sans-serif">
- <text x="86" y="78" fill="#D9B76E" font-size="14" font-weight="700" letter-spacing="5">COMPUTER SCIENCE / INDIA</text>
- <text x="78" y="220" fill="#F5F7FA" font-size="104" font-weight="800" letter-spacing="-6">SHUBHAM</text>
- <text x="78" y="324" fill="#F5F7FA" font-size="104" font-weight="800" letter-spacing="-6">BANSAL<tspan fill="#D6A84F">.</tspan></text>
- <text x="88" y="380" fill="#B8C5D8" font-size="21" letter-spacing="3">FULL-STACK  ×  APPLIED AI  ×  CREATIVE ENGINEERING</text>
- <rect x="88" y="418" width="286" height="45" rx="7" fill="url(#gold)"/>
- <text x="108" y="447" fill="#111722" font-size="13" font-weight="800" letter-spacing="2">DESIGN. ENGINEER. DELIVER. ↗</text>
- <text x="88" y="519" fill="#7788A2" font-size="12" letter-spacing="3">B.TECH CSE / PRODUCT-MINDED BUILDER / ALWAYS LEARNING</text>
- <text x="1510" y="526" fill="#73829A" font-size="11" text-anchor="end" letter-spacing="3">SB / 001 / ENGINEERING JOURNAL</text>
-</g></svg>
+ <text x="82" y="74" fill="#66F2CF" font-size="14" font-weight="800" letter-spacing="5">CSE / INDIA / ENGINEERING JOURNAL</text>
+ <rect x="82" y="106" width="192" height="34" rx="17" fill="#66F2CF" fill-opacity=".10" stroke="#66F2CF" stroke-opacity=".65"/>
+ <circle cx="102" cy="123" r="4" fill="#D1FF70"><animate attributeName="r" values="3;5;3" dur="1.8s" repeatCount="indefinite"/></circle>
+ <text x="117" y="128" fill="#C8FFF0" font-size="11" font-weight="800" letter-spacing="2">BUILD MODE / ON</text>
+ <text x="76" y="252" fill="#F4F7FF" font-size="112" font-weight="900" letter-spacing="-7">SHUBHAM</text>
+ <text x="76" y="356" fill="#F4F7FF" font-size="112" font-weight="900" letter-spacing="-7">BANSAL<tspan fill="#66F2CF">_</tspan></text>
+ <text x="86" y="410" fill="#B9C9E2" font-size="19" font-weight="700" letter-spacing="3">FULL-STACK  ×  APPLIED AI  ×  CREATIVE ENGINEERING</text>
+ <text x="86" y="476" fill="#8297B9" font-size="12" letter-spacing="3">IDEAS → SYSTEMS → EXPERIENCES → REAL PRODUCTS</text>
+ <text x="1510" y="500" fill="#8297B9" font-size="10" text-anchor="end" letter-spacing="2">NEON FORGE / PROFILE 001</text>
+</g>
+<path d="M78 510H1520" stroke="url(#neon)" stroke-width="2" opacity=".5"/>
+<path d="M78 510H430" stroke="#66F2CF" stroke-width="3"><animate attributeName="x2" values="120;650;120" dur="7s" repeatCount="indefinite"/></path>
+<rect x="1" y="1" width="1598" height="538" rx="27" fill="none" stroke="url(#neon)" stroke-opacity=".4"/>
+</svg>
