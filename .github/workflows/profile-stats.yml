@@ -53,6 +53,12 @@ jobs:
             profile-3d-contrib/github-contribution-grid-snake.svg?palette=github&color_snake=%23C7F464
             profile-3d-contrib/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%2373E3FF
 
+      - name: Validate refreshed profile outputs
+        run: |
+          python -m compileall -q scripts tests
+          python -m unittest discover -s tests -v
+          python scripts/validate_profile.py
+
       - name: Commit refreshed profile experiences
         run: |
           git config user.name "github-actions[bot]"
