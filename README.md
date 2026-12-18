@@ -41,92 +41,92 @@ Ghaziabad, India · B.Tech CSE
 
 <!-- AUTO_REPOSITORIES_START -->
 
-<div align="center"><b>9 PUBLIC PROJECTS · 8 DEPLOYED APPS · 1 BROWSER PREVIEW</b><br/><sub>Synced 18 Dec 2026 · Automatic hourly discovery</sub></div>
+<div align="center"><b>9 PUBLIC PROJECTS · 8 DEPLOYED APPS · 1 BROWSER PREVIEWS</b><br/><sub>Synced 18 Dec 2026, 14:52 UTC · Automatic hourly discovery</sub></div>
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<div align="right"><sub>BUILD 01 / BROWSER PREVIEW</sub></div>
-<a href="https://raw.githack.com/SHUBHAMBANSAL58/TaskFlow-Pro/main/index.html"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/TaskFlow-Pro/main/assets/screenshots/01-dashboard.png" width="100%" alt="TaskFlow Pro preview"/></a>
+<div align="right"><sub>BUILD 01 / <span>BROWSER PREVIEW</span></sub></div>
+<a href="https://raw.githack.com/SHUBHAMBANSAL58/TaskFlow-Pro/main/index.html"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/TaskFlow-Pro/main/assets/screenshots/01-dashboard.png" width="100%" alt="TaskFlow-Pro project preview"/></a>
 <h3><a href="https://github.com/SHUBHAMBANSAL58/TaskFlow-Pro">TaskFlow-Pro</a></h3>
-<p>Responsive task management application built with HTML, CSS and JavaScript.</p>
-<p><code>JavaScript</code> · ⭐ 1 · Updated 18 Dec 2026</p>
-<p><a href="https://raw.githack.com/SHUBHAMBANSAL58/TaskFlow-Pro/main/index.html"><img src="https://img.shields.io/badge/OPEN_PREVIEW-FF835C?style=for-the-badge&logo=googlechrome&logoColor=11151B" alt="Open browser preview"/></a> <a href="https://github.com/SHUBHAMBANSAL58/TaskFlow-Pro"><img src="https://img.shields.io/badge/SOURCE_CODE-222B36?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a></p>
+<p>Responsive Task Management Application using HTML, CSS and JavaScript</p>
+<p><code>JavaScript</code> &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; Updated 18 Dec 2026</p>
+<p><a href="https://raw.githack.com/SHUBHAMBANSAL58/TaskFlow-Pro/main/index.html"><img src="https://img.shields.io/badge/OPEN_PREVIEW-FF835C?style=for-the-badge&logo=googlechrome&logoColor=11151B" alt="Open browser preview"/></a> &nbsp; <a href="https://github.com/SHUBHAMBANSAL58/TaskFlow-Pro"><img src="https://img.shields.io/badge/SOURCE_CODE-222B36?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a></p>
 </td>
 <td width="50%" valign="top">
-<div align="right"><sub>BUILD 02 / DEPLOYED APP</sub></div>
-<a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/Shubham-Bansal--Portfolio/main/public/assets/aistudio/Screenshot__2345__35e21970.png" width="100%" alt="Developer portfolio preview"/></a>
-<h3><a href="https://github.com/SHUBHAMBANSAL58/Shubham-Bansal--Portfolio">Developer Portfolio</a></h3>
-<p>Interactive portfolio for projects, skills, certifications and engineering work.</p>
-<p><code>TypeScript</code> · ⭐ 1 · Updated 18 Dec 2026</p>
-<p><a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/"><img src="https://img.shields.io/badge/OPEN_LIVE_APP-C7F464?style=for-the-badge&logo=googlechrome&logoColor=11151B" alt="Open deployed app"/></a> <a href="https://github.com/SHUBHAMBANSAL58/Shubham-Bansal--Portfolio"><img src="https://img.shields.io/badge/SOURCE_CODE-222B36?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a></p>
+<div align="right"><sub>BUILD 02 / <span>DEPLOYED APP</span></sub></div>
+<a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/Shubham-Bansal--Portfolio/main/public/assets/aistudio/Screenshot__2345__35e21970.png" width="100%" alt="Shubham-Bansal--Portfolio project preview"/></a>
+<h3><a href="https://github.com/SHUBHAMBANSAL58/Shubham-Bansal--Portfolio">Shubham-Bansal--Portfolio</a></h3>
+<p>A modern, interactive developer portfolio showcasing my projects, technical skills, experience, certifications, and journey as an aspiring Full Sta...</p>
+<p><code>TypeScript</code> &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; Updated 18 Dec 2026</p>
+<p><a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/"><img src="https://img.shields.io/badge/OPEN_LIVE_APP-C7F464?style=for-the-badge&logo=googlechrome&logoColor=11151B" alt="Open deployed app"/></a> &nbsp; <a href="https://github.com/SHUBHAMBANSAL58/Shubham-Bansal--Portfolio"><img src="https://img.shields.io/badge/SOURCE_CODE-222B36?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<div align="right"><sub>BUILD 03 / DEPLOYED APP</sub></div>
-<a href="https://aethergrid-rouge.vercel.app"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/AETHERGRID/main/docs/screenshots/command-center.png" width="100%" alt="AETHERGRID command center"/></a>
+<div align="right"><sub>BUILD 03 / <span>DEPLOYED APP</span></sub></div>
+<a href="https://aethergrid-rouge.vercel.app"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/AETHERGRID/main/docs/screenshots/command-center.png" width="100%" alt="AETHERGRID project preview"/></a>
 <h3><a href="https://github.com/SHUBHAMBANSAL58/AETHERGRID">AETHERGRID</a></h3>
-<p>Environmental intelligence platform with weather, air-quality signals and 3D Earth visualization.</p>
-<p><code>TypeScript</code> · ⭐ 1 · Updated 18 Dec 2026</p>
-<p><a href="https://aethergrid-rouge.vercel.app"><img src="https://img.shields.io/badge/OPEN_LIVE_APP-C7F464?style=for-the-badge&logo=googlechrome&logoColor=11151B" alt="Open deployed app"/></a> <a href="https://github.com/SHUBHAMBANSAL58/AETHERGRID"><img src="https://img.shields.io/badge/SOURCE_CODE-222B36?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a></p>
+<p>AI-powered planetary and urban environmental intelligence platform combining live weather, air quality, 3D Earth visualization, explainable risk an...</p>
+<p><code>TypeScript</code> &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; Updated 18 Dec 2026</p>
+<p><a href="https://aethergrid-rouge.vercel.app"><img src="https://img.shields.io/badge/OPEN_LIVE_APP-C7F464?style=for-the-badge&logo=googlechrome&logoColor=11151B" alt="Open deployed app"/></a> &nbsp; <a href="https://github.com/SHUBHAMBANSAL58/AETHERGRID"><img src="https://img.shields.io/badge/SOURCE_CODE-222B36?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a></p>
 </td>
 <td width="50%" valign="top">
-<div align="right"><sub>BUILD 04 / DEPLOYED APP</sub></div>
+<div align="right"><sub>BUILD 04 / <span>DEPLOYED APP</span></sub></div>
 <h3><a href="https://github.com/SHUBHAMBANSAL58/TRACENEST">TRACENEST</a></h3>
-<p>Product safety, recall intelligence and personal inventory management platform.</p>
-<p><code>TypeScript</code> · ⭐ 1 · Updated 14 Dec 2026</p>
-<p><a href="https://tracenest.ai.studio"><img src="https://img.shields.io/badge/OPEN_LIVE_APP-C7F464?style=for-the-badge&logo=googlechrome&logoColor=11151B" alt="Open deployed app"/></a> <a href="https://github.com/SHUBHAMBANSAL58/TRACENEST"><img src="https://img.shields.io/badge/SOURCE_CODE-222B36?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a></p>
+<p>AI-powered Product Safety, Recall Intelligence, and Personal Inventory Management Platform.</p>
+<p><code>TypeScript</code> &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; Updated 14 Dec 2026</p>
+<p><a href="https://tracenest.ai.studio"><img src="https://img.shields.io/badge/OPEN_LIVE_APP-C7F464?style=for-the-badge&logo=googlechrome&logoColor=11151B" alt="Open deployed app"/></a> &nbsp; <a href="https://github.com/SHUBHAMBANSAL58/TRACENEST"><img src="https://img.shields.io/badge/SOURCE_CODE-222B36?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<div align="right"><sub>BUILD 05 / DEPLOYED APP</sub></div>
-<a href="https://nexora-v3-ai-multi-vendor-marketpla.vercel.app"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/NEXORA-V3-AI-Multi-Vendor-Marketplace/main/public/assets/aistudio/Screenshot__2303__91cbe140.png" width="100%" alt="NEXORA marketplace preview"/></a>
-<h3><a href="https://github.com/SHUBHAMBANSAL58/NEXORA-V3-AI-Multi-Vendor-Marketplace">NEXORA</a></h3>
-<p>AI-powered multi-vendor marketplace with customer, seller and admin experiences.</p>
-<p><code>TypeScript</code> · ⭐ 1 · Updated 03 Dec 2026</p>
-<p><a href="https://nexora-v3-ai-multi-vendor-marketpla.vercel.app"><img src="https://img.shields.io/badge/OPEN_LIVE_APP-C7F464?style=for-the-badge&logo=googlechrome&logoColor=11151B" alt="Open deployed app"/></a> <a href="https://github.com/SHUBHAMBANSAL58/NEXORA-V3-AI-Multi-Vendor-Marketplace"><img src="https://img.shields.io/badge/SOURCE_CODE-222B36?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a></p>
+<div align="right"><sub>BUILD 05 / <span>DEPLOYED APP</span></sub></div>
+<a href="https://nexora-v3-ai-multi-vendor-marketpla.vercel.app"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/NEXORA-V3-AI-Multi-Vendor-Marketplace/main/public/assets/aistudio/Screenshot__2303__91cbe140.png" width="100%" alt="NEXORA-V3-AI-Multi-Vendor-Marketplace project preview"/></a>
+<h3><a href="https://github.com/SHUBHAMBANSAL58/NEXORA-V3-AI-Multi-Vendor-Marketplace">NEXORA-V3-AI-Multi-Vendor-Marketplace</a></h3>
+<p>An Indian multi-vendor e-commerce marketplace featuring the NOVA AI shopping concierge, customer/seller/admin portals, INR GST invoicing with PDF e...</p>
+<p><code>TypeScript</code> &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; Updated 03 Dec 2026</p>
+<p><a href="https://nexora-v3-ai-multi-vendor-marketpla.vercel.app"><img src="https://img.shields.io/badge/OPEN_LIVE_APP-C7F464?style=for-the-badge&logo=googlechrome&logoColor=11151B" alt="Open deployed app"/></a> &nbsp; <a href="https://github.com/SHUBHAMBANSAL58/NEXORA-V3-AI-Multi-Vendor-Marketplace"><img src="https://img.shields.io/badge/SOURCE_CODE-222B36?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a></p>
 </td>
 <td width="50%" valign="top">
-<div align="right"><sub>BUILD 06 / DEPLOYED APP</sub></div>
-<a href="https://quiz-verse-nexus.vercel.app"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/QuizVerse-Nexus/main/public/assets/aistudio/Screenshot__2324__ff22d807.png" width="100%" alt="QuizVerse project preview"/></a>
+<div align="right"><sub>BUILD 06 / <span>DEPLOYED APP</span></sub></div>
+<a href="https://quiz-verse-nexus.vercel.app"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/QuizVerse-Nexus/main/public/assets/aistudio/Screenshot__2324__ff22d807.png" width="100%" alt="QuizVerse-Nexus project preview"/></a>
 <h3><a href="https://github.com/SHUBHAMBANSAL58/QuizVerse-Nexus">QuizVerse-Nexus</a></h3>
-<p>AI quiz and learning ecosystem with multiplayer play, adaptive analytics and certificates.</p>
-<p><code>TypeScript</code> · ⭐ 0 · Updated 02 Dec 2026</p>
-<p><a href="https://quiz-verse-nexus.vercel.app"><img src="https://img.shields.io/badge/OPEN_LIVE_APP-C7F464?style=for-the-badge&logo=googlechrome&logoColor=11151B" alt="Open deployed app"/></a> <a href="https://github.com/SHUBHAMBANSAL58/QuizVerse-Nexus"><img src="https://img.shields.io/badge/SOURCE_CODE-222B36?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a></p>
+<p>AI-powered quiz, learning, and assessment ecosystem with live multiplayer arena, adaptive analytics, and verified certificates.</p>
+<p><code>TypeScript</code> &nbsp;·&nbsp; ⭐ 0 &nbsp;·&nbsp; Updated 02 Dec 2026</p>
+<p><a href="https://quiz-verse-nexus.vercel.app"><img src="https://img.shields.io/badge/OPEN_LIVE_APP-C7F464?style=for-the-badge&logo=googlechrome&logoColor=11151B" alt="Open deployed app"/></a> &nbsp; <a href="https://github.com/SHUBHAMBANSAL58/QuizVerse-Nexus"><img src="https://img.shields.io/badge/SOURCE_CODE-222B36?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<div align="right"><sub>BUILD 07 / DEPLOYED APP</sub></div>
-<h3><a href="https://github.com/SHUBHAMBANSAL58/SKILLSYNC-AI">SKILLSYNC AI</a></h3>
-<p>Career intelligence and job-readiness platform with resume scoring and skill-growth tools.</p>
-<p><code>TypeScript</code> · ⭐ 1 · Updated 02 Dec 2026</p>
-<p><a href="https://skillsync-ai-eight-beta.vercel.app"><img src="https://img.shields.io/badge/OPEN_LIVE_APP-C7F464?style=for-the-badge&logo=googlechrome&logoColor=11151B" alt="Open deployed app"/></a> <a href="https://github.com/SHUBHAMBANSAL58/SKILLSYNC-AI"><img src="https://img.shields.io/badge/SOURCE_CODE-222B36?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a></p>
+<div align="right"><sub>BUILD 07 / <span>DEPLOYED APP</span></sub></div>
+<h3><a href="https://github.com/SHUBHAMBANSAL58/SKILLSYNC-AI">SKILLSYNC-AI</a></h3>
+<p>AI-powered career intelligence &amp; job readiness platform built with React 19, TypeScript, Gemini API, Firebase, Recharts, and Three.js — featuring A...</p>
+<p><code>TypeScript</code> &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; Updated 02 Dec 2026</p>
+<p><a href="https://skillsync-ai-eight-beta.vercel.app"><img src="https://img.shields.io/badge/OPEN_LIVE_APP-C7F464?style=for-the-badge&logo=googlechrome&logoColor=11151B" alt="Open deployed app"/></a> &nbsp; <a href="https://github.com/SHUBHAMBANSAL58/SKILLSYNC-AI"><img src="https://img.shields.io/badge/SOURCE_CODE-222B36?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a></p>
 </td>
 <td width="50%" valign="top">
-<div align="right"><sub>BUILD 08 / DEPLOYED APP</sub></div>
+<div align="right"><sub>BUILD 08 / <span>DEPLOYED APP</span></sub></div>
 <h3><a href="https://github.com/SHUBHAMBANSAL58/INKWAVE-NEXUS">INKWAVE-NEXUS</a></h3>
-<p>AI social publishing and multi-agent workspace with creator analytics and 3D visuals.</p>
-<p><code>TypeScript</code> · ⭐ 1 · Updated 02 Dec 2026</p>
-<p><a href="https://inkwave-nexus.vercel.app"><img src="https://img.shields.io/badge/OPEN_LIVE_APP-C7F464?style=for-the-badge&logo=googlechrome&logoColor=11151B" alt="Open deployed app"/></a> <a href="https://github.com/SHUBHAMBANSAL58/INKWAVE-NEXUS"><img src="https://img.shields.io/badge/SOURCE_CODE-222B36?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a></p>
+<p>An AI-powered social publishing platform and 4-agent task orchestration workspace featuring dependency graphs, focus tools, creator analytics, and...</p>
+<p><code>TypeScript</code> &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; Updated 02 Dec 2026</p>
+<p><a href="https://inkwave-nexus.vercel.app"><img src="https://img.shields.io/badge/OPEN_LIVE_APP-C7F464?style=for-the-badge&logo=googlechrome&logoColor=11151B" alt="Open deployed app"/></a> &nbsp; <a href="https://github.com/SHUBHAMBANSAL58/INKWAVE-NEXUS"><img src="https://img.shields.io/badge/SOURCE_CODE-222B36?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<div align="right"><sub>BUILD 09 / DEPLOYED APP</sub></div>
-<a href="https://quantum-core-weld.vercel.app"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/QUANTUM-CORE/main/public/assets/aistudio/Screenshot__2322__7b207641.png" width="100%" alt="QUANTUM CORE preview"/></a>
+<div align="right"><sub>BUILD 09 / <span>DEPLOYED APP</span></sub></div>
+<a href="https://quantum-core-weld.vercel.app"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/QUANTUM-CORE/main/public/assets/aistudio/Screenshot__2322__7b207641.png" width="100%" alt="QUANTUM-CORE project preview"/></a>
 <h3><a href="https://github.com/SHUBHAMBANSAL58/QUANTUM-CORE">QUANTUM-CORE</a></h3>
-<p>Scientific and computational workspace for calculations, graphing and conversions.</p>
-<p><code>TypeScript</code> · ⭐ 1 · Updated 02 Dec 2026</p>
-<p><a href="https://quantum-core-weld.vercel.app"><img src="https://img.shields.io/badge/OPEN_LIVE_APP-C7F464?style=for-the-badge&logo=googlechrome&logoColor=11151B" alt="Open deployed app"/></a> <a href="https://github.com/SHUBHAMBANSAL58/QUANTUM-CORE"><img src="https://img.shields.io/badge/SOURCE_CODE-222B36?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a></p>
+<p>Beyond Calculation. Into Another Dimension. A futuristic scientific, programmer, graphing, and unit-conversion computational system.</p>
+<p><code>TypeScript</code> &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; Updated 02 Dec 2026</p>
+<p><a href="https://quantum-core-weld.vercel.app"><img src="https://img.shields.io/badge/OPEN_LIVE_APP-C7F464?style=for-the-badge&logo=googlechrome&logoColor=11151B" alt="Open deployed app"/></a> &nbsp; <a href="https://github.com/SHUBHAMBANSAL58/QUANTUM-CORE"><img src="https://img.shields.io/badge/SOURCE_CODE-222B36?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a></p>
 </td>
 <td width="50%"></td>
 </tr>
 </table>
 
-<sub>New public repositories are discovered automatically. App links are read from repository homepage settings, GitHub Pages or explicit deployment links in each README. Static browser previews are labelled separately. Link discovery does not guarantee external uptime.</sub>
+<sub>Public, non-fork repositories are discovered automatically. Deployed app URLs come from repository homepage settings, GitHub Pages or explicit deployment links. Explicit browser previews are labelled separately. No URL is fabricated.</sub>
 
 <!-- AUTO_REPOSITORIES_END -->
 
