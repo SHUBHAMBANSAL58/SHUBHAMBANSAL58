@@ -14,9 +14,28 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 import sync_repositories as sync
 import update_profile_stats as stats
+import validate_profile as validator
 
 
 class GeneratedAssetRegressionTests(unittest.TestCase):
+    def test_workflows_use_node24_compatible_action_majors(self):
+        workflow_paths = (
+            ROOT / ".github/workflows/profile-quality-gate.yml",
+            ROOT / ".github/workflows/profile-stats.yml",
+            ROOT / ".github/workflows/repository-auto-sync.yml",
+        )
+        for path in workflow_paths:
+            with self.subTest(workflow=path.name):
+                workflow = path.read_text(encoding="utf-8")
+                self.assertIn("actions/checkout@v7", workflow)
+                self.assertIn("actions/setup-python@v7", workflow)
+                self.assertNotIn("actions/checkout@v5", workflow)
+                self.assertNotIn("actions/setup-python@v5", workflow)
+
+    def test_quality_gate_does_not_cancel_older_validation_runs(self):
+        workflow = (ROOT / ".github/workflows/profile-quality-gate.yml").read_text(encoding="utf-8")
+        self.assertIn("cancel-in-progress: false", workflow)
+
     def test_current_theme_asset_is_used_without_legacy_rainbow(self):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         self.assertTrue((ROOT / "profile-3d-contrib/profile-night-green.svg").is_file())
@@ -46,6 +65,20 @@ class GeneratedAssetRegressionTests(unittest.TestCase):
         self.assertNotIn("activity-feed.svg", readme)
 
 
+class ReadmeValidationTests(unittest.TestCase):
+    def test_profile_images_require_descriptive_alt_text(self):
+        parser = validator.ReadmeAuditParser()
+        parser.feed('<img src="https://example.com/image.svg">')
+        parser.close()
+        self.assertTrue(any("missing descriptive alt text" in error for error in parser.errors))
+
+    def test_profile_image_with_alt_text_is_accepted(self):
+        parser = validator.ReadmeAuditParser()
+        parser.feed('<img src="https://example.com/image.svg" alt="Profile banner">')
+        parser.close()
+        self.assertEqual(parser.errors, [])
+
+
 class UrlDiscoveryTests(unittest.TestCase):
     def test_normalise_url_adds_https_and_removes_punctuation(self):
         self.assertEqual(sync.normalise_url("example.com/app)."), "https://example.com/app")
@@ -55,6 +88,9 @@ class UrlDiscoveryTests(unittest.TestCase):
         self.assertEqual(sync.normalise_url(""), "")
         self.assertEqual(sync.normalise_url("https://"), "")
         self.assertEqual(sync.normalise_url("mailto:hello@example.com"), "")
+
+    def test_normalise_url_rejects_insecure_http_urls(self):
+        self.assertEqual(sync.normalise_url("http://example.com/app"), "")
 
     def test_reserved_github_and_badge_hosts_are_not_deployments(self):
         self.assertTrue(sync.host_is_reserved("github.com"))
@@ -98,6 +134,15 @@ class UrlDiscoveryTests(unittest.TestCase):
             readme,
         )
         self.assertEqual(url, "")
+
+    def test_homepage_browser_preview_is_not_labelled_as_a_deployment(self):
+        preview = "https://raw.githack.com/sample/project/main/index.html"
+        url, source = sync.detect_demo_url(
+            {"full_name": "sample/project", "homepage": preview, "has_pages": False},
+            "",
+        )
+        self.assertEqual(url, preview)
+        self.assertIn("preview", source.lower())
 
     def test_repository_homepage_has_priority(self):
         homepage = "https://sample-project.vercel.app"
