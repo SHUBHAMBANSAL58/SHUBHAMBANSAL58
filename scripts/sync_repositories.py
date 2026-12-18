@@ -262,7 +262,7 @@ def short_date(value: str) -> str:
 
 
 def build_repository_cards(repositories: list[dict], metadata: dict[str, dict]) -> str:
-    """Render the repository archive as a compact, readable project table."""
+    """Render a complete repository directory with live status and GitHub metadata."""
     rows = []
 
     for repo in repositories:
@@ -273,6 +273,8 @@ def build_repository_cards(repositories: list[dict], metadata: dict[str, dict]) 
         if len(description) > 112:
             description = description[:109].rstrip() + "..."
         language = str(repo.get("language") or "Multi-stack")
+        stars = int(repo.get("stargazers_count", 0))
+        pushed = short_date(str(repo.get("pushed_at") or repo.get("updated_at") or ""))
         info = metadata.get(full_name, {})
         demo_url = str(info.get("demo_url") or "")
         demo_source = str(info.get("demo_source") or "")
@@ -297,9 +299,7 @@ def build_repository_cards(repositories: list[dict], metadata: dict[str, dict]) 
         if demo_url:
             safe_demo_url = html.escape(demo_url, quote=True)
             label = "Preview ↗" if is_preview else "Live ↗"
-            links.append(
-                f'<a href="{safe_demo_url}">{label}</a>'
-            )
+            links.append(f'<a href="{safe_demo_url}">{label}</a>')
         links.append(f'<a href="{safe_repo_url}">Source ↗</a>')
 
         rows.append(
@@ -308,6 +308,8 @@ def build_repository_cards(repositories: list[dict], metadata: dict[str, dict]) 
             f"<br/><sub>{safe_description}</sub></td>"
             f"<td><code>{safe_language}</code></td>"
             f"<td><sub>{status}</sub></td>"
+            f"<td align=\"center\">★ {stars}</td>"
+            f"<td><sub>{html.escape(pushed)}</sub></td>"
             f'<td class="project-source">{" · ".join(links)}</td>'
             "</tr>"
         )
@@ -323,7 +325,8 @@ def build_repository_cards(repositories: list[dict], metadata: dict[str, dict]) 
 
     if rows:
         table = (
-            '<table><thead><tr><th>PROJECT</th><th>STACK</th><th>STATUS</th><th>LINKS</th></tr></thead>'
+            '<table><thead><tr><th>PROJECT</th><th>STACK</th><th>STATUS</th>'
+            '<th>STARS</th><th>UPDATED</th><th>LINKS</th></tr></thead>'
             '<tbody>\n' + "\n".join(rows) + "\n</tbody></table>"
         )
     else:
@@ -336,7 +339,7 @@ def build_repository_cards(repositories: list[dict], metadata: dict[str, dict]) 
         f'{deployed} {live_label} · {previews} {preview_label}</strong>'
         f'<br/><sub>Automatically discovered every hour · No manual project-card edits</sub></div>\n\n'
         + table
-        + "\n\n<sub>Only public, non-fork repositories are listed. Live links are discovered from repository settings, GitHub Pages or explicit deployment links; browser previews are labelled separately.</sub>"
+        + "\n\n<sub>Only public, non-fork repositories are listed. Live links are discovered from repository settings, GitHub Pages or explicit deployment links; browser previews are labelled separately. Stars and last-push dates come from GitHub repository metadata.</sub>"
     )
 
 def build_project_gallery_svg(repositories: list[dict], metadata: dict[str, dict], updated: str) -> str:
@@ -381,36 +384,100 @@ def build_project_gallery_svg(repositories: list[dict], metadata: dict[str, dict
 
 
 def build_project_radar_svg(repositories: list[dict], metadata: dict[str, dict], updated: str) -> str:
+    """Render a data-driven project atlas; content changes only when repo data changes."""
     total = len(repositories)
-    deployed = sum(1 for item in metadata.values() if item.get("demo_url") and "preview" not in str(item.get("demo_source", "")).lower())
-    previews = sum(1 for item in metadata.values() if item.get("demo_url") and "preview" in str(item.get("demo_source", "")).lower())
-    source_only = max(0, total - deployed - previews)
-    stars = sum(int(repo.get("stargazers_count", 0)) for repo in repositories)
-    circumference = 2 * 3.141592653589793 * 64
-    arc = circumference * deployed / total if total else 0
-    body = (
-        '<text x="42" y="38" fill="#C7F464" font-family="Arial,sans-serif" font-size="10" font-weight="800" letter-spacing="3">DEPLOYMENT RADAR / GITHUB API</text>'
-        '<text x="42" y="68" fill="#F4F5F7" font-family="Arial,sans-serif" font-size="21" font-weight="800">Every build. One launchpad.</text>'
-        '<circle cx="210" cy="158" r="64" fill="none" stroke="#283240" stroke-width="13"/>'
-        f'<circle cx="210" cy="158" r="64" fill="none" stroke="#C7F464" stroke-width="13" stroke-linecap="round" stroke-dasharray="{arc:.1f} {circumference:.1f}" transform="rotate(-90 210 158)"/>'
-        f'<text x="210" y="153" text-anchor="middle" fill="#F4F5F7" font-family="Arial,sans-serif" font-size="34" font-weight="900">{deployed}</text>'
-        '<text x="210" y="176" text-anchor="middle" fill="#A5B0C0" font-family="Arial,sans-serif" font-size="9" font-weight="700">DEPLOYED</text>'
-        f'<g><rect x="380" y="102" width="175" height="104" rx="15" fill="#111822" stroke="#C7F464" stroke-opacity=".65"/>'
-        f'<text x="402" y="135" fill="#C7F464" font-family="Arial,sans-serif" font-size="10" font-weight="800" letter-spacing="1.5">PUBLIC BUILDS</text>'
-        f'<text x="402" y="180" fill="#F4F5F7" font-family="Arial,sans-serif" font-size="34" font-weight="900">{total}</text></g>'
-        f'<g><rect x="580" y="102" width="175" height="104" rx="15" fill="#111822" stroke="#FF835C" stroke-opacity=".7"/>'
-        f'<text x="602" y="135" fill="#FF835C" font-family="Arial,sans-serif" font-size="10" font-weight="800" letter-spacing="1.5">BROWSER PREVIEWS</text>'
-        f'<text x="602" y="180" fill="#F4F5F7" font-family="Arial,sans-serif" font-size="34" font-weight="900">{previews}</text></g>'
-        f'<g><rect x="780" y="102" width="175" height="104" rx="15" fill="#111822" stroke="#73E3FF" stroke-opacity=".7"/>'
-        f'<text x="802" y="135" fill="#73E3FF" font-family="Arial,sans-serif" font-size="10" font-weight="800" letter-spacing="1.5">SOURCE ONLY</text>'
-        f'<text x="802" y="180" fill="#F4F5F7" font-family="Arial,sans-serif" font-size="34" font-weight="900">{source_only}</text></g>'
-        f'<g><rect x="980" y="102" width="175" height="104" rx="15" fill="#111822" stroke="#A78BFA" stroke-opacity=".7"/>'
-        f'<text x="1002" y="135" fill="#A78BFA" font-family="Arial,sans-serif" font-size="10" font-weight="800" letter-spacing="1.5">TOTAL STARS</text>'
-        f'<text x="1002" y="180" fill="#F4F5F7" font-family="Arial,sans-serif" font-size="34" font-weight="900">{stars}</text></g>'
-        f'<text x="1158" y="238" text-anchor="end" fill="#7F8B9B" font-family="Arial,sans-serif" font-size="8">AUTOMATIC HOURLY SYNC · LINKS DISCOVERED, NOT UPTIME-MONITORED</text>'
+    deployed = sum(
+        1 for item in metadata.values()
+        if item.get("demo_url") and "preview" not in str(item.get("demo_source", "")).lower()
     )
-    return svg_doc("Deployment radar", f"{total} public projects, {deployed} deployed apps, {previews} browser previews and {source_only} source-only repositories.", 1200, 260, body)
+    previews = sum(
+        1 for item in metadata.values()
+        if item.get("demo_url") and "preview" in str(item.get("demo_source", "")).lower()
+    )
+    source_only = max(0, total - deployed - previews)
+    total_stars = sum(int(repo.get("stargazers_count", 0)) for repo in repositories)
 
+    visible = repositories[:12]
+    columns = 3
+    card_width, card_height = 356, 126
+    gap_x, gap_y = 24, 15
+    rows = max(1, (len(visible) + columns - 1) // columns)
+    first_y = 174
+    height = first_y + rows * (card_height + gap_y) + 30
+
+    body = [
+        '<text x="38" y="38" fill="#C7F464" font-family="Arial,sans-serif" font-size="10" font-weight="800" letter-spacing="3">PROJECT ATLAS / LIVE GITHUB INDEX</text>',
+        '<text x="38" y="68" fill="#F4F5F7" font-family="Arial,sans-serif" font-size="22" font-weight="900">Built in public. Tracked automatically.</text>',
+        f'<text x="38" y="91" fill="#9AA6B5" font-family="Arial,sans-serif" font-size="10">SHOWING {len(visible)} OF {total} PUBLIC PROJECTS · SORTED BY LAST PUSH</text>',
+    ]
+
+    summary = [
+        ("PUBLIC BUILDS", total, "#C7F464"),
+        ("LIVE APPS", deployed, "#73E3FF"),
+        ("PREVIEWS", previews, "#FF835C"),
+        ("SOURCE ONLY", source_only, "#A78BFA"),
+        ("TOTAL STARS", total_stars, "#E9C46A"),
+    ]
+    summary_width = 208
+    for index, (label, value, accent) in enumerate(summary):
+        x = 38 + index * 226
+        body.append(
+            f'<g><rect x="{x}" y="108" width="{summary_width}" height="52" rx="11" fill="#111822" stroke="{accent}" stroke-opacity=".48"/>'
+            f'<text x="{x + 14}" y="128" fill="{accent}" font-family="Arial,sans-serif" font-size="8.5" font-weight="800" letter-spacing="1">{label}</text>'
+            f'<text x="{x + 14}" y="149" fill="#F4F5F7" font-family="Arial,sans-serif" font-size="19" font-weight="900">{value}</text></g>'
+        )
+
+    for index, repo in enumerate(visible):
+        column, row = index % columns, index // columns
+        x = 38 + column * (card_width + gap_x)
+        y = first_y + row * (card_height + gap_y)
+        name = str(repo.get("name") or "Untitled repository")
+        description = str(repo.get("description") or "Project in the public engineering archive.")
+        if len(description) > 53:
+            description = description[:50].rstrip() + "..."
+        language = str(repo.get("language") or "MULTI-STACK").upper()
+        stars = int(repo.get("stargazers_count", 0))
+        pushed = short_date(str(repo.get("pushed_at") or repo.get("updated_at") or ""))
+        full_name = str(repo.get("full_name") or "")
+        info = metadata.get(full_name, {})
+        demo_url = str(info.get("demo_url") or "")
+        is_preview = bool(demo_url and "preview" in str(info.get("demo_source", "")).lower())
+        archived = bool(repo.get("archived", False))
+
+        if archived:
+            status, accent = "ARCHIVED", "#7F8B9B"
+        elif is_preview:
+            status, accent = "BROWSER PREVIEW", "#FF835C"
+        elif demo_url:
+            status, accent = "LIVE DEPLOYMENT", "#C7F464"
+        else:
+            status, accent = "SOURCE ONLY", "#73E3FF"
+
+        safe_name = html.escape(name[:34])
+        safe_description = html.escape(description)
+        safe_language = html.escape(language[:18])
+        safe_pushed = html.escape(pushed.upper())
+
+        body.append(
+            f'<g><rect x="{x}" y="{y}" width="{card_width}" height="{card_height}" rx="14" fill="#111822" stroke="{accent}" stroke-opacity=".58"/>'
+            f'<rect x="{x + 14}" y="{y + 13}" width="5" height="98" rx="2.5" fill="{accent}"/>'
+            f'<text x="{x + 31}" y="{y + 25}" fill="{accent}" font-family="monospace" font-size="8.5" font-weight="800" letter-spacing="1.3">{index + 1:02d} / {status}</text>'
+            f'<text x="{x + 31}" y="{y + 54}" fill="#F4F5F7" font-family="Arial,sans-serif" font-size="15" font-weight="900">{safe_name}</text>'
+            f'<text x="{x + 31}" y="{y + 75}" fill="#A5B0C0" font-family="Arial,sans-serif" font-size="9.5">{safe_description}</text>'
+            f'<path d="M{x + 31} {y + 88}H{x + card_width - 16}" stroke="#66758A" stroke-opacity=".25"/>'
+            f'<text x="{x + 31}" y="{y + 106}" fill="#73E3FF" font-family="monospace" font-size="8.5" font-weight="700">{safe_language}</text>'
+            f'<text x="{x + 176}" y="{y + 106}" fill="#E9C46A" font-family="monospace" font-size="8.5">★ {stars}</text>'
+            f'<text x="{x + card_width - 16}" y="{y + 106}" text-anchor="end" fill="#9AA6B5" font-family="monospace" font-size="8.5">{safe_pushed}</text></g>'
+        )
+
+    body.append(
+        f'<text x="1160" y="{height - 12}" text-anchor="end" fill="#7F8B9B" font-family="Arial,sans-serif" font-size="8">AUTO-SYNCED FROM GITHUB API · DEPLOYMENT URL DISCOVERY IS NOT UPTIME MONITORING</text>'
+    )
+    description = (
+        f"{total} public repositories, {deployed} live deployments, {previews} browser previews, "
+        f"{source_only} source-only projects and {total_stars} stars. The atlas is sorted by last push."
+    )
+    return svg_doc("Project atlas", description, 1200, height, "".join(body))
 
 def svg_doc(title: str, description: str, width: int, height: int, body: str) -> str:
     return f'''<?xml version="1.0" encoding="UTF-8"?>
