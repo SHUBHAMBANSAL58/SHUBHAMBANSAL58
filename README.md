@@ -70,85 +70,19 @@ My main interest is **full-stack development with applied AI**. I also enjoy exp
 <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/engineering-terminal.svg" width="100%" alt="Engineering command line visual"/>
 </div>
 
-## 02 — Projects / the build archive <a id="projects"></a>
+## 02 — Project universe / always in sync <a id="projects"></a>
 
-**Eight application builds + one interactive portfolio.** Each project below has a source repository and a demo or preview link wherever a public destination is available.
+Your public projects are now discovered automatically. Create a new public repository under this GitHub account and it will appear in this section, with its source link, description, language, stars, latest update, detected screenshot and live app link when one is available.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/project-constellation.svg" width="100%" alt="Eight project gallery"/>
+<img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/project-constellation.svg" width="100%" alt="Automatically discovered project gallery"/>
 </div>
 
-### Featured projects
+<!-- AUTO_REPOSITORIES_START -->
 
-| PROJECT | WHAT IT DOES | SOURCE | DEMO |
-|:--|:--|:--:|:--:|
-| **AETHERGRID** | Planetary and urban environmental intelligence with live data, 3D Earth exploration and explainable risk analytics. | [Code ↗](https://github.com/SHUBHAMBANSAL58/AETHERGRID) | [Launch ↗](https://aethergrid-rouge.vercel.app/) |
-| **SKILLSYNC AI** | Career intelligence workspace with resume analysis, job readiness, skill gaps and AI-guided workflows. | [Code ↗](https://github.com/SHUBHAMBANSAL58/SKILLSYNC-AI) | [Launch ↗](https://skillsync-ai-eight-beta.vercel.app/) |
-| **INKWAVE NEXUS** | AI-powered publishing studio and creator workspace with agent orchestration, task graphs and 3D visuals. | [Code ↗](https://github.com/SHUBHAMBANSAL58/INKWAVE-NEXUS) | [Launch ↗](https://inkwave-nexus.vercel.app/) |
-| **TRACENEST** | Product safety, recall intelligence, digital product passports and lifecycle management. | [Code ↗](https://github.com/SHUBHAMBANSAL58/TRACENEST) | [Launch ↗](https://tracenest.ai.studio/) |
-| **NEXORA V3** | Indian multi-vendor commerce with AI shopping assistance, customer/seller/admin journeys and GST workflows. | [Code ↗](https://github.com/SHUBHAMBANSAL58/NEXORA-V3-AI-Multi-Vendor-Marketplace) | [Launch ↗](https://nexora-v3-ai-multi-vendor-marketpla.vercel.app/) |
-| **QUIZVERSE NEXUS** | Learning and assessment ecosystem with interactive quizzes, multiplayer experiences and adaptive analytics. | [Code ↗](https://github.com/SHUBHAMBANSAL58/QuizVerse-Nexus) | [Launch ↗](https://quiz-verse-nexus.vercel.app/) |
-| **QUANTUM CORE** | Scientific and computational workspace for graphing, unit conversion and interactive visualization. | [Code ↗](https://github.com/SHUBHAMBANSAL58/QUANTUM-CORE) | [Launch ↗](https://quantum-core-weld.vercel.app/) |
-| **TASKFLOW PRO** | Productivity app for task management, priorities, deadlines, filtering and local persistence. | [Code ↗](https://github.com/SHUBHAMBANSAL58/TaskFlow-Pro) | [Browser preview ↗](https://raw.githack.com/SHUBHAMBANSAL58/TaskFlow-Pro/main/index.html) |
-| **MY PORTFOLIO** | Interactive portfolio with Three.js visuals, dark/light design system, command launcher, architecture explorer and AI assistant. | [Code ↗](https://github.com/SHUBHAMBANSAL58/Shubham-Bansal--Portfolio) | [Live portfolio ↗](https://shubham-bansal-full-stack-developer-portfolio.ai.studio/) |
+<sub>Automatic repository discovery is being initialized. Public projects will appear here on the next sync.</sub>
 
-<sub>TaskFlow Pro uses a third-party static HTML preview because its repository does not currently have an official deployment configured. The preview service is separate from GitHub and is not an uptime-guaranteed production host.</sub>
-
-### A closer look / selected interface previews
-
-<table>
-<tr>
-<td width="33%" valign="top">
-<a href="https://aethergrid-rouge.vercel.app/"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/AETHERGRID/main/docs/screenshots/command-center.png" width="100%" alt="AETHERGRID command center screenshot"/></a>
-<p align="center"><b>AETHERGRID</b><br/><a href="https://github.com/SHUBHAMBANSAL58/AETHERGRID">SOURCE</a> · <a href="https://aethergrid-rouge.vercel.app/">LIVE DEMO</a></p>
-</td>
-<td width="33%" valign="top">
-<a href="https://tracenest.ai.studio/"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/TRACENEST/main/public/assets/aistudio/WhatsApp_Image_2026-12-14_at_6.24.15_PM_83f71181.jpeg" width="100%" alt="TRACENEST interface preview"/></a>
-<p align="center"><b>TRACENEST</b><br/><a href="https://github.com/SHUBHAMBANSAL58/TRACENEST">SOURCE</a> · <a href="https://tracenest.ai.studio/">LIVE DEMO</a></p>
-</td>
-<td width="33%" valign="top">
-<a href="https://nexora-v3-ai-multi-vendor-marketpla.vercel.app/"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/NEXORA-V3-AI-Multi-Vendor-Marketplace/main/public/assets/aistudio/Screenshot__2303__91cbe140.png" width="100%" alt="NEXORA V3 interface preview"/></a>
-<p align="center"><b>NEXORA V3</b><br/><a href="https://github.com/SHUBHAMBANSAL58/NEXORA-V3-AI-Multi-Vendor-Marketplace">SOURCE</a> · <a href="https://nexora-v3-ai-multi-vendor-marketpla.vercel.app/">LIVE DEMO</a></p>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://quiz-verse-nexus.vercel.app/"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/QuizVerse-Nexus/main/public/assets/aistudio/Screenshot__2324__ff22d807.png" width="100%" alt="QuizVerse Nexus interface preview"/></a>
-<p align="center"><b>QUIZVERSE NEXUS</b><br/><a href="https://github.com/SHUBHAMBANSAL58/QuizVerse-Nexus">SOURCE</a> · <a href="https://quiz-verse-nexus.vercel.app/">LIVE DEMO</a></p>
-</td>
-<td width="33%" valign="top">
-<a href="https://quantum-core-weld.vercel.app/"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/QUANTUM-CORE/main/public/assets/aistudio/Screenshot__2322__7b207641.png" width="100%" alt="Quantum Core interface preview"/></a>
-<p align="center"><b>QUANTUM CORE</b><br/><a href="https://github.com/SHUBHAMBANSAL58/QUANTUM-CORE">SOURCE</a> · <a href="https://quantum-core-weld.vercel.app/">LIVE DEMO</a></p>
-</td>
-<td width="33%" valign="top">
-<a href="https://raw.githack.com/SHUBHAMBANSAL58/TaskFlow-Pro/main/index.html"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/TaskFlow-Pro/main/assets/screenshots/01-dashboard.png" width="100%" alt="TaskFlow Pro dashboard preview"/></a>
-<p align="center"><b>TASKFLOW PRO</b><br/><a href="https://github.com/SHUBHAMBANSAL58/TaskFlow-Pro">SOURCE</a> · <a href="https://raw.githack.com/SHUBHAMBANSAL58/TaskFlow-Pro/main/index.html">BROWSER PREVIEW</a></p>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/Shubham-Bansal--Portfolio/main/public/assets/aistudio/Screenshot__2345__35e21970.png" width="100%" alt="Portfolio interface preview"/></a>
-<p align="center"><b>MY PORTFOLIO</b><br/><a href="https://github.com/SHUBHAMBANSAL58/Shubham-Bansal--Portfolio">SOURCE</a> · <a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/">LIVE DEMO</a></p>
-</td>
-<td width="33%" valign="top">
-<div align="center">
-<img src="https://img.shields.io/badge/SKILLSYNC_AI-CAREER_INTELLIGENCE-58D6FF?style=for-the-badge&labelColor=101827" alt="SkillSync AI"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/INKWAVE_NEXUS-CREATOR_WORKSPACE-D6A84F?style=for-the-badge&labelColor=101827" alt="INKWAVE NEXUS"/>
-<br/><br/>
-<a href="https://skillsync-ai-eight-beta.vercel.app/">SKILLSYNC DEMO ↗</a><br/>
-<a href="https://inkwave-nexus.vercel.app/">INKWAVE DEMO ↗</a>
-</div>
-</td>
-<td width="33%" valign="top">
-<div align="center">
-<img src="https://img.shields.io/badge/ALL_PROJECTS-OPEN_SOURCE_ARCHIVE-E8D9B8?style=for-the-badge&labelColor=101827" alt="Project archive"/>
-<br/><br/>
-<a href="https://github.com/SHUBHAMBANSAL58?tab=repositories">BROWSE ALL REPOSITORIES ↗</a>
-</div>
-</td>
-</tr>
-</table>
+<!-- AUTO_REPOSITORIES_END -->
 
 ## 03 — Tech stack / tools in my orbit <a id="stack"></a>
 
