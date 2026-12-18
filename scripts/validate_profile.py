@@ -89,6 +89,9 @@ def main() -> int:
             errors.append("The generated project table has no deployment state or source-only fallback.")
         if "<table>" not in section or "<th>PROJECT</th>" not in section:
             errors.append("The generated project showcase is not in the compact table format.")
+        for required_column in ("<th>STACK</th>", "<th>STATUS</th>", "<th>STARS</th>", "<th>UPDATED</th>", "<th>LINKS</th>"):
+            if required_column not in section:
+                errors.append(f"Project directory is missing its {required_column} metadata column.")
         if "<img " in section:
             errors.append("Project table must not inject large screenshot tiles into the profile.")
 
@@ -139,6 +142,8 @@ def main() -> int:
         "language-landscape.svg",
         "project-radar.svg",
         "activity-heatmap.svg",
+        "engineering-terminal.svg",
+        "profile-footer.svg",
         "profile-3d-contrib/profile-night-green.svg",
         "profile-3d-contrib/profile-green.svg",
         "profile-3d-contrib/github-contribution-grid-snake.svg",
@@ -152,8 +157,10 @@ def main() -> int:
         errors.append("README still references the retired rainbow contribution theme.")
     if "project-constellation.svg" in readme:
         errors.append("README still embeds a duplicate project gallery alongside the project table.")
-    if readme.count("<img ") > 18:
-        errors.append("README exceeds the 18-image visual-density budget.")
+    if "streak-stats.demolab.com" not in readme or "github-profile-trophy.vercel.app" not in readme:
+        errors.append("README is missing the contribution streak or trophy showcase.")
+    if readme.count("<img ") > 22:
+        errors.append("README exceeds the 22-image visual-density budget.")
 
     light_snake = ROOT / "profile-3d-contrib/github-contribution-grid-snake.svg"
     dark_snake = ROOT / "profile-3d-contrib/github-contribution-grid-snake-dark.svg"
