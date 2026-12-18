@@ -1,6 +1,6 @@
 <!-- ======================= HERO ======================= -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=190&section=header&text=SHUBHAM%20BANSAL&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20%26%20AI%20Project%20Builder&descAlignY=58&descSize=18" alt="Shubham Bansal profile banner" />
+  <img width="100%" src="./profile-banner.svg" alt="Shubham Bansal — Full-Stack Developer and AI Project Builder" />
 </div>
 
 <div align="center">
