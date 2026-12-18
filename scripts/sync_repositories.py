@@ -131,11 +131,27 @@ def host_is_deployment(host: str) -> bool:
     return any(host == suffix or host.endswith("." + suffix) for suffix in DEPLOYMENT_HOSTS)
 
 
+def host_is_reserved(host: str) -> bool:
+    host = host.lower().split(":", 1)[0]
+    reserved = (
+        "github.com", "raw.githubusercontent.com", "gist.github.com",
+        "gist.githubusercontent.com", "img.shields.io",
+        "readme-typing-svg.demolab.com", "skillicons.dev",
+        "komarev.com", "avatars.githubusercontent.com",
+    )
+    return any(host == suffix or host.endswith("." + suffix) for suffix in reserved)
+
+
+def is_browser_preview_host(host: str) -> bool:
+    host = host.lower().split(":", 1)[0]
+    return host == "raw.githack.com" or host.endswith(".raw.githack.com")
+
+
 def detect_demo_url(repo: dict, readme: str) -> tuple[str, str]:
     homepage = normalise_url(str(repo.get("homepage") or ""))
     if homepage:
         host = urlparse(homepage).netloc.lower()
-        if host not in ("github.com", "www.github.com"):
+        if not host_is_reserved(host):
             return homepage, "Repository homepage"
 
     if repo.get("has_pages"):
@@ -146,33 +162,41 @@ def detect_demo_url(repo: dict, readme: str) -> tuple[str, str]:
                 return pages_url, "GitHub Pages"
 
     candidates: list[tuple[int, str, str]] = []
-    markdown_link = re.compile(r"\[([^\]]{1,100})\]\((https?://[^)\s]+)\)", re.IGNORECASE)
+    markdown_link = re.compile(r"\[([^\]]{1,120})\]\((https?://[^)\s]+)\)", re.IGNORECASE)
     for label, raw_url in markdown_link.findall(readme):
         url = normalise_url(raw_url)
         if not url:
             continue
         host = urlparse(url).netloc.lower()
-        label_is_demo = bool(re.search(r"(live|demo|website|deploy|preview|launch|open app|visit app)", label, re.I))
-        if host_is_deployment(host):
-            candidates.append((100 if label_is_demo else 80, url, "README deployment link"))
-        elif label_is_demo and host not in ("github.com", "www.github.com"):
-            candidates.append((90, url, "README labelled demo link"))
+        label_is_demo = bool(re.search(r"(live|demo|website|deploy|preview|launch|open app|visit app|browser)", label, re.I))
+        label_is_preview = bool(re.search(r"(preview|browser)", label, re.I))
 
+        if host_is_reserved(host):
+            continue
+        if is_browser_preview_host(host):
+            if label_is_preview:
+                candidates.append((95, url, "README browser preview"))
+            continue
+        if host_is_deployment(host):
+            candidates.append((150 if label_is_demo else 120, url, "README deployment link"))
+        elif label_is_demo:
+            candidates.append((110, url, "README labelled demo link"))
+
+    # Accept known deployment URLs in plain text, but never source-code hosts.
     for match in re.findall(r"https?://[^\s<>()\"']+", readme, re.IGNORECASE):
         url = normalise_url(match)
         if not url:
             continue
         host = urlparse(url).netloc.lower()
+        if host_is_reserved(host) or is_browser_preview_host(host):
+            continue
         if host_is_deployment(host):
-            candidates.append((70, url, "README deployment URL"))
+            candidates.append((80, url, "README deployment URL"))
 
     if candidates:
         candidates.sort(key=lambda item: item[0], reverse=True)
-        seen = set()
         for _, url, source in candidates:
-            if url not in seen:
-                return url, source
-            seen.add(url)
+            return url, source
     return "", ""
 
 
@@ -235,20 +259,33 @@ def build_repository_cards(repositories: list[dict], metadata: dict[str, dict]) 
         name = str(repo.get("name") or "Untitled repository")
         full_name = str(repo.get("full_name") or f"{USERNAME}/{name}")
         repo_url = str(repo.get("html_url") or f"https://github.com/{full_name}")
-        description = str(repo.get("description") or "No repository description added yet.")
-        if len(description) > 190:
-            description = description[:187].rstrip() + "..."
+        description = str(repo.get("description") or "A project in the engineering archive.")
+        if len(description) > 150:
+            description = description[:147].rstrip() + "..."
         language = str(repo.get("language") or "Multi-stack")
         stars = int(repo.get("stargazers_count", 0))
         pushed = short_date(str(repo.get("pushed_at") or repo.get("updated_at") or ""))
         info = metadata.get(full_name, {})
-        demo_url = info.get("demo_url", "")
-        screenshot = info.get("screenshot", "")
+        demo_url = str(info.get("demo_url") or "")
+        demo_source = str(info.get("demo_source") or "")
+        screenshot = str(info.get("screenshot") or "")
         archived = bool(repo.get("archived", False))
-        status = "ARCHIVED" if archived else ("DEMO LINK FOUND" if demo_url else "SOURCE AVAILABLE")
+        is_preview = bool(demo_url and ("preview" in demo_source.lower()))
+        if archived:
+            status = "ARCHIVED"
+            status_color = "#7F8B9B"
+        elif is_preview:
+            status = "BROWSER PREVIEW"
+            status_color = "#FF835C"
+        elif demo_url:
+            status = "DEPLOYED APP"
+            status_color = "#C7F464"
+        else:
+            status = "SOURCE ONLY"
+            status_color = "#73E3FF"
 
         inner = [
-            f'<div align="right"><sub>BUILD {index:02d} / {"ARCHIVED" if archived else ("DEMO LINK" if demo_url else "SOURCE ONLY")}</sub></div>'
+            f'<div align="right"><sub>BUILD {index:02d} / <span>{status}</span></sub></div>'
         ]
         if screenshot:
             preview_target = demo_url or repo_url
@@ -257,59 +294,61 @@ def build_repository_cards(repositories: list[dict], metadata: dict[str, dict]) 
                 f'<img src="{html.escape(screenshot, quote=True)}" width="100%" '
                 f'alt="{html.escape(name, quote=True)} project preview"/></a>'
             )
-        inner.append(
-            f'<h3><a href="{html.escape(repo_url, quote=True)}">{html.escape(name)}</a></h3>'
-        )
+        inner.append(f'<h3><a href="{html.escape(repo_url, quote=True)}">{html.escape(name)}</a></h3>')
         inner.append(f'<p>{html.escape(description)}</p>')
         inner.append(
             f'<p><code>{html.escape(language)}</code> &nbsp;·&nbsp; '
-            f'⭐ {stars} &nbsp;·&nbsp; Updated {html.escape(pushed)} '
-            f'&nbsp;·&nbsp; <sub>{status}</sub></p>'
+            f'⭐ {stars} &nbsp;·&nbsp; Updated {html.escape(pushed)}</p>'
         )
         source_badge = (
             f'<a href="{html.escape(repo_url, quote=True)}">'
-            '<img src="https://img.shields.io/badge/VIEW_SOURCE-203149?style=for-the-badge&logo=github&logoColor=white" alt="View source"/></a>'
+            '<img src="https://img.shields.io/badge/SOURCE_CODE-222B36?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a>'
         )
-        if demo_url:
-            demo_badge = (
+        if demo_url and is_preview:
+            action_badge = (
                 f'<a href="{html.escape(demo_url, quote=True)}">'
-                '<img src="https://img.shields.io/badge/OPEN_DEMO-66F2CF?style=for-the-badge&logo=googlechrome&logoColor=07111C" alt="Open project demo"/></a>'
+                '<img src="https://img.shields.io/badge/OPEN_PREVIEW-FF835C?style=for-the-badge&logo=googlechrome&logoColor=11151B" alt="Open browser preview"/></a>'
             )
-            inner.append(f'<p>{source_badge} &nbsp; {demo_badge}</p>')
+            inner.append(f'<p>{action_badge} &nbsp; {source_badge}</p>')
+        elif demo_url:
+            action_badge = (
+                f'<a href="{html.escape(demo_url, quote=True)}">'
+                '<img src="https://img.shields.io/badge/OPEN_LIVE_APP-C7F464?style=for-the-badge&logo=googlechrome&logoColor=11151B" alt="Open deployed app"/></a>'
+            )
+            inner.append(f'<p>{action_badge} &nbsp; {source_badge}</p>')
         else:
-            inner.append(
-                f'<p>{source_badge} &nbsp; <sub>NO DEPLOYMENT URL DETECTED</sub></p>'
-            )
-        cards.append("<td width=\"50%\" valign=\"top\">\n" + "\n".join(inner) + "\n</td>")
+            inner.append(f'<p>{source_badge} &nbsp; <sub>NO DEPLOYMENT URL DETECTED</sub></p>')
+        cards.append('<td width="50%" valign="top">\n' + "\n".join(inner) + "\n</td>")
 
     rows = []
     for index in range(0, len(cards), 2):
         second = cards[index + 1] if index + 1 < len(cards) else '<td width="50%"></td>'
         rows.append("<tr>\n" + cards[index] + "\n" + second + "\n</tr>")
     table = "<table>\n" + "\n".join(rows) + "\n</table>" if rows else (
-        "<p>No public repositories found yet. Public projects will appear here automatically.</p>"
+        "<p>No public repositories found yet. New public builds will appear here automatically.</p>"
     )
 
+    deployed = sum(1 for item in metadata.values() if item.get("demo_url") and "preview" not in str(item.get("demo_source", "")).lower())
+    previews = sum(1 for item in metadata.values() if item.get("demo_url") and "preview" in str(item.get("demo_source", "")).lower())
     return (
-        f'<div align="center"><b>{len(repositories)} PUBLIC PROJECTS · {sum(1 for item in metadata.values() if item.get("demo_url"))} DEMO LINKS DETECTED</b>'
-        f'<br/><sub>Last synchronized: {updated} · Automatic hourly sync</sub></div>\n\n'
+        f'<div align="center"><b>{len(repositories)} PUBLIC PROJECTS · {deployed} DEPLOYED APPS · {previews} BROWSER PREVIEWS</b>'
+        f'<br/><sub>Synced {updated} · Automatic hourly discovery</sub></div>\n\n'
         + table
-        + "\n\n<sub>Every public, non-fork repository owned by this account is discovered automatically. "
-          "Live links are detected from repository homepage settings, enabled GitHub Pages, "
-          "or deployment links in each repository README. Projects without a detected deployment "
-          "still appear with their source link; no demo URL is invented.</sub>"
+        + "\n\n<sub>Public, non-fork repositories are discovered automatically. Deployed app URLs come from repository homepage settings, GitHub Pages or explicit deployment links. Explicit browser previews are labelled separately. No URL is fabricated.</sub>"
     )
 
 
 def build_project_gallery_svg(repositories: list[dict], metadata: dict[str, dict], updated: str) -> str:
     visible = repositories[:15]
     columns = 3
-    card_w, card_h, gap_x, gap_y = 360, 116, 24, 16
+    card_w, card_h, gap_x, gap_y = 360, 118, 24, 15
     rows = max(1, (len(visible) + columns - 1) // columns)
     height = 104 + rows * (card_h + gap_y) + 28
+    deployed = sum(1 for item in metadata.values() if item.get("demo_url") and "preview" not in str(item.get("demo_source", "")).lower())
+    previews = sum(1 for item in metadata.values() if item.get("demo_url") and "preview" in str(item.get("demo_source", "")).lower())
     body = [
-        '<text x="38" y="38" fill="#66F2CF" font-family="Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="3">AUTOMATIC PROJECT DISCOVERY / PUBLIC REPOSITORIES</text>',
-        f'<text x="38" y="68" fill="#F4F6F9" font-family="Arial,sans-serif" font-size="20" font-weight="800">{len(repositories)} repositories found · newest updates first</text>',
+        '<text x="38" y="38" fill="#C7F464" font-family="Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="3">THE PROJECT UNIVERSE / LIVE REPOSITORY INDEX</text>',
+        f'<text x="38" y="68" fill="#F4F5F7" font-family="Arial,sans-serif" font-size="20" font-weight="800">{len(repositories)} public builds · {deployed} deployed apps · {previews} previews</text>',
     ]
     for index, repo in enumerate(visible):
         col, row = index % columns, index // columns
@@ -317,59 +356,59 @@ def build_project_gallery_svg(repositories: list[dict], metadata: dict[str, dict
         y = 88 + row * (card_h + gap_y)
         full_name = str(repo.get("full_name") or "")
         name = str(repo.get("name") or "Untitled")
-        description = str(repo.get("description") or "No description added yet.")
-        description = description[:49].rstrip() + ("…" if len(description) > 49 else "")
+        description = str(repo.get("description") or "Project in the public engineering archive.")
+        description = description[:48].rstrip() + ("…" if len(description) > 48 else "")
         lang = str(repo.get("language") or "MULTI-STACK").upper()[:18]
         info = metadata.get(full_name, {})
-        demo = bool(info.get("demo_url"))
-        status = "LIVE APP DETECTED" if demo else "SOURCE REPOSITORY"
-        border = "#66F2CF" if demo else "#66D9FF"
+        demo_url = str(info.get("demo_url") or "")
+        is_preview = bool(demo_url and "preview" in str(info.get("demo_source", "")).lower())
+        status = "BROWSER PREVIEW" if is_preview else ("DEPLOYED APP" if demo_url else "SOURCE ONLY")
+        border = "#FF835C" if is_preview else ("#C7F464" if demo_url else "#73E3FF")
         stars = int(repo.get("stargazers_count", 0))
         body.append(
-            f'<rect x="{x}" y="{y}" width="{card_w}" height="{card_h}" rx="14" fill="#0D1B30" stroke="{border}" stroke-opacity=".8"/>'
-            f'<text x="{x + 16}" y="{y + 25}" fill="#66F2CF" font-family="monospace" font-size="9" letter-spacing="1.4">{index + 1:02d} / REPOSITORY</text>'
-            f'<text x="{x + 16}" y="{y + 53}" fill="#F4F6F9" font-family="Arial,sans-serif" font-size="17" font-weight="800">{html.escape(name[:30])}</text>'
-            f'<text x="{x + 16}" y="{y + 75}" fill="#9AABC2" font-family="Arial,sans-serif" font-size="10">{html.escape(description)}</text>'
-            f'<text x="{x + 16}" y="{y + 100}" fill="#66D9FF" font-family="Arial,sans-serif" font-size="9" font-weight="700">{html.escape(lang)}</text>'
-            f'<text x="{x + 176}" y="{y + 100}" fill="#B89CFF" font-family="Arial,sans-serif" font-size="9">STAR {stars}</text>'
-            f'<text x="{x + 342}" y="{y + 25}" text-anchor="end" fill="{border}" font-family="Arial,sans-serif" font-size="8" font-weight="700">{status}</text>'
+            f'<rect x="{x}" y="{y}" width="{card_w}" height="{card_h}" rx="14" fill="#111822" stroke="{border}" stroke-opacity=".8"/>'
+            f'<text x="{x + 16}" y="{y + 24}" fill="{border}" font-family="monospace" font-size="9" letter-spacing="1.4">{index + 1:02d} / {status}</text>'
+            f'<text x="{x + 16}" y="{y + 53}" fill="#F4F5F7" font-family="Arial,sans-serif" font-size="16" font-weight="800">{html.escape(name[:31])}</text>'
+            f'<text x="{x + 16}" y="{y + 76}" fill="#A5B0C0" font-family="Arial,sans-serif" font-size="10">{html.escape(description)}</text>'
+            f'<text x="{x + 16}" y="{y + 101}" fill="#73E3FF" font-family="Arial,sans-serif" font-size="9" font-weight="700">{html.escape(lang)}</text>'
+            f'<text x="{x + 176}" y="{y + 101}" fill="#A78BFA" font-family="Arial,sans-serif" font-size="9">STAR {stars}</text>'
         )
     body.append(
-        f'<text x="1165" y="{height - 16}" text-anchor="end" fill="#8294AC" font-family="Arial,sans-serif" font-size="8">SYNCED {html.escape(updated)} · SHOWING {len(visible)} OF {len(repositories)}</text>'
+        f'<text x="1165" y="{height - 15}" text-anchor="end" fill="#7F8B9B" font-family="Arial,sans-serif" font-size="8">SYNCED {html.escape(updated)} · SHOWING {len(visible)} OF {len(repositories)}</text>'
     )
-    return svg_doc("Auto-discovered project gallery", "Automatically detected public GitHub repositories and deployment status.", 1200, height, "".join(body))
+    return svg_doc("Project universe", "Automatically discovered public repositories, deployment links and browser previews.", 1200, height, "".join(body))
 
 
 def build_project_radar_svg(repositories: list[dict], metadata: dict[str, dict], updated: str) -> str:
-    visible = repositories[:18]
-    columns = 3
-    row_h = 44
-    rows = max(1, (len(visible) + columns - 1) // columns)
-    height = 122 + rows * row_h + 28
-    body = [
-        '<text x="44" y="42" fill="#66F2CF" font-family="Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="3">REPOSITORY RADAR / GITHUB API</text>',
-        f'<text x="44" y="73" fill="#F4F6F9" font-family="Arial,sans-serif" font-size="20" font-weight="800">Automatic discovery · {len(repositories)} public projects</text>',
-    ]
-    for index, repo in enumerate(visible):
-        col, row = index % columns, index // columns
-        x = 38 + col * 464
-        y = 100 + row * row_h
-        name = str(repo.get("name") or "Untitled")[:28]
-        language = str(repo.get("language") or "Multi-stack")[:14]
-        stars = int(repo.get("stargazers_count", 0))
-        info = metadata.get(str(repo.get("full_name") or ""), {})
-        state = "LIVE" if info.get("demo_url") else "SOURCE"
-        body.append(
-            f'<rect x="{x}" y="{y}" width="438" height="34" rx="8" fill="#FFFFFF" fill-opacity=".035" stroke="#354C6D" stroke-opacity=".8"/>'
-            f'<text x="{x + 12}" y="{y + 22}" fill="#F4F6F9" font-family="Arial,sans-serif" font-size="11" font-weight="700">{html.escape(name)}</text>'
-            f'<text x="{x + 238}" y="{y + 22}" fill="#66D9FF" font-family="Arial,sans-serif" font-size="9">{html.escape(language)}</text>'
-            f'<text x="{x + 345}" y="{y + 22}" fill="#B89CFF" font-family="Arial,sans-serif" font-size="9">★ {stars}</text>'
-            f'<text x="{x + 425}" y="{y + 22}" text-anchor="end" fill="#66F2CF" font-family="Arial,sans-serif" font-size="8" font-weight="700">{state}</text>'
-        )
-    body.append(
-        f'<text x="1380" y="{height - 13}" text-anchor="end" fill="#8294AC" font-family="Arial,sans-serif" font-size="8">REFRESHED {html.escape(updated)} · SHOWING {len(visible)} OF {len(repositories)}</text>'
+    total = len(repositories)
+    deployed = sum(1 for item in metadata.values() if item.get("demo_url") and "preview" not in str(item.get("demo_source", "")).lower())
+    previews = sum(1 for item in metadata.values() if item.get("demo_url") and "preview" in str(item.get("demo_source", "")).lower())
+    source_only = max(0, total - deployed - previews)
+    stars = sum(int(repo.get("stargazers_count", 0)) for repo in repositories)
+    circumference = 2 * 3.141592653589793 * 64
+    arc = circumference * deployed / total if total else 0
+    body = (
+        '<text x="42" y="38" fill="#C7F464" font-family="Arial,sans-serif" font-size="10" font-weight="800" letter-spacing="3">DEPLOYMENT RADAR / GITHUB API</text>'
+        '<text x="42" y="68" fill="#F4F5F7" font-family="Arial,sans-serif" font-size="21" font-weight="800">Every build. One launchpad.</text>'
+        '<circle cx="210" cy="158" r="64" fill="none" stroke="#283240" stroke-width="13"/>'
+        f'<circle cx="210" cy="158" r="64" fill="none" stroke="#C7F464" stroke-width="13" stroke-linecap="round" stroke-dasharray="{arc:.1f} {circumference:.1f}" transform="rotate(-90 210 158)"/>'
+        f'<text x="210" y="153" text-anchor="middle" fill="#F4F5F7" font-family="Arial,sans-serif" font-size="34" font-weight="900">{deployed}</text>'
+        '<text x="210" y="176" text-anchor="middle" fill="#A5B0C0" font-family="Arial,sans-serif" font-size="9" font-weight="700">DEPLOYED</text>'
+        f'<g><rect x="380" y="102" width="175" height="104" rx="15" fill="#111822" stroke="#C7F464" stroke-opacity=".65"/>'
+        f'<text x="402" y="135" fill="#C7F464" font-family="Arial,sans-serif" font-size="10" font-weight="800" letter-spacing="1.5">PUBLIC BUILDS</text>'
+        f'<text x="402" y="180" fill="#F4F5F7" font-family="Arial,sans-serif" font-size="34" font-weight="900">{total}</text></g>'
+        f'<g><rect x="580" y="102" width="175" height="104" rx="15" fill="#111822" stroke="#FF835C" stroke-opacity=".7"/>'
+        f'<text x="602" y="135" fill="#FF835C" font-family="Arial,sans-serif" font-size="10" font-weight="800" letter-spacing="1.5">BROWSER PREVIEWS</text>'
+        f'<text x="602" y="180" fill="#F4F5F7" font-family="Arial,sans-serif" font-size="34" font-weight="900">{previews}</text></g>'
+        f'<g><rect x="780" y="102" width="175" height="104" rx="15" fill="#111822" stroke="#73E3FF" stroke-opacity=".7"/>'
+        f'<text x="802" y="135" fill="#73E3FF" font-family="Arial,sans-serif" font-size="10" font-weight="800" letter-spacing="1.5">SOURCE ONLY</text>'
+        f'<text x="802" y="180" fill="#F4F5F7" font-family="Arial,sans-serif" font-size="34" font-weight="900">{source_only}</text></g>'
+        f'<g><rect x="980" y="102" width="175" height="104" rx="15" fill="#111822" stroke="#A78BFA" stroke-opacity=".7"/>'
+        f'<text x="1002" y="135" fill="#A78BFA" font-family="Arial,sans-serif" font-size="10" font-weight="800" letter-spacing="1.5">TOTAL STARS</text>'
+        f'<text x="1002" y="180" fill="#F4F5F7" font-family="Arial,sans-serif" font-size="34" font-weight="900">{stars}</text></g>'
+        f'<text x="1158" y="238" text-anchor="end" fill="#7F8B9B" font-family="Arial,sans-serif" font-size="8">REFRESHED {html.escape(updated)} · LINKS DISCOVERED, NOT UPTIME-MONITORED</text>'
     )
-    return svg_doc("Live repository radar", "Public repository names, languages, stars and detected deployment status.", 1440, height, "".join(body))
+    return svg_doc("Deployment radar", f"{total} public projects, {deployed} deployed apps, {previews} browser previews and {source_only} source-only repositories.", 1200, 260, body)
 
 
 def svg_doc(title: str, description: str, width: int, height: int, body: str) -> str:
@@ -378,13 +417,13 @@ def svg_doc(title: str, description: str, width: int, height: int, body: str) ->
 <title id="title">{html.escape(title)}</title>
 <desc id="desc">{html.escape(description)}</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080D16"/><stop offset="1" stop-color="#172235"/></linearGradient>
- <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#A8B7C9" stroke-opacity=".05"/></pattern>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090C12"/><stop offset="1" stop-color="#171D28"/></linearGradient>
+ <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#A5B0C0" stroke-opacity=".055"/></pattern>
 </defs>
 <rect width="{width}" height="{height}" rx="22" fill="url(#bg)"/>
 <rect width="{width}" height="{height}" rx="22" fill="url(#grid)"/>
 {body}
-<rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="21" fill="none" stroke="#66F2CF" stroke-opacity=".28"/>
+<rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="21" fill="none" stroke="#C7F464" stroke-opacity=".28"/>
 </svg>
 '''
 
