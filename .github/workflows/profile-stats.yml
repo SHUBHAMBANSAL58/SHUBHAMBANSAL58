@@ -49,8 +49,8 @@ jobs:
           github_user_name: SHUBHAMBANSAL58
           github_token: ${{ github.token }}
           outputs: |
-            profile-3d-contrib/github-contribution-grid-snake.svg?palette=github&color_snake=%23D6A84F
-            profile-3d-contrib/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23B6F36C
+            profile-3d-contrib/github-contribution-grid-snake.svg?palette=github&color_snake=%23C7F464
+            profile-3d-contrib/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%2373E3FF
 
       - name: Commit refreshed profile experiences
         run: |
@@ -61,6 +61,17 @@ jobs:
             echo "Profile assets are already up to date."
           else
             git commit -m "chore(profile): refresh analytics and contribution visuals"
-            git pull --rebase origin main
-            git push
+            # Rebase and retry to tolerate a concurrent profile update.
+            for attempt in 1 2 3 4 5; do
+              git fetch origin main
+              git rebase origin/main
+              if git push; then
+                echo "Profile telemetry pushed successfully."
+                exit 0
+              fi
+              echo "Push race detected; retrying (\${attempt}/5)."
+              sleep $((attempt * 2))
+            done
+            echo "Unable to push profile telemetry after five attempts."
+            exit 1
           fi
