@@ -1,29 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="320" viewBox="0 0 1440 320" role="img" aria-labelledby="title desc">
-<title id="title">Shubham Bansal — Interactive Portfolio</title>
-<desc id="desc">A premium graphite, lime and cyan launch card for an interactive developer portfolio.</desc>
-<defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070B0E"/><stop offset=".55" stop-color="#111A20"/><stop offset="1" stop-color="#15172A"/></linearGradient>
- <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#D9FF72"/><stop offset=".52" stop-color="#8FE7BD"/><stop offset="1" stop-color="#55DDE0"/></linearGradient>
- <radialGradient id="halo"><stop stop-color="#B6F36C" stop-opacity=".28"/><stop offset="1" stop-color="#B6F36C" stop-opacity="0"/></radialGradient>
- <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#B6F36C" stroke-opacity=".065"/></pattern>
- <filter id="blur"><feGaussianBlur stdDeviation="30"/></filter>
-</defs>
-<rect width="1440" height="320" rx="24" fill="url(#bg)"/><rect width="1440" height="320" rx="24" fill="url(#grid)"/>
-<ellipse cx="1165" cy="160" rx="385" ry="230" fill="url(#halo)" filter="url(#blur)"/>
-<g transform="translate(1170 160)" fill="none" stroke="url(#accent)">
- <path d="M0 -132 L112 -66 L112 66 L0 132 L-112 66 L-112 -66 Z" stroke-width="2" stroke-opacity=".8"/>
- <path d="M0 -132V0L112 66M0 0L-112 66M0 0V132M-112 -66L0 0L112 -66" stroke-width="1.5" stroke-opacity=".65"/>
- <ellipse rx="210" ry="61" transform="rotate(-25)" stroke-dasharray="3 12" stroke-opacity=".7"/>
- <ellipse rx="185" ry="55" transform="rotate(55)" stroke-dasharray="2 10" stroke-opacity=".5"/>
-</g>
-<g fill="#D9FF72"><circle cx="977" cy="60" r="4"/><circle cx="1370" cy="80" r="3"/><circle cx="1350" cy="260" r="4"/><circle cx="1025" cy="268" r="2.5"/></g>
-<g transform="translate(72 52)">
- <text x="0" y="0" fill="#B6F36C" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="850" letter-spacing="3">LIVE PORTFOLIO / INTERACTIVE BUILD</text>
- <text x="0" y="65" fill="#F4F7F2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="44" font-weight="850" letter-spacing="-1.4">Not just a resume.</text>
- <text x="0" y="113" fill="#F4F7F2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="44" font-weight="850" letter-spacing="-1.4">Explore the engineering behind the work.</text>
- <text x="0" y="156" fill="#B5C2BE" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">3D visuals · AI assistant · project case studies · architecture explorer</text>
- <rect x="0" y="194" width="260" height="48" rx="24" fill="url(#accent)"/>
- <text x="130" y="224" text-anchor="middle" fill="#07110E" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="900" letter-spacing="1">ENTER THE PORTFOLIO ↗</text>
-</g>
-<rect x="1" y="1" width="1438" height="318" rx="23" fill="none" stroke="#B6F36C" stroke-opacity=".22"/>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="250" viewBox="0 0 1440 250" role="img" aria-labelledby="title desc">
+<title id="title">Interactive portfolio spotlight</title><desc id="desc">A launch panel for the interactive developer portfolio.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090C12"/><stop offset=".58" stop-color="#171D28"/><stop offset="1" stop-color="#1B1518"/></linearGradient><linearGradient id="accent"><stop stop-color="#C7F464"/><stop offset=".55" stop-color="#73E3FF"/><stop offset="1" stop-color="#FF835C"/></linearGradient><radialGradient id="halo"><stop stop-color="#C7F464" stop-opacity=".22"/><stop offset="1" stop-color="#C7F464" stop-opacity="0"/></radialGradient></defs>
+<rect width="1440" height="250" rx="22" fill="url(#bg)" stroke="#343F4E"/>
+<ellipse cx="1170" cy="125" rx="320" ry="190" fill="url(#halo)"/>
+<g transform="translate(1150 125)" fill="none" stroke="url(#accent)"><path d="M0 -85 74 -42V42L0 85 -74 42V-42Z" stroke-width="2"/><path d="M0 -85V0L74 42M0 0 -74 42M0 0V85M-74 -42 0 0 74 -42" stroke-width="1.5"/><ellipse rx="145" ry="42" transform="rotate(-25)" stroke-dasharray="3 9"/><ellipse rx="140" ry="40" transform="rotate(58)" stroke-dasharray="2 10"/></g>
+<g font-family="Arial,sans-serif"><text x="62" y="55" fill="#C7F464" font-size="10" font-weight="800" letter-spacing="3">PORTFOLIO / INTERACTIVE SHOWCASE</text><text x="62" y="111" fill="#F4F5F7" font-size="38" font-weight="900">Explore the work.</text><text x="62" y="151" fill="#B5BFCC" font-size="15">Projects, product thinking, interface experiments and engineering details.</text><rect x="62" y="180" width="250" height="42" rx="21" fill="url(#accent)"/><text x="187" y="207" text-anchor="middle" fill="#11151B" font-size="12" font-weight="900" letter-spacing="1">ENTER PORTFOLIO ↗</text><text x="1380" y="222" text-anchor="end" fill="#8D99A8" font-size="9" letter-spacing="2">OPEN THE INTERACTIVE EXPERIENCE</text></g>
+<rect x="1" y="1" width="1438" height="248" rx="21" fill="none" stroke="url(#accent)" stroke-opacity=".23"/>
 </svg>
