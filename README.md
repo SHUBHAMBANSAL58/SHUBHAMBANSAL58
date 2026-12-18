@@ -1,237 +1,217 @@
-<!-- SHUBHAM BANSAL | PERSONAL ENGINEERING SHOWCASE -->
+<!-- SHUBHAM BANSAL / ENGINEERING PROFILE — EDITION 02 -->
 <div align="center">
-  <a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/">
-    <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-banner.svg" width="100%" alt="Shubham Bansal — Software, AI and Creative Technology" />
-  </a>
-  <br/>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=850&color=B6F36C&center=true&vCenter=true&width=980&height=55&lines=Computer+Science+Student;Full-Stack+%2B+AI+Project+Builder;Turning+Ideas+Into+Working+Products;Exploring+3D+Graphics+%26+Creative+Technology;Always+Learning.+Always+Building." alt="Animated developer introduction" />
-  <br/>
-  <img src="https://komarev.com/ghpvc/?username=SHUBHAMBANSAL58&label=PROFILE%20VIEWS&color=84CC16&style=for-the-badge" alt="Profile views" />
-  <a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/"><img src="https://img.shields.io/badge/PORTFOLIO-ENTER_THE_LAB-111827?style=for-the-badge&logo=vercel&logoColor=B6F36C" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/shubham-bansal-600099424"><img src="https://img.shields.io/badge/LINKEDIN-LET'S_CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/SHUBHAMBANSAL58?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-EXPLORE_ALL-181717?style=for-the-badge&logo=github&logoColor=white" alt="Projects" /></a>
+<a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-banner.svg" width="100%" alt="Shubham Bansal — Build beyond the obvious"/></a>
+<br/><br/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2300&pause=700&color=FF9A61&center=true&vCenter=true&width=950&height=48&lines=COMPUTER+SCIENCE+%2F+ENGINEERING;FULL-STACK+%2B+APPLIED+AI;BUILDING+PRODUCTS%2C+NOT+JUST+PAGES;EXPLORING+3D%2C+DATA+%26+SYSTEMS;LEARN.+BUILD.+BREAK.+IMPROVE." alt="Animated engineering identity"/>
+<br/>
+<img src="https://komarev.com/ghpvc/?username=SHUBHAMBANSAL58&label=VISITORS&color=FF874B&style=flat-square" alt="Profile visitors"/>
+<img src="https://img.shields.io/badge/STATUS-ALWAYS_BUILDING-111923?style=flat-square&labelColor=FF874B&color=111923" alt="Always building"/>
+<a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/"><img src="https://img.shields.io/badge/PORTFOLIO-OPEN_LAB-111923?style=flat-square&logo=vercel&logoColor=FF9A61" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/shubham-bansal-600099424"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-111923?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/></a>
+<a href="https://github.com/SHUBHAMBANSAL58?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-EXPLORE-111923?style=flat-square&logo=github&logoColor=white" alt="Repositories"/></a>
 </div>
 
-<h2 align="center">I build at the intersection of software, AI and creative technology.</h2>
-
-<p align="center">
-  <b>Computer Science Student</b> &nbsp; • &nbsp;
-  <b>Full-Stack Development</b> &nbsp; • &nbsp;
-  <b>Applied AI</b> &nbsp; • &nbsp;
-  <b>Interactive 3D</b>
-</p>
+<div align="center">
+<h2>SOFTWARE × AI × CREATIVE TECHNOLOGY</h2>
+<p><b>I turn ambitious ideas into experiments, interfaces and working products.</b></p>
+<p><sub>GHAZIABAD, INDIA / B.TECH CSE / OPEN TO LEARNING & COLLABORATION</sub></p>
+</div>
 
 <div align="center">
-  <a href="#-about-me">ABOUT</a> &nbsp; ◈ &nbsp;
-  <a href="#-featured-projects">PROJECTS</a> &nbsp; ◈ &nbsp;
-  <a href="#-tech-stack">TECH STACK</a> &nbsp; ◈ &nbsp;
-  <a href="#-github-dashboard">GITHUB DASHBOARD</a> &nbsp; ◈ &nbsp;
-  <a href="#-contribution-universe">CONTRIBUTION UNIVERSE</a> &nbsp; ◈ &nbsp;
-  <a href="#-connect">CONNECT</a>
+<a href="#about">01 / ABOUT</a> ◇ <a href="#work">02 / SELECTED WORK</a> ◇ <a href="#stack">03 / TOOLKIT</a> ◇ <a href="#dashboard">04 / LIVE DASHBOARD</a> ◇ <a href="#connect">05 / CONNECT</a>
 </div>
 
 ---
 
-## 👨‍🚀 About me
+## 01 — The person behind the commits <a id="about"></a>
 
-- 🎓 B.Tech Computer Science &amp; Engineering student at **IMS Engineering College**.
-- 💻 Interested in building complete products across frontend, backend, databases and AI integrations.
-- 🧠 I enjoy transforming ambitious concepts into working web applications and useful engineering tools.
-- 🌌 Exploring Three.js, WebGL, interactive graphics, data visualization and modern UI engineering.
-- 📚 Currently strengthening **C++**, **Data Structures &amp; Algorithms**, and core computer science fundamentals.
-- 🤝 Interested in meaningful collaborations, internships, open-source learning and building with other developers.
+I'm **Shubham Bansal**, a Computer Science & Engineering student at **IMS Engineering College**. I enjoy exploring the full journey from an idea to a usable digital product — interface, application logic, data, integrations and the details that make the experience feel complete.
 
-> I care about products that look considered, work reliably, and solve a real problem. The goal is to understand the engineering — not just make something look impressive.
+- **Building:** full-stack web applications and AI-assisted product experiences.
+- **Exploring:** interactive 3D, WebGL, data visualization and modern interface engineering.
+- **Learning now:** C++, Data Structures & Algorithms, problem-solving and CS fundamentals.
+- **Interested in:** meaningful projects, open-source collaboration, internships and engineering communities.
 
-## 🌐 Portfolio command center
+> A feature is not finished because it looks finished. It is finished when its flow works, its failure states make sense and the user can rely on it.
 
-<div align="center">
-  <a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/">
-    <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/portfolio-spotlight.svg" width="100%" alt="Launch the interactive Shubham Bansal portfolio" />
-  </a>
-</div>
+<div align="center"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/engineering-terminal.svg" width="100%" alt="Animated engineering terminal — define, ship, learn and repeat"/></div>
 
-My portfolio is the interactive home for my work, project stories and engineering interests.
+## 02 — Selected work / the build gallery <a id="work"></a>
 
-**Explore the documented experience:** Three.js hero environment · dark/light design system · AI portfolio assistant · featured project explorer · responsive preview experiences · case studies · architecture explorer · contact workflows.
-
-<div align="center">
-  <a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/"><img src="https://img.shields.io/badge/OPEN_LIVE_PORTFOLIO-B6F36C?style=for-the-badge&logo=googlechrome&logoColor=101820" alt="Open live portfolio" /></a>
-  <a href="https://github.com/SHUBHAMBANSAL58/Shubham-Bansal--Portfolio"><img src="https://img.shields.io/badge/VIEW_PORTFOLIO_SOURCE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio source code" /></a>
-</div>
-
----
-
-## 🚀 Featured projects
-
-A selection of builds across environmental intelligence, career technology, product safety, commerce, education and scientific computing.
+A curated selection across environmental intelligence, career technology, product safety, commerce, learning and scientific computing. Open a source repository to inspect the implementation; use a live demo where one is available.
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌍 AETHERGRID</h3>
-      <strong>Planetary &amp; Urban Environmental Intelligence</strong><br/><br/>
-      Environmental data exploration, 3D WebGL Earth visualization, multi-source context, explainable risk analytics and research-oriented decision workflows.<br/><br/>
-      <sub>TypeScript · React · 3D · Environmental Data · AI Evaluation</sub><br/><br/>
-      <a href="https://github.com/SHUBHAMBANSAL58/AETHERGRID"><img src="https://img.shields.io/badge/SOURCE-181717?style=flat-square&logo=github&logoColor=white" alt="Source" /></a>
-      <a href="https://aethergrid-rouge.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧭 SKILLSYNC AI</h3>
-      <strong>AI Career Intelligence &amp; Job Readiness</strong><br/><br/>
-      Resume intelligence, ATS tooling, job matching, skill discovery, interview practice, multi-agent assistance and structured learning journeys.<br/><br/>
-      <sub>React · Gemini · Firebase · GraphRAG · Three.js</sub><br/><br/>
-      <a href="https://github.com/SHUBHAMBANSAL58/SKILLSYNC-AI"><img src="https://img.shields.io/badge/SOURCE-181717?style=flat-square&logo=github&logoColor=white" alt="Source" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛡️ TRACENEST</h3>
-      <strong>Product Safety &amp; Recall Intelligence</strong><br/><br/>
-      Product lifecycle workflows, recall discovery, digital product passports, structured evidence, investigation tools and spatial product experiences.<br/><br/>
-      <sub>React · Express · Gemini · Firebase · Three.js</sub><br/><br/>
-      <a href="https://github.com/SHUBHAMBANSAL58/TRACENEST"><img src="https://img.shields.io/badge/SOURCE-181717?style=flat-square&logo=github&logoColor=white" alt="Source" /></a>
-      <a href="https://tracenest.ai.studio/"><img src="https://img.shields.io/badge/LIVE_DEMO-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="Live demo" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛒 NEXORA V3</h3>
-      <strong>AI-Assisted Multi-Vendor Marketplace</strong><br/><br/>
-      Customer, seller and admin journeys, product discovery, marketplace operations, checkout workflows and intelligent shopping assistance concepts.<br/><br/>
-      <sub>React · Express · PostgreSQL · Firebase · Gemini</sub><br/><br/>
-      <a href="https://github.com/SHUBHAMBANSAL58/NEXORA-V3-AI-Multi-Vendor-Marketplace"><img src="https://img.shields.io/badge/SOURCE-181717?style=flat-square&logo=github&logoColor=white" alt="Source" /></a>
-      <a href="https://nexora-v3-ai-multi-vendor-marketpla.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧠 QUIZVERSE NEXUS</h3>
-      <strong>Assessment &amp; Interactive Learning Arena</strong><br/><br/>
-      Assessment authoring, multiplayer quiz experiences, adaptive practice, learning analytics, educational simulations and AI-assisted workflows.<br/><br/>
-      <sub>React · WebSockets · SQLite · D3.js · Three.js</sub><br/><br/>
-      <a href="https://github.com/SHUBHAMBANSAL58/QuizVerse-Nexus"><img src="https://img.shields.io/badge/SOURCE-181717?style=flat-square&logo=github&logoColor=white" alt="Source" /></a>
-      <a href="https://quiz-verse-nexus.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚛️ QUANTUM CORE</h3>
-      <strong>Scientific Computing &amp; Engineering Workspace</strong><br/><br/>
-      Interactive mathematics, physics and engineering tools, simulation workflows, computational experiments, graphs and 3D visualization.<br/><br/>
-      <sub>Scientific Computing · Simulations · 3D · Data Visualization</sub><br/><br/>
-      <a href="https://github.com/SHUBHAMBANSAL58/QUANTUM-CORE"><img src="https://img.shields.io/badge/SOURCE-181717?style=flat-square&logo=github&logoColor=white" alt="Source" /></a>
-      <a href="https://quantum-core-weld.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 01 / AETHERGRID
+**Environmental & planetary intelligence**
+
+A research-oriented environmental platform concept combining geospatial context, 3D Earth visualization, data exploration and decision-support workflows.
+
+<sub>React · TypeScript · 3D · Environmental data</sub>
+
+[↗ SOURCE](https://github.com/SHUBHAMBANSAL58/AETHERGRID) · [↗ LIVE](https://aethergrid-rouge.vercel.app/)
+
+</td>
+<td width="50%" valign="top">
+
+### 02 / SKILLSYNC AI
+**Career intelligence workspace**
+
+An AI-assisted career platform concept spanning resume tools, job matching, skill-gap discovery, interview practice and guided learning.
+
+<sub>React · Gemini · Firebase · AI workflows</sub>
+
+[↗ SOURCE](https://github.com/SHUBHAMBANSAL58/SKILLSYNC-AI)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 03 / TRACENEST
+**Product safety & recall intelligence**
+
+A product-safety experience exploring recall discovery, product traceability, structured evidence and investigation workflows.
+
+<sub>React · Express · Gemini · Firebase · 3D</sub>
+
+[↗ SOURCE](https://github.com/SHUBHAMBANSAL58/TRACENEST) · [↗ LIVE](https://tracenest.ai.studio/)
+
+</td>
+<td width="50%" valign="top">
+
+### 04 / NEXORA V3
+**AI-assisted multi-vendor commerce**
+
+A marketplace experience covering customer, seller and admin journeys, product discovery and commerce workflows.
+
+<sub>React · Express · PostgreSQL · Firebase</sub>
+
+[↗ SOURCE](https://github.com/SHUBHAMBANSAL58/NEXORA-V3-AI-Multi-Vendor-Marketplace) · [↗ LIVE](https://nexora-v3-ai-multi-vendor-marketpla.vercel.app/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 05 / QUIZVERSE NEXUS
+**Interactive learning arena**
+
+An assessment and learning platform concept with quiz experiences, practice flows, learning analytics and interactive educational tools.
+
+<sub>React · WebSockets · SQLite · D3.js</sub>
+
+[↗ SOURCE](https://github.com/SHUBHAMBANSAL58/QuizVerse-Nexus) · [↗ LIVE](https://quiz-verse-nexus.vercel.app/)
+
+</td>
+<td width="50%" valign="top">
+
+### 06 / QUANTUM CORE
+**Scientific computing workspace**
+
+An interactive engineering and science workspace exploring computational tools, simulations, mathematical visualization and 3D experiences.
+
+<sub>Scientific computing · Simulation · 3D · Visualization</sub>
+
+[↗ SOURCE](https://github.com/SHUBHAMBANSAL58/QUANTUM-CORE) · [↗ LIVE](https://quantum-core-weld.vercel.app/)
+
+</td>
+</tr>
 </table>
 
 <details>
-  <summary><strong>✦ More experiments &amp; builds</strong></summary>
-  <br/>
+<summary><b>＋ More builds & experiments</b></summary>
+<br/>
+**INKWAVE NEXUS** — Creator and publishing workspace. [Explore source ↗](https://github.com/SHUBHAMBANSAL58/INKWAVE-NEXUS)
 
-  **✍️ INKWAVE NEXUS — AI Publishing &amp; Creator Workspace**  
-  Social publishing, creator workflows, task orchestration, knowledge views and interactive visualizations.  
-  <a href="https://github.com/SHUBHAMBANSAL58/INKWAVE-NEXUS">Explore repository ↗</a>
+**TASKFLOW PRO** — Productivity and task-management application. [Explore source ↗](https://github.com/SHUBHAMBANSAL58/TaskFlow-Pro)
 
-  **⚡ TaskFlow Pro — Productivity &amp; Task Management**  
-  Browser-based task management with priorities, deadlines, filtering, productivity summaries and local persistence.  
-  <a href="https://github.com/SHUBHAMBANSAL58/TaskFlow-Pro">Explore repository ↗</a>
+[Browse every public repository ↗](https://github.com/SHUBHAMBANSAL58?tab=repositories)
 </details>
 
 <div align="center">
-  <a href="https://github.com/SHUBHAMBANSAL58?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-B6F36C?style=for-the-badge&logo=github&logoColor=101820" alt="Explore repositories" /></a>
+<a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/"><img src="https://img.shields.io/badge/ENTER_THE_PORTFOLIO-FF874B?style=for-the-badge&logo=googlechrome&logoColor=111923" alt="Enter portfolio"/></a>
+<a href="https://github.com/SHUBHAMBANSAL58/Shubham-Bansal--Portfolio"><img src="https://img.shields.io/badge/PORTFOLIO_SOURCE-202A35?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio source"/></a>
 </div>
 
----
+## 03 — Toolkit / technologies in my orbit <a id="stack"></a>
 
-## 🛠️ Tech stack
-
-Technologies represented across my projects and learning journey. Hands-on experience and proficiency vary by tool.
+These icons represent tools used across projects and current learning. Familiarity varies; I'm actively improving fundamentals rather than claiming expert-level mastery of every item.
 
 <div align="center">
-  <h4>LANGUAGES &amp; CORE</h4>
-  <img src="https://skillicons.dev/icons?i=cpp,python,js,ts,html,css&theme=dark" alt="C++, Python, JavaScript, TypeScript, HTML and CSS" />
-  <h4>FRONTEND &amp; DESIGN</h4>
-  <img src="https://skillicons.dev/icons?i=react,vite,tailwind,figma&theme=dark" alt="React, Vite, Tailwind CSS and Figma" />
-  <h4>BACKEND &amp; DATA</h4>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,firebase,postgres,sqlite&theme=dark" alt="Node.js, Express, Firebase, PostgreSQL and SQLite" />
-  <h4>GRAPHICS &amp; DEVELOPER TOOLS</h4>
-  <img src="https://skillicons.dev/icons?i=threejs,git,github,vscode&theme=dark" alt="Three.js, Git, GitHub and VS Code" />
+<h4>LANGUAGES & CORE</h4>
+<img src="https://skillicons.dev/icons?i=cpp,python,js,ts,html,css&theme=dark" alt="C++, Python, JavaScript, TypeScript, HTML and CSS"/>
+<h4>FRONTEND & EXPERIENCE</h4>
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,figma&theme=dark" alt="React, Vite, Tailwind CSS and Figma"/>
+<h4>BACKEND & DATA</h4>
+<img src="https://skillicons.dev/icons?i=nodejs,express,firebase,postgres,sqlite&theme=dark" alt="Node.js, Express, Firebase, PostgreSQL and SQLite"/>
+<h4>CREATIVE TECH & WORKFLOW</h4>
+<img src="https://skillicons.dev/icons?i=threejs,git,github,vscode&theme=dark" alt="Three.js, Git, GitHub and VS Code"/>
+<br/><br/>
+<img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/engineering-orbit.svg" width="100%" alt="Visual map of engineering interests"/>
 </div>
 
-**Current focus:** C++ · Data Structures &amp; Algorithms · problem-solving · core computer science fundamentals.
-
----
-
-## 📊 GitHub dashboard
+## 04 — Live GitHub dashboard <a id="dashboard"></a>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-stats.svg" width="100%" alt="Live GitHub profile statistics" />
-  <br/><br/>
-  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/language-landscape.svg" width="100%" alt="Programming language distribution across public repositories" />
-  <br/><br/>
-  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/activity-heatmap.svg" width="100%" alt="Recent public GitHub activity heatmap" />
-  <sub>Self-hosted visuals generated daily from GitHub's public API. The activity panel represents the visible public events feed, not the complete contribution history.</sub>
+<img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-stats.svg" width="100%" alt="Automatically refreshed public GitHub statistics"/>
+<br/><br/>
+<img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/language-landscape.svg" width="100%" alt="Programming language distribution across public repositories"/>
+<br/><br/>
+<img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/activity-heatmap.svg" width="100%" alt="Recent public GitHub activity"/>
+<sub>Generated from GitHub's public API. The activity panel reflects visible public events, not the complete contribution history.</sub>
 </div>
 
-## 🧊 Contribution universe — 3D edition
+### Contribution universe / 3D edition
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-3d-contrib/profile-night-rainbow.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-3d-contrib/profile-green-animate.svg" />
-    <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D GitHub contribution calendar" />
-  </picture>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-3d-contrib/profile-night-rainbow.svg"/>
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-3d-contrib/profile-green-animate.svg"/>
+<img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D contribution calendar"/>
+</picture>
 </div>
 
-## 🐍 Contribution snake
+### Contribution snake / animated
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-3d-contrib/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-3d-contrib/github-contribution-grid-snake.svg" />
-    <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-3d-contrib/github-contribution-grid-snake.svg" width="100%" alt="Animated snake moving through the GitHub contribution grid" />
-  </picture>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-3d-contrib/github-contribution-grid-snake-dark.svg"/>
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-3d-contrib/github-contribution-grid-snake.svg"/>
+<img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-3d-contrib/github-contribution-grid-snake.svg" width="100%" alt="Animated contribution snake"/>
+</picture>
 </div>
 
----
+## 05 — The engineering loop
 
-## ⚙️ How I build
+<div align="center"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/build-pipeline.svg" width="100%" alt="Understand, architect, design, build and verify workflow"/></div>
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/build-pipeline.svg" width="100%" alt="Understand, architect, design, build and verify engineering workflow" />
-</div>
-
-```text
-01  UNDERSTAND   →  Define the problem and user journey
-02  ARCHITECT    →  Structure the system and data
-03  DESIGN       →  Shape the interface and interaction
-04  BUILD        →  Implement, integrate and refine
-05  VERIFY       →  Test, measure and improve
-```
-
-## 🎯 Current learning vector
-
-| FOCUS | DIRECTION |
+| STAGE | WHAT IT MEANS |
 |:--|:--|
-| **C++ &amp; DSA** | Build stronger problem-solving skills and computer science foundations. |
-| **Full-stack engineering** | Improve frontend, backend, API and database fundamentals. |
-| **Applied AI** | Integrate AI where it adds real product value. |
-| **Creative technology** | Explore 3D graphics, data visualization and purposeful motion design. |
+| **01 / Understand** | Define the problem, users and constraints. |
+| **02 / Architect** | Map data, components, APIs and system boundaries. |
+| **03 / Design** | Make the experience clear, coherent and accessible. |
+| **04 / Build** | Implement, integrate and handle real states. |
+| **05 / Verify** | Test flows, inspect edge cases and improve. |
 
 <details>
-  <summary><strong>⌘ A little more about how I approach a project</strong></summary>
-  <br/>
-  I like starting with the problem and existing system, mapping important user journeys, then improving the architecture and interface together. I value clear failure states, honest documentation, reusable components and a working product over impressive-looking mock functionality.
+<summary><b>Current learning roadmap</b></summary>
+<br/>
+- **C++ & DSA:** build problem-solving ability and strong fundamentals.
+- **Computer science:** understand operating systems, databases, networks and OOP.
+- **Full-stack:** strengthen APIs, authentication, data modelling and deployment.
+- **Applied AI:** use models responsibly where they improve a product.
+- **Creative engineering:** deepen Three.js, WebGL and data visualization.
 </details>
 
----
-
-## 🤝 Connect
+## 06 — Find me / build together <a id="connect"></a>
 
 <div align="center">
-  <a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/"><img src="https://img.shields.io/badge/PORTFOLIO-Explore_My_Work-111827?style=for-the-badge&logo=vercel&logoColor=B6F36C" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/shubham-bansal-600099424"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/SHUBHAMBANSAL58"><img src="https://img.shields.io/badge/GITHUB-Follow_The_Builds-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <br/><br/>
-  <sub>Thanks for visiting. Stay curious, build with purpose, and keep shipping. ✦</sub>
-  <br/><br/>
-  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-footer.svg" width="100%" alt="Build with purpose, learn, ship and repeat" />
+<a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/"><img src="https://img.shields.io/badge/PORTFOLIO-FF874B?style=for-the-badge&logo=vercel&logoColor=111923" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/shubham-bansal-600099424"><img src="https://img.shields.io/badge/LINKEDIN-202A35?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/></a>
+<a href="https://github.com/SHUBHAMBANSAL58"><img src="https://img.shields.io/badge/GITHUB-202A35?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<br/><br/>
+<img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-footer.svg" width="100%" alt="Stay curious. Make it real. Ship with intent."/>
 </div>
