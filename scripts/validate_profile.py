@@ -79,21 +79,21 @@ def main() -> int:
         if f"https://github.com/{USERNAME}/" not in section:
             errors.append("The generated repository showcase has no source links.")
 
-        source_cards = section.count("SOURCE_CODE-")
-        action_cards = (
-            section.count("OPEN_LIVE_APP-")
-            + section.count("OPEN_PREVIEW-")
-            + section.count("NO DEPLOYMENT URL DETECTED")
-        )
-        if source_cards != action_cards:
+        source_cards = section.count('class="project-source"')
+        source_links = section.count(">Source ↗</a>")
+        if source_cards == 0 or source_links != source_cards:
             errors.append(
-                f"Project card action mismatch: {source_cards} source cards but {action_cards} demo/source states."
+                f"Project table source-link mismatch: {source_cards} project rows but {source_links} source links."
             )
-        if not any(label in section for label in ("OPEN_LIVE_APP-", "OPEN_PREVIEW-", "NO DEPLOYMENT URL DETECTED")):
-            errors.append("The generated showcase has neither demo buttons nor a source-only fallback.")
+        if not any(label in section for label in (">Live ↗</a>", ">Preview ↗</a>", "SOURCE ONLY")):
+            errors.append("The generated project table has no deployment state or source-only fallback.")
+        if "<table>" not in section or "<th>PROJECT</th>" not in section:
+            errors.append("The generated project showcase is not in the compact table format.")
+        if "<img " in section:
+            errors.append("Project table must not inject large screenshot tiles into the profile.")
 
         demo_targets = re.findall(
-            r"""<a href=["']([^"']+)["']>\s*<img src=["']https://img\.shields\.io/badge/OPEN_LIVE_APP-""",
+            r"""<a href=["']([^"']+)["']>(?:Live|Preview) ↗</a>""",
             section,
         )
         for target in demo_targets:
@@ -135,34 +135,20 @@ def main() -> int:
 
     required_visuals = (
         "profile-banner.svg",
-        "profile-footer.svg",
-        "engineering-terminal.svg",
-        "engineering-orbit.svg",
-        "build-pipeline.svg",
-        "portfolio-spotlight.svg",
         "profile-stats.svg",
         "language-landscape.svg",
-        "activity-heatmap.svg",
-        "project-constellation.svg",
-        "project-radar.svg",
         "profile-3d-contrib/profile-night-green.svg",
-        "profile-3d-contrib/profile-green-animate.svg",
-        "profile-3d-contrib/github-contribution-grid-snake.svg",
-        "profile-3d-contrib/github-contribution-grid-snake-dark.svg",
     )
     for relative in required_visuals:
         if not (ROOT / relative).is_file():
             errors.append(f"Required profile visual is missing: {relative}")
 
-    light_snake = ROOT / "profile-3d-contrib/github-contribution-grid-snake.svg"
-    dark_snake = ROOT / "profile-3d-contrib/github-contribution-grid-snake-dark.svg"
-    if light_snake.is_file() and "#C7F464" not in light_snake.read_text(encoding="utf-8"):
-        errors.append("Light contribution snake is missing the Orbital lime accent.")
-    if dark_snake.is_file() and "#73E3FF" not in dark_snake.read_text(encoding="utf-8"):
-        errors.append("Dark contribution snake is missing the Orbital cyan accent.")
     if "profile-night-rainbow.svg" in readme:
         errors.append("README still references the retired rainbow contribution theme.")
-
+    if "project-radar.svg" in readme or "project-constellation.svg" in readme:
+        errors.append("README still contains redundant project overview graphics.")
+    if "activity-heatmap.svg" in readme or "github-contribution-grid-snake" in readme:
+        errors.append("README still contains extra activity widgets that clutter the page.")
     for svg_path in ROOT.rglob("*.svg"):
         try:
             ET.parse(svg_path)
