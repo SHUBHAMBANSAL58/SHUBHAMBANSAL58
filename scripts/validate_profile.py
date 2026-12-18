@@ -141,6 +141,7 @@ def main() -> int:
         "profile-stats.svg",
         "language-landscape.svg",
         "project-radar.svg",
+        "project-constellation.svg",
         "activity-heatmap.svg",
         "engineering-terminal.svg",
         "engineering-orbit.svg",
@@ -157,8 +158,6 @@ def main() -> int:
 
     if "profile-night-rainbow.svg" in readme:
         errors.append("README still references the retired rainbow contribution theme.")
-    if "project-constellation.svg" in readme:
-        errors.append("README still embeds a duplicate project gallery alongside the project table.")
     if "streak-stats.demolab.com" not in readme or "github-profile-trophy.vercel.app" not in readme:
         errors.append("README is missing the contribution streak or trophy showcase.")
     if "engineering-orbit.svg" not in readme or "The Profile Automation Engine" not in readme:
