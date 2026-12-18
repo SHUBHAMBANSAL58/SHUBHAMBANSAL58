@@ -1,12 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="t d">
-<title id="t">Engineering interests constellation</title><desc id="d">A connected visual map of full-stack development, applied AI, C++, product design, 3D graphics and data systems.</desc>
-<defs><linearGradient id="line"><stop stop-color="#D6A84F"/><stop offset=".52" stop-color="#58D6FF"/><stop offset="1" stop-color="#E8D9B8"/></linearGradient></defs>
-<rect width="1200" height="280" rx="18" fill="#0B111C" stroke="#40516A"/>
-<g stroke="url(#line)" stroke-width="1.6" stroke-dasharray="5 7" fill="none" opacity=".85"><path d="M600 140 180 140M600 140 1020 140M600 140 380 54M600 140 820 54M600 140 380 226M600 140 820 226"/></g>
-<g fill="#142033" stroke="url(#line)" stroke-width="1.6"><rect x="492" y="99" width="216" height="82" rx="14"/><rect x="65" y="105" width="230" height="70" rx="12"/><rect x="905" y="105" width="230" height="70" rx="12"/><rect x="270" y="24" width="220" height="60" rx="12"/><rect x="710" y="24" width="220" height="60" rx="12"/><rect x="270" y="196" width="220" height="60" rx="12"/><rect x="710" y="196" width="220" height="60" rx="12"/></g>
-<g font-family="Arial,sans-serif" text-anchor="middle">
- <text x="600" y="128" fill="#D6A84F" font-size="12" letter-spacing="2">CORE PRINCIPLE</text><text x="600" y="155" fill="#F4F6F9" font-size="22" font-weight="700">BUILD USEFUL THINGS</text>
- <g fill="#F4F6F9" font-size="16" font-weight="700"><text x="180" y="146">FULL-STACK</text><text x="1020" y="146">APPLIED AI</text><text x="380" y="61">C++ / DSA</text><text x="820" y="61">PRODUCT DESIGN</text><text x="380" y="233">3D / WEBGL</text><text x="820" y="233">DATA / SYSTEMS</text></g>
-</g>
-<circle cx="600" cy="140" r="6" fill="#D6A84F"><animate attributeName="r" values="4;9;4" dur="2.2s" repeatCount="indefinite"/></circle></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-labelledby="t d">
+<title id="t">Engineering orbit map</title><desc id="d">A neon network map connecting full-stack development, applied AI, algorithms, product design, 3D graphics, and data systems.</desc>
+<defs><linearGradient id="wire"><stop stop-color="#66F2CF"/><stop offset=".5" stop-color="#66D9FF"/><stop offset="1" stop-color="#B89CFF"/></linearGradient><radialGradient id="core"><stop stop-color="#66F2CF" stop-opacity=".3"/><stop offset="1" stop-color="#66F2CF" stop-opacity="0"/></radialGradient></defs>
+<rect width="1280" height="300" rx="22" fill="#070D19" stroke="#334B6A"/><ellipse cx="640" cy="150" rx="290" ry="120" fill="url(#core)"/>
+<g fill="none" stroke="url(#wire)" stroke-width="1.8" stroke-dasharray="6 8" opacity=".75"><path d="M640 150 190 150M640 150 1090 150M640 150 405 58M640 150 875 58M640 150 405 242M640 150 875 242"/><ellipse cx="640" cy="150" rx="335" ry="92" transform="rotate(-12 640 150)" opacity=".45"/></g>
+<g fill="#0D1B30" stroke="url(#wire)" stroke-width="1.7"><rect x="515" y="107" width="250" height="86" rx="16"/><rect x="62" y="116" width="256" height="68" rx="14"/><rect x="962" y="116" width="256" height="68" rx="14"/><rect x="294" y="27" width="224" height="62" rx="14"/><rect x="762" y="27" width="224" height="62" rx="14"/><rect x="294" y="211" width="224" height="62" rx="14"/><rect x="762" y="211" width="224" height="62" rx="14"/></g>
+<g font-family="Arial,sans-serif" text-anchor="middle"><text x="640" y="139" fill="#66F2CF" font-size="12" font-weight="800" letter-spacing="2">CORE MISSION</text><text x="640" y="169" fill="#F4F7FF" font-size="22" font-weight="900">BUILD USEFUL THINGS</text><g fill="#F4F7FF" font-size="16" font-weight="800"><text x="190" y="157">FULL-STACK</text><text x="1090" y="157">APPLIED AI</text><text x="406" y="65">C++ / DSA</text><text x="874" y="65">PRODUCT DESIGN</text><text x="406" y="249">3D / WEBGL</text><text x="874" y="249">DATA / SYSTEMS</text></g></g>
+<g fill="#66D9FF"><circle cx="640" cy="150" r="5"><animate attributeName="r" values="4;10;4" dur="2.4s" repeatCount="indefinite"/></circle><circle r="4"><animateMotion dur="8s" repeatCount="indefinite" path="M305 150 C420 65 820 65 975 150 C820 235 420 235 305 150"/></circle></g>
+</svg>
