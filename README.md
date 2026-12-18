@@ -39,7 +39,7 @@ My current priorities are building stronger engineering fundamentals, learning C
 
 <!-- AUTO_REPOSITORIES_START -->
 
-<div align="center"><strong>9 PUBLIC PROJECTS · 8 LIVE APPS · 1 PREVIEWS</strong><br/><sub>Updated 18 Dec 2026, 16:02 UTC · Automatically discovered every hour</sub></div>
+<div align="center"><strong>9 PUBLIC PROJECTS · 8 LIVE APPS · 1 PREVIEW</strong><br/><sub>Automatically discovered every hour · No manual project-card edits</sub></div>
 
 <table><thead><tr><th>PROJECT</th><th>STACK</th><th>STATUS</th><th>LINKS</th></tr></thead><tbody>
 <tr><td><strong><a href="https://github.com/SHUBHAMBANSAL58/TaskFlow-Pro">TaskFlow-Pro</a></strong><br/><sub>Responsive Task Management Application using HTML, CSS and JavaScript</sub></td><td><code>JavaScript</code></td><td><sub>PREVIEW</sub></td><td class="project-source"><a href="https://raw.githack.com/SHUBHAMBANSAL58/TaskFlow-Pro/main/index.html">Preview ↗</a> · <a href="https://github.com/SHUBHAMBANSAL58/TaskFlow-Pro">Source ↗</a></td></tr>
