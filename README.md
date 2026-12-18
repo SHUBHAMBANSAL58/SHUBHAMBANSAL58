@@ -100,9 +100,11 @@ My current priorities are building stronger engineering fundamentals, learning C
 ## Connect <a id="connect"></a>
 
 <div align="center">
-  <a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/"><img src="https://img.shields.io/badge/Portfolio-C7F464?style=for-the-badge&logo=vercel&logoColor=11151B" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/shubham-bansal-600099424"><img src="https://img.shields.io/badge/LinkedIn-73E3FF?style=for-the-badge&logo=linkedin&logoColor=11151B" alt="LinkedIn"/></a>
-  <a href="https://github.com/SHUBHAMBANSAL58"><img src="https://img.shields.io/badge/GitHub-FF835C?style=for-the-badge&logo=github&logoColor=11151B" alt="GitHub"/></a>
+  <a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/">Portfolio ↗</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/shubham-bansal-600099424">LinkedIn ↗</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/SHUBHAMBANSAL58">GitHub ↗</a>
   <br/><br/>
   <sub>Curious by nature. Building one project at a time.</sub>
 </div>
