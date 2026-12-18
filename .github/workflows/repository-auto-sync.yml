@@ -10,6 +10,7 @@ on:
       - "README.md"
       - "scripts/sync_repositories.py"
       - "scripts/validate_profile.py"
+      - "tests/**"
       - ".github/workflows/repository-auto-sync.yml"
       - ".github/workflows/profile-quality-gate.yml"
 
@@ -40,10 +41,13 @@ jobs:
           PROFILE_GITHUB_USERNAME: SHUBHAMBANSAL58
         run: python scripts/sync_repositories.py
 
-      - name: Validate generated profile and SVG assets
+      - name: Compile scripts and run regression tests
         run: |
-          python -m compileall -q scripts
-          python scripts/validate_profile.py
+          python -m compileall -q scripts tests
+          python -m unittest discover -s tests -v
+
+      - name: Validate generated profile and SVG assets
+        run: python scripts/validate_profile.py
 
       - name: Commit automatically refreshed showcase
         run: |
