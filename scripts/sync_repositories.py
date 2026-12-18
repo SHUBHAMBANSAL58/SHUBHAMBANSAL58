@@ -262,90 +262,81 @@ def short_date(value: str) -> str:
 
 
 def build_repository_cards(repositories: list[dict], metadata: dict[str, dict]) -> str:
+    """Render the repository archive as a compact, readable project table."""
     updated = datetime.now(timezone.utc).strftime("%d %b %Y, %H:%M UTC")
-    cards = []
-    for index, repo in enumerate(repositories, start=1):
+    rows = []
+
+    for repo in repositories:
         name = str(repo.get("name") or "Untitled repository")
         full_name = str(repo.get("full_name") or f"{USERNAME}/{name}")
         repo_url = str(repo.get("html_url") or f"https://github.com/{full_name}")
         description = str(repo.get("description") or "A project in the engineering archive.")
-        if len(description) > 150:
-            description = description[:147].rstrip() + "..."
+        if len(description) > 112:
+            description = description[:109].rstrip() + "..."
         language = str(repo.get("language") or "Multi-stack")
-        stars = int(repo.get("stargazers_count", 0))
-        pushed = short_date(str(repo.get("pushed_at") or repo.get("updated_at") or ""))
         info = metadata.get(full_name, {})
         demo_url = str(info.get("demo_url") or "")
         demo_source = str(info.get("demo_source") or "")
-        screenshot = str(info.get("screenshot") or "")
         archived = bool(repo.get("archived", False))
-        is_preview = bool(demo_url and ("preview" in demo_source.lower()))
+        is_preview = bool(demo_url and "preview" in demo_source.lower())
+
         if archived:
             status = "ARCHIVED"
-            status_color = "#7F8B9B"
         elif is_preview:
-            status = "BROWSER PREVIEW"
-            status_color = "#FF835C"
+            status = "PREVIEW"
         elif demo_url:
-            status = "DEPLOYED APP"
-            status_color = "#C7F464"
+            status = "LIVE"
         else:
             status = "SOURCE ONLY"
-            status_color = "#73E3FF"
 
-        inner = [
-            f'<div align="right"><sub>BUILD {index:02d} / <span>{status}</span></sub></div>'
-        ]
-        if screenshot:
-            preview_target = demo_url or repo_url
-            inner.append(
-                f'<a href="{html.escape(preview_target, quote=True)}">'
-                f'<img src="{html.escape(screenshot, quote=True)}" width="100%" '
-                f'alt="{html.escape(name, quote=True)} project preview"/></a>'
-            )
-        inner.append(f'<h3><a href="{html.escape(repo_url, quote=True)}">{html.escape(name)}</a></h3>')
-        inner.append(f'<p>{html.escape(description)}</p>')
-        inner.append(
-            f'<p><code>{html.escape(language)}</code> &nbsp;·&nbsp; '
-            f'⭐ {stars} &nbsp;·&nbsp; Updated {html.escape(pushed)}</p>'
-        )
-        source_badge = (
-            f'<a href="{html.escape(repo_url, quote=True)}">'
-            '<img src="https://img.shields.io/badge/SOURCE_CODE-222B36?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a>'
-        )
-        if demo_url and is_preview:
-            action_badge = (
-                f'<a href="{html.escape(demo_url, quote=True)}">'
-                '<img src="https://img.shields.io/badge/OPEN_PREVIEW-FF835C?style=for-the-badge&logo=googlechrome&logoColor=11151B" alt="Open browser preview"/></a>'
-            )
-            inner.append(f'<p>{action_badge} &nbsp; {source_badge}</p>')
-        elif demo_url:
-            action_badge = (
-                f'<a href="{html.escape(demo_url, quote=True)}">'
-                '<img src="https://img.shields.io/badge/OPEN_LIVE_APP-C7F464?style=for-the-badge&logo=googlechrome&logoColor=11151B" alt="Open deployed app"/></a>'
-            )
-            inner.append(f'<p>{action_badge} &nbsp; {source_badge}</p>')
-        else:
-            inner.append(f'<p>{source_badge} &nbsp; <sub>NO DEPLOYMENT URL DETECTED</sub></p>')
-        cards.append('<td width="50%" valign="top">\n' + "\n".join(inner) + "\n</td>")
+        safe_name = html.escape(name)
+        safe_description = html.escape(description)
+        safe_language = html.escape(language)
+        safe_repo_url = html.escape(repo_url, quote=True)
 
-    rows = []
-    for index in range(0, len(cards), 2):
-        second = cards[index + 1] if index + 1 < len(cards) else '<td width="50%"></td>'
-        rows.append("<tr>\n" + cards[index] + "\n" + second + "\n</tr>")
-    table = "<table>\n" + "\n".join(rows) + "\n</table>" if rows else (
-        "<p>No public repositories found yet. New public builds will appear here automatically.</p>"
+        links = []
+        if demo_url:
+            safe_demo_url = html.escape(demo_url, quote=True)
+            label = "Preview ↗" if is_preview else "Live ↗"
+            links.append(
+                f'<a href="{safe_demo_url}">{label}</a>'
+            )
+        links.append(f'<a href="{safe_repo_url}">Source ↗</a>')
+
+        rows.append(
+            "<tr>"
+            f'<td><strong><a href="{safe_repo_url}">{safe_name}</a></strong>'
+            f"<br/><sub>{safe_description}</sub></td>"
+            f"<td><code>{safe_language}</code></td>"
+            f"<td><sub>{status}</sub></td>"
+            f'<td class="project-source">{" · ".join(links)}</td>'
+            "</tr>"
+        )
+
+    deployed = sum(
+        1 for item in metadata.values()
+        if item.get("demo_url") and "preview" not in str(item.get("demo_source", "")).lower()
+    )
+    previews = sum(
+        1 for item in metadata.values()
+        if item.get("demo_url") and "preview" in str(item.get("demo_source", "")).lower()
     )
 
-    deployed = sum(1 for item in metadata.values() if item.get("demo_url") and "preview" not in str(item.get("demo_source", "")).lower())
-    previews = sum(1 for item in metadata.values() if item.get("demo_url") and "preview" in str(item.get("demo_source", "")).lower())
+    if rows:
+        table = (
+            '<table><thead><tr><th>PROJECT</th><th>STACK</th><th>STATUS</th><th>LINKS</th></tr></thead>'
+            '<tbody>\n' + "\n".join(rows) + "\n</tbody></table>"
+        )
+    else:
+        table = "<p>No public repositories yet. New public projects will appear here automatically.</p>"
+
     return (
-        f'<div align="center"><b>{len(repositories)} PUBLIC PROJECTS · {deployed} DEPLOYED APPS · {previews} BROWSER PREVIEWS</b>'
-        f'<br/><sub>Synced {updated} · Automatic hourly discovery</sub></div>\n\n'
+        f'<div align="center"><strong>{len(repositories)} PUBLIC PROJECTS · '
+        f'{deployed} LIVE APPS · {previews} PREVIEWS</strong>'
+        f'<br/><sub>Updated {updated} · Automatically discovered every hour</sub></div>\n\n'
         + table
-        + "\n\n<sub>Public, non-fork repositories are discovered automatically. Deployed app URLs come from repository homepage settings, GitHub Pages or explicit deployment links. Explicit browser previews are labelled separately. No URL is fabricated.</sub>"
+        + "\n\n<sub>Only public, non-fork repositories are listed. Live links are discovered from repository settings, GitHub Pages or explicit deployment links; browser previews are labelled separately.</sub>"
     )
-
 
 def build_project_gallery_svg(repositories: list[dict], metadata: dict[str, dict], updated: str) -> str:
     visible = repositories[:15]
