@@ -1,0 +1,51 @@
+name: Automatic repository showcase sync
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 * * * *"
+  push:
+    branches: [main]
+    paths:
+      - "README.md"
+      - "scripts/sync_repositories.py"
+      - ".github/workflows/repository-auto-sync.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repository-auto-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    name: Discover repositories, demos and screenshots
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v5
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Discover every public owned repository
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PROFILE_GITHUB_USERNAME: SHUBHAMBANSAL58
+        run: python scripts/sync_repositories.py
+
+      - name: Commit automatically refreshed showcase
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md project-constellation.svg project-radar.svg
+          if git diff --cached --quiet; then
+            echo "Repository showcase is already up to date."
+          else
+            git commit -m "chore(profile): auto-sync public repositories and demos"
+            git push
+          fi
