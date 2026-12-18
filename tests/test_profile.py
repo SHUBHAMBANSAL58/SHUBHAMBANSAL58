@@ -23,23 +23,27 @@ class GeneratedAssetRegressionTests(unittest.TestCase):
         self.assertIn("profile-night-green.svg", readme)
         self.assertNotIn("profile-night-rainbow.svg", readme)
 
-    def test_only_core_profile_visual_assets_are_referenced(self):
+    def test_advanced_dashboard_uses_self_hosted_profile_visuals(self):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         expected = (
             "profile-banner.svg",
             "profile-stats.svg",
             "language-landscape.svg",
+            "project-radar.svg",
+            "activity-heatmap.svg",
             "profile-3d-contrib/profile-night-green.svg",
+            "profile-3d-contrib/profile-green.svg",
+            "profile-3d-contrib/github-contribution-grid-snake.svg",
+            "profile-3d-contrib/github-contribution-grid-snake-dark.svg",
         )
         for name in expected:
             with self.subTest(asset=name):
                 self.assertTrue((ROOT / name).is_file(), name)
                 self.assertIn(name, readme)
-        self.assertLessEqual(readme.count("<img "), 12)
-        self.assertNotIn("project-radar.svg", readme)
+        self.assertLessEqual(readme.count("<img "), 18)
         self.assertNotIn("project-constellation.svg", readme)
-        self.assertNotIn("activity-heatmap.svg", readme)
-        self.assertNotIn("github-contribution-grid-snake", readme)
+        self.assertNotIn("activity-feed.svg", readme)
+
 
 class UrlDiscoveryTests(unittest.TestCase):
     def test_normalise_url_adds_https_and_removes_punctuation(self):
