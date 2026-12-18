@@ -16,9 +16,9 @@ concurrency:
 
 jobs:
   validate:
-    name: Validate README, SVGs and automation
+    name: Validate README, SVGs, links and automation
     runs-on: ubuntu-latest
-    timeout-minutes: 6
+    timeout-minutes: 8
     steps:
       - name: Checkout profile repository
         uses: actions/checkout@v5
@@ -28,8 +28,11 @@ jobs:
         with:
           python-version: "3.x"
 
-      - name: Compile profile scripts
-        run: python -m compileall -q scripts
+      - name: Compile profile scripts and tests
+        run: python -m compileall -q scripts tests
 
-      - name: Run profile quality checks
+      - name: Run offline regression suite
+        run: python -m unittest discover -s tests -v
+
+      - name: Validate README, links, local assets and SVG files
         run: python scripts/validate_profile.py
