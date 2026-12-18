@@ -1,82 +1,90 @@
-<!-- SHUBHAM BANSAL / PREMIUM ENGINEERING PROFILE -->
+<!-- SHUBHAM BANSAL / NEON FORGE PROFILE -->
 <div align="center">
-  <a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/">
-    <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-banner.svg" width="100%" alt="Shubham Bansal — Full-stack, AI and creative engineering"/>
-  </a>
+  <a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-banner.svg" width="100%" alt="Shubham Bansal — Neon Forge engineering profile"/></a>
   <br/><br/>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2300&pause=700&color=D6A84F&center=true&vCenter=true&width=1000&height=46&lines=HI%2C+I'M+SHUBHAM+BANSAL;COMPUTER+SCIENCE+%26+ENGINEERING+STUDENT;FULL-STACK+DEVELOPMENT+%2B+APPLIED+AI;BUILDING+PRODUCTS%2C+NOT+JUST+INTERFACES;LEARN+DEEPER.+BUILD+BETTER.+REPEAT." alt="Animated introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=20&duration=2200&pause=650&color=66F2CF&center=true&vCenter=true&width=1050&height=48&lines=IDEAS+IN.+WORKING+PRODUCTS+OUT.;FULL-STACK+ENGINEERING+%2B+APPLIED+AI;DESIGN+THE+EXPERIENCE.+ENGINEER+THE+SYSTEM.;BUILD.+BREAK.+LEARN.+SHIP.+REPEAT." alt="Animated engineering headline"/>
   <br/>
-  <img src="https://komarev.com/ghpvc/?username=SHUBHAMBANSAL58&label=PROFILE+VIEWS&color=D6A84F&style=for-the-badge" alt="Profile views"/>
-  <img src="https://img.shields.io/badge/BUILD_MODE-ALWAYS_ON-58D6FF?style=for-the-badge&labelColor=101827" alt="Always building"/>
-  <img src="https://img.shields.io/badge/OPEN_TO-COLLABORATION-E8D9B8?style=for-the-badge&labelColor=101827" alt="Open to collaboration"/>
+  <img src="https://komarev.com/ghpvc/?username=SHUBHAMBANSAL58&label=PROFILE+SCANS&color=66F2CF&style=for-the-badge" alt="Profile views"/>
+  <img src="https://img.shields.io/badge/BUILD_MODE-ONLINE-66D9FF?style=for-the-badge&labelColor=0A1020" alt="Build mode online"/>
+  <img src="https://img.shields.io/badge/OPEN_TO-COLLABS-D1FF70?style=for-the-badge&labelColor=0A1020" alt="Open to collaborations"/>
   <br/><br/>
-  <a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/"><img src="https://img.shields.io/badge/PORTFOLIO-OPEN_LIVE_SITE-D6A84F?style=for-the-badge&logo=vercel&logoColor=101827" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/shubham-bansal-600099424"><img src="https://img.shields.io/badge/LINKEDIN-LET'S_CONNECT-58D6FF?style=for-the-badge&logo=linkedin&logoColor=101827" alt="LinkedIn"/></a>
-  <a href="https://github.com/SHUBHAMBANSAL58?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-EXPLORE_ALL-E8D9B8?style=for-the-badge&logo=github&logoColor=101827" alt="Repositories"/></a>
+  <a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/"><img src="https://img.shields.io/badge/ENTER_PORTFOLIO-66F2CF?style=for-the-badge&logo=vercel&logoColor=07111C" alt="Portfolio"/></a>
+  <a href="https://github.com/SHUBHAMBANSAL58?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_REPOSITORIES-66D9FF?style=for-the-badge&logo=github&logoColor=07111C" alt="Repositories"/></a>
+  <a href="https://www.linkedin.com/in/shubham-bansal-600099424"><img src="https://img.shields.io/badge/CONNECT-D1FF70?style=for-the-badge&logo=linkedin&logoColor=07111C" alt="LinkedIn"/></a>
+  <br/><br/>
+  <a href="https://github.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/actions/workflows/repository-auto-sync.yml"><img src="https://img.shields.io/github/actions/workflow/status/SHUBHAMBANSAL58/SHUBHAMBANSAL58/repository-auto-sync.yml?label=PROJECT%20SYNC&style=for-the-badge&logo=githubactions&logoColor=white" alt="Project sync workflow status"/></a>
+  <a href="https://github.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/actions/workflows/profile-quality-gate.yml"><img src="https://img.shields.io/github/actions/workflow/status/SHUBHAMBANSAL58/SHUBHAMBANSAL58/profile-quality-gate.yml?label=QUALITY%20GATE&style=for-the-badge&logo=githubactions&logoColor=white" alt="Profile quality workflow status"/></a>
 </div>
 
 <div align="center">
 
-### SOFTWARE ENGINEERING  ·  APPLIED AI  ·  CREATIVE TECHNOLOGY
+**COMPUTER SCIENCE & ENGINEERING · PRODUCT BUILDER · CREATIVE TECHNOLOGY**
 
-**I turn ideas into products by combining engineering, design and a lot of iteration.**
+Ghaziabad, India · B.Tech CSE · IMS Engineering College
 
-<sub>GHAZIABAD, INDIA · B.TECH COMPUTER SCIENCE & ENGINEERING · STUDENT BUILDER</sub>
+<a href="#forge">THE BUILDER</a>　✦　<a href="#launchpad">PROJECT LAUNCHPAD</a>　✦　<a href="#toolkit">TOOLKIT</a>　✦　<a href="#telemetry">LIVE TELEMETRY</a>　✦　<a href="#connect">CONNECT</a>
 
-</div>
-
-<div align="center">
-<a href="#about">ABOUT</a>　◆　<a href="#projects">PROJECTS</a>　◆　<a href="#stack">TECH STACK</a>　◆　<a href="#stats">GITHUB STATS</a>　◆　<a href="#connect">CONNECT</a>
 </div>
 
 ---
 
-## 01 — About me <a id="about"></a>
+## ◢ 01 / THE BUILDER <a id="forge"></a>
 
-Hey! I'm **Shubham Bansal**, a Computer Science & Engineering student at **IMS Engineering College**. I enjoy building complete digital experiences — from the first problem statement to the interface, application logic, data, integrations and final polish.
+I'm **Shubham Bansal**, a Computer Science & Engineering student interested in building useful digital products. My work sits at the intersection of **full-stack development, applied AI, product thinking and expressive interfaces** — from shaping an idea to implementing the experience and refining the details.
 
-My main interest is **full-stack development with applied AI**. I also enjoy exploring 3D interfaces, data visualization and product ideas that solve practical problems.
+<div align="center">
+  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/engineering-terminal.svg" width="100%" alt="Engineering terminal"/>
+  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/engineering-orbit.svg" width="100%" alt="Engineering interests map"/>
+</div>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### CURRENT FOCUS
-
-- Full-stack web application development
-- AI-powered product experiences
-- C++ and Data Structures & Algorithms
-- Backend fundamentals and API design
-- Writing cleaner, more reliable code
+### CURRENT BUILD FOCUS
+- Full-stack application fundamentals
+- C++ and data structures & algorithms
+- Backend logic, APIs and data modelling
+- AI features that solve a real user problem
 
 </td>
 <td width="50%" valign="top">
 
-### EXPLORING NEXT
-
-- Three.js, WebGL and interactive 3D
-- System design and data modelling
-- Testing, performance and accessibility
-- Data visualization and analytics
-- Open-source collaboration
+### EXPLORATION ZONE
+- React, TypeScript and modern web tooling
+- Three.js, WebGL and 3D interfaces
+- Testing, reliability and performance
+- System design and product architecture
 
 </td>
 </tr>
 </table>
 
-> **My build philosophy:** Good engineering is more than a polished screen. The user journey, underlying logic, edge cases and reliability all matter.
+> **Build principle:** A beautiful interface earns attention. A reliable product earns trust.
+
+---
+
+## ◢ 02 / PROJECT LAUNCHPAD <a id="launchpad"></a>
+
+Three builds to jump into first. Every public, non-fork repository is also pulled into the automated project deck below.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/engineering-terminal.svg" width="100%" alt="Engineering command line visual"/>
+
+| PROJECT | WHAT IT IS | LAUNCH |
+|:--|:--|:--|
+| **AETHERGRID** | Environmental intelligence and planetary analytics | [↗ Live demo](https://aethergrid-rouge.vercel.app) · [Source](https://github.com/SHUBHAMBANSAL58/AETHERGRID) |
+| **NEXORA** | AI-powered multi-vendor commerce experience | [↗ Live demo](https://nexora-v3-ai-multi-vendor-marketpla.vercel.app) · [Source](https://github.com/SHUBHAMBANSAL58/NEXORA-V3-AI-Multi-Vendor-Marketplace) |
+| **SKILLSYNC AI** | Career intelligence and job-readiness platform | [↗ Live demo](https://skillsync-ai-eight-beta.vercel.app) · [Source](https://github.com/SHUBHAMBANSAL58/SKILLSYNC-AI) |
+
 </div>
-
-## 02 — Project universe / always in sync <a id="projects"></a>
-
-Your public projects are now discovered automatically. Create a new public repository under this GitHub account and it will appear in this section, with its source link, description, language, stars, latest update, detected screenshot and live app link when one is available.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/project-constellation.svg" width="100%" alt="Automatically discovered project gallery"/>
+  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/project-constellation.svg" width="100%" alt="Automatically generated project constellation"/>
 </div>
+
+### ALL BUILDS / AUTO-DISCOVERED
+
+New public repositories appear here automatically. Each card includes the repository, a detected preview image when available, language, stars, last update, source code and its discovered demo link.
 
 <!-- AUTO_REPOSITORIES_START -->
 
@@ -160,133 +168,114 @@ Your public projects are now discovered automatically. Create a new public repos
 
 <!-- AUTO_REPOSITORIES_END -->
 
-## 03 — Tech stack / tools in my orbit <a id="stack"></a>
+<div align="center">
+  <a href="https://github.com/SHUBHAMBANSAL58?tab=repositories"><img src="https://img.shields.io/badge/BROWSE_ALL_PROJECTS-OPEN_REPOSITORY_ARCHIVE-66D9FF?style=for-the-badge&logo=github&logoColor=07111C" alt="Browse all repositories"/></a>
+</div>
 
-Technologies used across my projects and current learning journey. My depth varies by tool; I focus on strengthening fundamentals through practical implementation.
+---
+
+## ◢ 03 / THE TOOLKIT <a id="toolkit"></a>
 
 <div align="center">
 
-### LANGUAGES & FOUNDATIONS
+**LANGUAGES & FOUNDATIONS**
 
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+<img src="https://skillicons.dev/icons?i=cpp,python,js,ts,html,css&theme=dark" alt="C++, Python, JavaScript, TypeScript, HTML and CSS"/>
 
-### FRONTEND & VISUAL ENGINEERING
+**FRONTEND & EXPERIENCE**
 
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
-<img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js"/>
-<img src="https://img.shields.io/badge/D3.js-F9A03C?style=for-the-badge&logo=d3.js&logoColor=111827" alt="D3.js"/>
-<img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion"/>
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,threejs,figma&theme=dark" alt="React, Vite, Tailwind CSS, Three.js and Figma"/>
 
-### BACKEND, DATABASE & CLOUD
+**BACKEND, DATA & CLOUD**
 
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-<img src="https://img.shields.io/badge/Express-111827?style=for-the-badge&logo=express&logoColor=white" alt="Express"/>
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=111827" alt="Firebase"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
-<img src="https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=for-the-badge&logo=drizzle&logoColor=111827" alt="Drizzle ORM"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,firebase,sqlite,postgres,vercel&theme=dark" alt="Node.js, Express, Firebase, SQLite, PostgreSQL and Vercel"/>
 
-### AI, VERSION CONTROL & DEVELOPER TOOLS
+**AI & DEVELOPER WORKFLOW**
 
-<img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code"/>
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/>
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode&theme=dark" alt="Git, GitHub, GitHub Actions and VS Code"/>
+<br/>
+<img src="https://img.shields.io/badge/GOOGLE_GEMINI-8B78FF?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini"/>
+<img src="https://img.shields.io/badge/AI_PRODUCT_INTEGRATION-66F2CF?style=flat-square&logo=sparkles&logoColor=07111C" alt="AI product integration"/>
+<img src="https://img.shields.io/badge/RESPONSIVE_UI-66D9FF?style=flat-square&logo=css3&logoColor=07111C" alt="Responsive UI"/>
 
+</div>
+
+<sub>These tools reflect technologies used across projects and current learning. Familiarity and depth vary; fundamentals come first.</sub>
+
+---
+
+## ◢ 04 / LIVE TELEMETRY <a id="telemetry"></a>
+
+Public GitHub data, refreshed by scheduled Actions. No private contribution or activity data is represented.
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-stats.svg" width="100%" alt="Live public GitHub metrics"/>
+  <br/><br/>
+  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/language-landscape.svg" width="100%" alt="Programming language distribution"/>
+  <br/><br/>
+  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/activity-heatmap.svg" width="100%" alt="Recent public GitHub events heatmap"/>
+</div>
+
+### CONTRIBUTION MATRIX
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-3d-contrib/profile-night-rainbow.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-3d-contrib/profile-green-animate.svg"/>
+    <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D GitHub contribution calendar"/>
+  </picture>
 </div>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/engineering-orbit.svg" width="100%" alt="Engineering interests constellation"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-3d-contrib/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-3d-contrib/github-contribution-grid-snake.svg"/>
+    <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-3d-contrib/github-contribution-grid-snake.svg" width="100%" alt="Animated contribution snake"/>
+  </picture>
 </div>
-
-## 04 — GitHub analytics & contribution lab <a id="stats"></a>
-
-A live snapshot of my public GitHub work. The repository, star and language cards are generated inside this repository by GitHub Actions. Activity data is based on GitHub's public events feed, not private contribution history.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-stats.svg" width="100%" alt="Automatically refreshed GitHub statistics"/>
-<br/><br/>
-<img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/language-landscape.svg" width="100%" alt="Programming language distribution across public repositories"/>
-<br/><br/>
-<img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/activity-heatmap.svg" width="100%" alt="Recent public GitHub activity heatmap"/>
-<br/><br/>
-<img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/project-radar.svg" width="100%" alt="Live repository update radar showing languages, stars and last push dates"/>
+  <img src="https://streak-stats.demolab.com?user=SHUBHAMBANSAL58&theme=transparent&hide_border=true&ring=66F2CF&fire=66D9FF&currStreakLabel=66F2CF&sideLabels=9AAAC0&dates=9AAAC0&currStreakNum=F4F7FF&sideNums=F4F7FF" width="90%" alt="GitHub contribution streak"/>
 </div>
 
-### Contribution streak
+---
+
+## ◢ 05 / HOW I BUILD
 
 <div align="center">
-<img src="https://streak-stats.demolab.com?user=SHUBHAMBANSAL58&theme=transparent&hide_border=true&ring=D6A84F&fire=58D6FF&currStreakLabel=D6A84F&sideLabels=9AABC2&dates=9AABC2&currStreakNum=F4F6F9&sideNums=F4F6F9" width="90%" alt="GitHub contribution streak statistics"/>
+  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/build-pipeline.svg" width="100%" alt="Five-stage engineering workflow"/>
 </div>
-
-### 3D contribution calendar
 
 <div align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-3d-contrib/profile-night-rainbow.svg"/>
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-3d-contrib/profile-green-animate.svg"/>
-<img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D GitHub contribution calendar"/>
-</picture>
+
+**UNDERSTAND**　→　**ARCHITECT**　→　**DESIGN**　→　**BUILD**　→　**VERIFY**
+
 </div>
-
-### Contribution snake / light & dark mode
-
-<div align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-3d-contrib/github-contribution-grid-snake-dark.svg"/>
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-3d-contrib/github-contribution-grid-snake.svg"/>
-<img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-3d-contrib/github-contribution-grid-snake.svg" width="100%" alt="Animated contribution snake"/>
-</picture>
-</div>
-
-### Engineering workflow
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/build-pipeline.svg" width="100%" alt="Five-stage engineering workflow"/>
-</div>
-
-| PHASE | HOW I APPROACH IT |
-|:--|:--|
-| **01 / Understand** | Define the problem, user, constraints and success criteria. |
-| **02 / Architect** | Map components, data, APIs, integrations and system boundaries. |
-| **03 / Design** | Make the interface clear, consistent and accessible. |
-| **04 / Build** | Implement the core flow, integration and failure states. |
-| **05 / Verify** | Test important paths, inspect edge cases and improve. |
 
 <details>
 <summary><b>Current learning roadmap</b></summary>
 <br/>
 
-- **C++ & DSA:** programming fundamentals, data structures, algorithms and problem-solving.
-- **Core CS:** OOP, operating systems, DBMS, computer networks and software engineering.
-- **Full-stack:** API design, authentication, data modelling, testing and deployment.
+- **C++ & DSA:** core syntax, data structures, algorithms and problem-solving.
+- **Core CS:** OOP, operating systems, DBMS and computer networks.
+- **Full-stack:** APIs, authentication, data modelling, testing and deployment.
 - **Applied AI:** grounded model integrations, useful AI workflows and reliable fallbacks.
-- **Creative engineering:** Three.js, WebGL, motion, 3D interfaces and data visualization.
+- **Creative engineering:** Three.js, WebGL, motion and data visualization.
 
 </details>
 
-## 05 — Connect with me <a id="connect"></a>
+---
 
-I'm open to learning with other developers, building meaningful projects, collaborating on ideas and exploring internship opportunities.
+## ◢ 06 / CONNECT <a id="connect"></a>
 
 <div align="center">
-<a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/"><img src="https://img.shields.io/badge/PORTFOLIO-D6A84F?style=for-the-badge&logo=vercel&logoColor=101827" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/shubham-bansal-600099424"><img src="https://img.shields.io/badge/LINKEDIN-58D6FF?style=for-the-badge&logo=linkedin&logoColor=101827" alt="LinkedIn"/></a>
-<a href="https://github.com/SHUBHAMBANSAL58"><img src="https://img.shields.io/badge/GITHUB-E8D9B8?style=for-the-badge&logo=github&logoColor=101827" alt="GitHub"/></a>
+
+<a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/"><img src="https://img.shields.io/badge/PORTFOLIO-66F2CF?style=for-the-badge&logo=vercel&logoColor=07111C" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/shubham-bansal-600099424"><img src="https://img.shields.io/badge/LINKEDIN-66D9FF?style=for-the-badge&logo=linkedin&logoColor=07111C" alt="LinkedIn"/></a>
+<a href="https://github.com/SHUBHAMBANSAL58"><img src="https://img.shields.io/badge/GITHUB-D1FF70?style=for-the-badge&logo=github&logoColor=07111C" alt="GitHub"/></a>
 <br/><br/>
-<img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-footer.svg" width="100%" alt="Build thoughtfully. Keep moving."/>
-</div>
+<img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-footer.svg" width="100%" alt="Build boldly, ship thoughtfully"/>
+<br/>
+<sub>ENGINEER THE DETAILS · SHIP THE EXPERIENCE · KEEP EVOLVING</sub>
 
-<div align="center">
-<sub>THANKS FOR VISITING · DESIGNED TO EVOLVE · BUILT ONE COMMIT AT A TIME</sub>
 </div>
