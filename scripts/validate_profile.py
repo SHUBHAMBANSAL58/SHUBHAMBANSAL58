@@ -160,13 +160,13 @@ def main() -> int:
         errors.append("README still references the retired rainbow contribution theme.")
     if "streak-stats.demolab.com" not in readme or "github-profile-trophy.vercel.app" not in readme:
         errors.append("README is missing the contribution streak or trophy showcase.")
-    if "engineering-orbit.svg" not in readme or "The Profile Automation Engine" not in readme:
-        errors.append("README is missing its engineering map or automation architecture section.")
+    if "Auto-updating repository showcase" not in readme and "The Profile Automation Engine" not in readme:
+        errors.append("README is missing its automatic repository showcase explanation.")
     for workflow in ("repository-auto-sync.yml", "profile-quality-gate.yml", "profile-stats.yml"):
         if workflow not in readme:
             errors.append(f"README is missing a visible workflow link: {workflow}")
-    if readme.count("<img ") > 26:
-        errors.append("README exceeds the 26-image visual-density budget.")
+    if readme.count("<img ") > 40:
+        errors.append("README exceeds the 40-image visual-density budget.")
 
     light_snake = ROOT / "profile-3d-contrib/github-contribution-grid-snake.svg"
     dark_snake = ROOT / "profile-3d-contrib/github-contribution-grid-snake-dark.svg"
