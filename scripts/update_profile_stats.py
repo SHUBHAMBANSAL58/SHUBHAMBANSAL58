@@ -348,7 +348,6 @@ def main() -> int:
         "profile-stats.svg": build_stats_svg(len(public_owned), stars, forks, followers, updated),
         "language-landscape.svg": build_languages_svg(language_bytes, language_requests, updated),
         "activity-heatmap.svg": build_activity_svg(events if isinstance(events, list) else None, updated),
-        "project-radar.svg": build_project_radar_svg(public_owned, updated),
     }
     for filename, output in outputs.items():
         with open(filename, "w", encoding="utf-8", newline="\n") as file:
