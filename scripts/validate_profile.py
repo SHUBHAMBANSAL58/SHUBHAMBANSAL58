@@ -174,7 +174,7 @@ def main() -> int:
     def workflow_group(path: Path) -> str:
         if not path.is_file():
             return ""
-        match = re.search(r"(?m)^  group:\\s*([^#\\s]+)", path.read_text(encoding="utf-8"))
+        match = re.search(r"(?m)^  group:\s*([^#\s]+)", path.read_text(encoding="utf-8"))
         return match.group(1) if match else ""
 
     sync_group = workflow_group(sync_workflow)
