@@ -146,6 +146,7 @@ def build_languages_svg(language_bytes: Counter[str], repo_count: int, updated: 
 
 
 def build_activity_svg(events, updated: str) -> str:
+    """Render a 90-day public-event heatmap with a recent activity timeline."""
     today = datetime.now(timezone.utc).date()
     start = today - timedelta(days=89)
     counts: Counter[date] = Counter()
@@ -168,19 +169,14 @@ def build_activity_svg(events, updated: str) -> str:
     events_total = sum(counts.values())
     active_days = sum(1 for amount in counts.values() if amount > 0)
     busiest = max(counts.values(), default=0)
-    cell = 23
-    gap = 7
-    grid_x = 76
-    grid_y = 105
+
+    cell, gap, grid_x, grid_y = 23, 7, 76, 105
     cells = []
     for index in range(91):
         day = start + timedelta(days=index)
-        week = index // 7
-        weekday = index % 7
+        week, weekday = index // 7, index % 7
         amount = counts.get(day, 0)
-        if day > today:
-            fill = "#0A1428"
-        elif amount == 0:
+        if amount == 0:
             fill = "#1D2632"
         elif amount == 1:
             fill = "#3B5940"
@@ -190,47 +186,88 @@ def build_activity_svg(events, updated: str) -> str:
             fill = "#C7F464"
         else:
             fill = "#FF835C"
-        x = grid_x + week * (cell + gap)
-        y = grid_y + weekday * (cell + gap)
-        title = f"{day.isoformat()}: {amount} public event(s)"
+        x, y = grid_x + week * (cell + gap), grid_y + weekday * (cell + gap)
         cells.append(
-            f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="5" fill="{fill}" stroke="#A5B0C0" stroke-opacity=".12"><title>{escape(title)}</title></rect>'
+            f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="5" fill="{fill}" stroke="#A5B0C0" stroke-opacity=".12">'
+            f'<title>{day.isoformat()}: {amount} visible public event(s)</title></rect>'
+        )
+
+    event_labels = {
+        "PushEvent": "PUSH",
+        "CreateEvent": "CREATE",
+        "PullRequestEvent": "PULL REQUEST",
+        "IssuesEvent": "ISSUE",
+        "IssueCommentEvent": "COMMENT",
+        "ReleaseEvent": "RELEASE",
+        "WatchEvent": "STAR",
+        "ForkEvent": "FORK",
+        "DeleteEvent": "DELETE",
+        "PublicEvent": "MADE PUBLIC",
+    }
+    ordered_events = sorted(
+        events or [],
+        key=lambda item: str(item.get("created_at") or ""),
+        reverse=True,
+    )[:5]
+
+    timeline = []
+    for index, event in enumerate(ordered_events):
+        repo_name = str((event.get("repo") or {}).get("name") or "public activity")
+        repo_name = repo_name.split("/", 1)[-1]
+        if len(repo_name) > 31:
+            repo_name = repo_name[:28].rstrip() + "..."
+        label = event_labels.get(str(event.get("type") or ""), "ACTIVITY")
+        stamp = str(event.get("created_at") or "")
+        try:
+            when = datetime.fromisoformat(stamp.replace("Z", "+00:00")).strftime("%d %b")
+        except ValueError:
+            when = "DATE N/A"
+        action_color = "#C7F464" if label == "PUSH" else ("#73E3FF" if label in {"PULL REQUEST", "RELEASE"} else "#FF835C")
+        y = 232 + index * 27
+        timeline.append(
+            f'<circle cx="680" cy="{y - 4}" r="3" fill="{action_color}"/>'
+            f'<text x="694" y="{y}" fill="{action_color}" font-family="monospace" font-size="8.5" font-weight="800">{escape(label)}</text>'
+            f'<text x="835" y="{y}" fill="#DCE4EE" font-family="Arial,sans-serif" font-size="10">{escape(repo_name)}</text>'
+            f'<text x="1320" y="{y}" text-anchor="end" fill="#8D9AAF" font-family="monospace" font-size="8.5">{escape(when)}</text>'
         )
 
     body = [
-        '<text x="54" y="45" fill="#A78BFA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="3">ACTIVITY SIGNAL / PUBLIC EVENTS FEED</text>',
-        '<text x="54" y="76" fill="#F4F5F7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="800">Recent public activity</text>',
-        '<text x="54" y="96" fill="#93A9CA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">90-DAY WINDOW • DAILY EVENT SNAPSHOT</text>',
+        '<text x="54" y="45" fill="#A78BFA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="3">ACTIVITY INTELLIGENCE / PUBLIC GITHUB EVENTS</text>',
+        '<text x="54" y="76" fill="#F4F5F7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="800">Contribution pulse</text>',
+        '<text x="54" y="96" fill="#93A9CA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">90-DAY EVENT SNAPSHOT · RECENT 5 PUBLIC ACTIONS</text>',
         "".join(cells),
         '<text x="76" y="344" fill="#8FA8D0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9">OLDER</text>',
-        '<text x="530" y="344" text-anchor="end" fill="#8FA8D0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9">RECENT</text>',
-        '<rect x="650" y="110" width="700" height="225" rx="18" fill="#FFFFFF" fill-opacity=".025" stroke="#A5B0C0" stroke-opacity=".22"/>',
-        '<text x="685" y="150" fill="#8FA8D0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="800" letter-spacing="1.5">VISIBLE PUBLIC EVENTS</text>',
-        f'<text x="685" y="198" fill="#F4F5F7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="37" font-weight="850">{events_total if available else "N/A"}</text>',
-        '<text x="920" y="150" fill="#8FA8D0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="800" letter-spacing="1.5">ACTIVE DAYS</text>',
-        f'<text x="920" y="198" fill="#F4F5F7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="37" font-weight="850">{active_days if available else "N/A"}</text>',
-        '<text x="1150" y="150" fill="#8FA8D0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="800" letter-spacing="1.5">BUSIEST DAY</text>',
-        f'<text x="1150" y="198" fill="#F4F5F7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="37" font-weight="850">{busiest if available else "N/A"}</text>',
+        '<text x="466" y="344" text-anchor="end" fill="#8FA8D0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9">RECENT</text>',
+        '<rect x="610" y="108" width="760" height="244" rx="18" fill="#FFFFFF" fill-opacity=".025" stroke="#A5B0C0" stroke-opacity=".22"/>',
+        '<text x="642" y="137" fill="#A78BFA" font-family="monospace" font-size="9" font-weight="800" letter-spacing="2">RECENT ACTIVITY STREAM</text>',
+        '<text x="642" y="170" fill="#F4F5F7" font-family="Arial,sans-serif" font-size="26" font-weight="900">' + (str(events_total) if available else "N/A") + '</text>',
+        '<text x="642" y="187" fill="#8FA8D0" font-family="Arial,sans-serif" font-size="8.5" font-weight="700">VISIBLE EVENTS</text>',
+        '<text x="825" y="170" fill="#F4F5F7" font-family="Arial,sans-serif" font-size="26" font-weight="900">' + (str(active_days) if available else "N/A") + '</text>',
+        '<text x="825" y="187" fill="#8FA8D0" font-family="Arial,sans-serif" font-size="8.5" font-weight="700">ACTIVE DAYS</text>',
+        '<text x="1005" y="170" fill="#F4F5F7" font-family="Arial,sans-serif" font-size="26" font-weight="900">' + (str(busiest) if available else "N/A") + '</text>',
+        '<text x="1005" y="187" fill="#8FA8D0" font-family="Arial,sans-serif" font-size="8.5" font-weight="700">PEAK / DAY</text>',
+        '<text x="1150" y="170" fill="#F4F5F7" font-family="Arial,sans-serif" font-size="26" font-weight="900">' + (escape(event_types.most_common(1)[0][0].replace("Event", "")) if available and event_types else "—") + '</text>',
+        '<text x="1150" y="187" fill="#8FA8D0" font-family="Arial,sans-serif" font-size="8.5" font-weight="700">TOP EVENT TYPE</text>',
+        '<path d="M642 203H1338" stroke="#77869A" stroke-opacity=".25"/>',
     ]
+
     if not available:
-        body.append('<text x="685" y="250" fill="#FCA5A5" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12">GitHub public events endpoint unavailable during this refresh.</text>')
+        body.append('<text x="680" y="251" fill="#FCA5A5" font-family="Arial,sans-serif" font-size="12">Public event data is temporarily unavailable.</text>')
+    elif not ordered_events:
+        body.append('<text x="680" y="251" fill="#A5B0C0" font-family="Arial,sans-serif" font-size="12">No recent public actions were returned by GitHub.</text>')
     else:
-        top_type = event_types.most_common(1)
-        most_common = top_type[0][0].replace("Event", "") if top_type else "No events"
-        body.append(
-            f'<text x="685" y="250" fill="#A5B0C0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12">Most common visible event: {escape(most_common)}</text>'
-        )
+        body.extend(timeline)
+
     body.extend([
-        '<text x="685" y="285" fill="#7F8B9B" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">GitHub public events API returns a limited recent feed.</text>',
-        '<text x="685" y="303" fill="#7F8B9B" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">This is not the complete private contribution calendar.</text>',
+        '<text x="642" y="333" fill="#7F8B9B" font-family="Arial,sans-serif" font-size="8.5">GitHub public events are a limited snapshot, not the complete contribution calendar.</text>',
         f'<text x="1380" y="378" text-anchor="end" fill="#7F8B9B" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9">REFRESHED {escape(updated)}</text>',
     ])
+
     return svg_shell(
-        "Recent public GitHub activity",
-        f"{events_total} visible public events across {active_days} active days in the recent 90-day window." if available else "GitHub public events feed could not be retrieved.",
+        "Public GitHub activity intelligence",
+        f"{events_total} visible public events across {active_days} active days, with a five-event recent timeline." if available else "GitHub public events data could not be retrieved.",
         1440, 400, "".join(body)
     )
-
 
 
 def build_project_radar_svg(repositories, updated: str) -> str:
