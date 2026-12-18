@@ -7,10 +7,6 @@ on:
   push:
     branches: [main]
     paths:
-      - "profile-banner.svg"
-      - "portfolio-spotlight.svg"
-      - "profile-footer.svg"
-      - "build-pipeline.svg"
       - "scripts/update_profile_stats.py"
       - ".github/workflows/profile-stats.yml"
 
