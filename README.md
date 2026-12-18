@@ -80,10 +80,17 @@ Your public projects are now discovered automatically. Create a new public repos
 
 <!-- AUTO_REPOSITORIES_START -->
 
-<div align="center"><b>9 PUBLIC REPOSITORIES DISCOVERED</b><br/><sub>Last synchronized: 18 Dec 2026, 13:37 UTC · Automatic hourly sync</sub></div>
+<div align="center"><b>9 PUBLIC REPOSITORIES DISCOVERED</b><br/><sub>Last synchronized: 18 Dec 2026, 13:40 UTC · Automatic hourly sync</sub></div>
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<a href="https://raw.githack.com/SHUBHAMBANSAL58/TaskFlow-Pro/main/index.html"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/TaskFlow-Pro/main/assets/screenshots/01-dashboard.png" width="100%" alt="TaskFlow-Pro project preview"/></a>
+<h3><a href="https://github.com/SHUBHAMBANSAL58/TaskFlow-Pro">TaskFlow-Pro</a></h3>
+<p>Responsive Task Management Application using HTML, CSS and JavaScript</p>
+<p><code>JavaScript</code> &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; Updated 18 Dec 2026 &nbsp;·&nbsp; <sub>LIVE DEMO FOUND</sub></p>
+<p><a href="https://github.com/SHUBHAMBANSAL58/TaskFlow-Pro"><img src="https://img.shields.io/badge/VIEW_SOURCE-253247?style=for-the-badge&logo=github&logoColor=white" alt="View source"/></a> &nbsp; <a href="https://raw.githack.com/SHUBHAMBANSAL58/TaskFlow-Pro/main/index.html"><img src="https://img.shields.io/badge/OPEN_LIVE_APP-D6A84F?style=for-the-badge&logo=googlechrome&logoColor=101827" alt="Open live app"/></a></p>
+</td>
 <td width="50%" valign="top">
 <a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/Shubham-Bansal--Portfolio/main/public/assets/aistudio/Screenshot__2345__35e21970.png" width="100%" alt="Shubham-Bansal--Portfolio project preview"/></a>
 <h3><a href="https://github.com/SHUBHAMBANSAL58/Shubham-Bansal--Portfolio">Shubham-Bansal--Portfolio</a></h3>
@@ -91,6 +98,8 @@ Your public projects are now discovered automatically. Create a new public repos
 <p><code>TypeScript</code> &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; Updated 18 Dec 2026 &nbsp;·&nbsp; <sub>LIVE DEMO FOUND</sub></p>
 <p><a href="https://github.com/SHUBHAMBANSAL58/Shubham-Bansal--Portfolio"><img src="https://img.shields.io/badge/VIEW_SOURCE-253247?style=for-the-badge&logo=github&logoColor=white" alt="View source"/></a> &nbsp; <a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/"><img src="https://img.shields.io/badge/OPEN_LIVE_APP-D6A84F?style=for-the-badge&logo=googlechrome&logoColor=101827" alt="Open live app"/></a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://aethergrid-rouge.vercel.app"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/AETHERGRID/main/docs/screenshots/command-center.png" width="100%" alt="AETHERGRID project preview"/></a>
 <h3><a href="https://github.com/SHUBHAMBANSAL58/AETHERGRID">AETHERGRID</a></h3>
@@ -98,17 +107,7 @@ Your public projects are now discovered automatically. Create a new public repos
 <p><code>TypeScript</code> &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; Updated 18 Dec 2026 &nbsp;·&nbsp; <sub>LIVE DEMO FOUND</sub></p>
 <p><a href="https://github.com/SHUBHAMBANSAL58/AETHERGRID"><img src="https://img.shields.io/badge/VIEW_SOURCE-253247?style=for-the-badge&logo=github&logoColor=white" alt="View source"/></a> &nbsp; <a href="https://aethergrid-rouge.vercel.app"><img src="https://img.shields.io/badge/OPEN_LIVE_APP-D6A84F?style=for-the-badge&logo=googlechrome&logoColor=101827" alt="Open live app"/></a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
-<a href="https://github.com/SHUBHAMBANSAL58/TaskFlow-Pro"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/TaskFlow-Pro/main/assets/screenshots/01-dashboard.png" width="100%" alt="TaskFlow-Pro project preview"/></a>
-<h3><a href="https://github.com/SHUBHAMBANSAL58/TaskFlow-Pro">TaskFlow-Pro</a></h3>
-<p>Responsive Task Management Application using HTML, CSS and JavaScript</p>
-<p><code>JavaScript</code> &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; Updated 14 Dec 2026 &nbsp;·&nbsp; <sub>SOURCE AVAILABLE</sub></p>
-<p><a href="https://github.com/SHUBHAMBANSAL58/TaskFlow-Pro"><img src="https://img.shields.io/badge/VIEW_SOURCE-253247?style=for-the-badge&logo=github&logoColor=white" alt="View source"/></a> &nbsp; <sub>NO DEPLOYMENT URL DETECTED</sub></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://tracenest.ai.studio"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/TRACENEST/main/src/assets/images/vault_power_bank_1796459297599.jpg" width="100%" alt="TRACENEST project preview"/></a>
 <h3><a href="https://github.com/SHUBHAMBANSAL58/TRACENEST">TRACENEST</a></h3>
 <p>AI-powered Product Safety, Recall Intelligence, and Personal Inventory Management Platform.</p>
 <p><code>TypeScript</code> &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; Updated 14 Dec 2026 &nbsp;·&nbsp; <sub>LIVE DEMO FOUND</sub></p>
