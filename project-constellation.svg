@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="590" viewBox="0 0 1440 590" role="img" aria-labelledby="title desc">
+<title id="title">Shubham Bansal Project Constellation</title>
+<desc id="desc">A constellation map connecting eight featured software projects across AI, environmental intelligence, commerce, education, scientific computing and productivity.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050A17"/><stop offset=".5" stop-color="#0B1730"/><stop offset="1" stop-color="#1B1034"/></linearGradient>
+ <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22D3EE"/><stop offset=".52" stop-color="#818CF8"/><stop offset="1" stop-color="#E879F9"/></linearGradient>
+ <radialGradient id="hub"><stop stop-color="#818CF8" stop-opacity=".32"/><stop offset="1" stop-color="#818CF8" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#A5B4FC" stroke-opacity=".07"/></pattern>
+ <filter id="blur"><feGaussianBlur stdDeviation="28"/></filter>
+ <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1440" height="590" rx="26" fill="url(#bg)"/><rect width="1440" height="590" rx="26" fill="url(#grid)"/>
+<ellipse cx="720" cy="298" rx="330" ry="240" fill="url(#hub)" filter="url(#blur)"/>
+<text x="64" y="58" fill="#67E8F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="800" letter-spacing="3">THE BUILD UNIVERSE / PROJECT CONSTELLATION</text>
+<text x="64" y="91" fill="#E7EEFF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="600">Different domains. One goal: build useful technology.</text>
+<g fill="none" stroke="url(#line)" stroke-opacity=".36" stroke-width="1.5" stroke-dasharray="4 8">
+ <path d="M720 295 Q520 140 300 160"/><path d="M720 295 Q720 125 720 150"/><path d="M720 295 Q930 140 1140 160"/>
+ <path d="M720 295 Q500 280 270 330"/><path d="M720 295 Q940 280 1170 330"/>
+ <path d="M720 295 Q520 455 300 475"/><path d="M720 295 Q720 460 720 476"/><path d="M720 295 Q950 455 1140 475"/>
+</g>
+<g stroke="url(#line)" stroke-opacity=".72" fill="#0B1730">
+ <rect x="105" y="125" width="390" height="88" rx="16"/><rect x="525" y="112" width="390" height="88" rx="16"/><rect x="945" y="125" width="390" height="88" rx="16"/>
+ <rect x="75" y="286" width="390" height="88" rx="16"/><rect x="975" y="286" width="390" height="88" rx="16"/>
+ <rect x="105" y="430" width="390" height="88" rx="16"/><rect x="525" y="445" width="390" height="88" rx="16"/><rect x="945" y="430" width="390" height="88" rx="16"/>
+</g>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+ <g fill="#67E8F9"><circle cx="133" cy="153" r="5"/><circle cx="553" cy="140" r="5"/><circle cx="973" cy="153" r="5"/><circle cx="103" cy="314" r="5"/><circle cx="1003" cy="314" r="5"/><circle cx="133" cy="458" r="5"/><circle cx="553" cy="473" r="5"/><circle cx="973" cy="458" r="5"/></g>
+ <g fill="#F8FAFC" font-size="19" font-weight="800">
+  <text x="153" y="165">AETHERGRID</text><text x="573" y="152">SKILLSYNC AI</text><text x="993" y="165">TRACENEST</text>
+  <text x="123" y="326">NEXORA V3</text><text x="1023" y="326">QUIZVERSE NEXUS</text>
+  <text x="153" y="470">INKWAVE NEXUS</text><text x="573" y="485">QUANTUM CORE</text><text x="993" y="470">TASKFLOW PRO</text>
+ </g>
+ <g fill="#AFC3E7" font-size="12" font-weight="600" letter-spacing=".5">
+  <text x="153" y="187">ENVIRONMENTAL INTELLIGENCE</text><text x="573" y="174">CAREER / AI WORKFLOWS</text><text x="993" y="187">PRODUCT SAFETY</text>
+  <text x="123" y="348">MULTI-VENDOR COMMERCE</text><text x="1023" y="348">LEARNING / ASSESSMENT</text>
+  <text x="153" y="492">PUBLISHING / CREATOR TOOLS</text><text x="573" y="507">SCIENTIFIC COMPUTING</text><text x="993" y="492">PRODUCTIVITY</text>
+ </g>
+</g>
+<g transform="translate(720 295)">
+ <circle r="88" fill="#070F22" stroke="#A5B4FC" stroke-opacity=".55" stroke-width="1.5"/>
+ <circle r="75" fill="none" stroke="url(#line)" stroke-width="2.5"/>
+ <circle r="62" fill="none" stroke="#67E8F9" stroke-opacity=".3" stroke-dasharray="2 8"/>
+ <text x="0" y="-4" fill="#F8FAFC" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="35" font-weight="850">SB</text>
+ <text x="0" y="22" fill="#A5B4FC" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9" font-weight="800" letter-spacing="2">BUILD LAB</text>
+ <circle r="112" fill="none" stroke="url(#line)" stroke-opacity=".2" stroke-dasharray="2 9"/>
+</g>
+<g fill="#C4B5FD" filter="url(#glow)"><circle cx="520" cy="245" r="3"/><circle cx="870" cy="230" r="3"/><circle cx="545" cy="370" r="3"/><circle cx="900" cy="375" r="3"/></g>
+<text x="1375" y="565" text-anchor="end" fill="#8299C7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="2">EXPLORE THE REPOSITORIES BELOW</text>
+<rect x="1" y="1" width="1438" height="588" rx="25" fill="none" stroke="#A5B4FC" stroke-opacity=".18"/>
+</svg>
