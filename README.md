@@ -29,7 +29,14 @@
 
 ---
 
-## ◈ 00 / Portfolio launch
+## ◉ 00 / Live GitHub telemetry
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-stats.svg" width="100%" alt="Automatically refreshed GitHub profile statistics" />
+  <sub>Self-hosted profile metrics generated from GitHub's public API and refreshed daily by GitHub Actions.</sub>
+</div>
+
+## ◈ 01 / Portfolio launch
 
 <div align="center">
   <a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/">
@@ -49,7 +56,15 @@ My portfolio is the interactive home for my work — not just a list of technolo
 
 ---
 
-## 🚀 01 / Featured builds
+## 🛰️ 02 / The project constellation
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/project-constellation.svg" width="100%" alt="Map of eight projects connected to the Shubham Bansal Build Lab" />
+</div>
+
+A visual map of the different problem spaces represented across my repositories.
+
+## 🚀 03 / Featured builds
 
 I like exploring problems across different domains — environmental intelligence, career development, product safety, commerce, education, and scientific computing.
 
@@ -133,7 +148,17 @@ I like exploring problems across different domains — environmental intelligenc
 
 ---
 
-## 🧬 02 / Technology universe
+## ⚙️ 04 / The engineering loop
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/build-pipeline.svg" width="100%" alt="Understand, architect, design, build and verify engineering workflow" />
+</div>
+
+The goal is not to collect features. It is to understand the problem, design a coherent solution, implement it, and verify that it actually works.
+
+---
+
+## 🧬 05 / Technology universe
 
 Technologies represented across my projects and learning journey. Hands-on experience and proficiency vary by tool.
 
@@ -151,13 +176,13 @@ Technologies represented across my projects and learning journey. Hands-on exper
   <code>DESIGN</code> ◈ <code>ENGINEER</code> ◈ <code>INTEGRATE</code> ◈ <code>TEST</code> ◈ <code>SHIP</code>
 </div>
 
-## 🎯 03 / Current learning vector
+## 🎯 06 / Current learning vector
 
 **Main focus:** C++ · Data Structures &amp; Algorithms · problem-solving · computer science fundamentals.
 
 I am working toward stronger foundations so I can reason about, build, debug, and explain software independently — not just assemble tools.
 
-## ⚡ 04 / What drives the builds
+## ⚡ 07 / What drives the builds
 
 | PRINCIPLE | WHAT IT MEANS IN PRACTICE |
 |:--|:--|
@@ -175,7 +200,7 @@ I am working toward stronger foundations so I can reason about, build, debug, an
 
 ---
 
-## ◉ 05 / Connect &amp; explore
+## ◉ 08 / Connect &amp; explore
 
 <div align="center">
   <a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/"><strong>🌐 LIVE PORTFOLIO</strong></a>
