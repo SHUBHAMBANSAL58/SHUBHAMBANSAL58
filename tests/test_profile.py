@@ -16,6 +16,36 @@ import sync_repositories as sync
 import update_profile_stats as stats
 
 
+class GeneratedAssetRegressionTests(unittest.TestCase):
+    def test_current_theme_assets_exist_and_use_matching_snake_accents(self):
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        light_snake = ROOT / "profile-3d-contrib/github-contribution-grid-snake.svg"
+        dark_snake = ROOT / "profile-3d-contrib/github-contribution-grid-snake-dark.svg"
+        self.assertTrue((ROOT / "profile-night-green.svg").is_file() if (ROOT / "profile-night-green.svg").is_file() else (ROOT / "profile-3d-contrib/profile-night-green.svg").is_file())
+        self.assertIn("profile-night-green.svg", readme)
+        self.assertNotIn("profile-night-rainbow.svg", readme)
+        self.assertIn("#C7F464", light_snake.read_text(encoding="utf-8"))
+        self.assertIn("#73E3FF", dark_snake.read_text(encoding="utf-8"))
+
+    def test_all_profile_dashboard_assets_are_present(self):
+        expected = (
+            "profile-banner.svg",
+            "profile-footer.svg",
+            "engineering-terminal.svg",
+            "engineering-orbit.svg",
+            "build-pipeline.svg",
+            "portfolio-spotlight.svg",
+            "profile-stats.svg",
+            "language-landscape.svg",
+            "activity-heatmap.svg",
+            "project-constellation.svg",
+            "project-radar.svg",
+        )
+        for name in expected:
+            with self.subTest(asset=name):
+                self.assertTrue((ROOT / name).is_file(), name)
+
+
 class UrlDiscoveryTests(unittest.TestCase):
     def test_normalise_url_adds_https_and_removes_punctuation(self):
         self.assertEqual(sync.normalise_url("example.com/app)."), "https://example.com/app")
