@@ -143,6 +143,8 @@ def main() -> int:
         "project-radar.svg",
         "activity-heatmap.svg",
         "engineering-terminal.svg",
+        "engineering-orbit.svg",
+        "build-pipeline.svg",
         "profile-footer.svg",
         "profile-3d-contrib/profile-night-green.svg",
         "profile-3d-contrib/profile-green.svg",
@@ -159,6 +161,11 @@ def main() -> int:
         errors.append("README still embeds a duplicate project gallery alongside the project table.")
     if "streak-stats.demolab.com" not in readme or "github-profile-trophy.vercel.app" not in readme:
         errors.append("README is missing the contribution streak or trophy showcase.")
+    if "engineering-orbit.svg" not in readme or "The Profile Automation Engine" not in readme:
+        errors.append("README is missing its engineering map or automation architecture section.")
+    for workflow in ("repository-auto-sync.yml", "profile-quality-gate.yml", "profile-stats.yml"):
+        if workflow not in readme:
+            errors.append(f"README is missing a visible workflow link: {workflow}")
     if readme.count("<img ") > 22:
         errors.append("README exceeds the 22-image visual-density budget.")
 
