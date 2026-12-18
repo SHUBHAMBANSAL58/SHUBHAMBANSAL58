@@ -17,34 +17,29 @@ import update_profile_stats as stats
 
 
 class GeneratedAssetRegressionTests(unittest.TestCase):
-    def test_current_theme_assets_exist_and_use_matching_snake_accents(self):
+    def test_current_theme_asset_is_used_without_legacy_rainbow(self):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
-        light_snake = ROOT / "profile-3d-contrib/github-contribution-grid-snake.svg"
-        dark_snake = ROOT / "profile-3d-contrib/github-contribution-grid-snake-dark.svg"
-        self.assertTrue((ROOT / "profile-night-green.svg").is_file() if (ROOT / "profile-night-green.svg").is_file() else (ROOT / "profile-3d-contrib/profile-night-green.svg").is_file())
+        self.assertTrue((ROOT / "profile-3d-contrib/profile-night-green.svg").is_file())
         self.assertIn("profile-night-green.svg", readme)
         self.assertNotIn("profile-night-rainbow.svg", readme)
-        self.assertIn("#C7F464", light_snake.read_text(encoding="utf-8"))
-        self.assertIn("#73E3FF", dark_snake.read_text(encoding="utf-8"))
 
-    def test_all_profile_dashboard_assets_are_present(self):
+    def test_only_core_profile_visual_assets_are_referenced(self):
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
         expected = (
             "profile-banner.svg",
-            "profile-footer.svg",
-            "engineering-terminal.svg",
-            "engineering-orbit.svg",
-            "build-pipeline.svg",
-            "portfolio-spotlight.svg",
             "profile-stats.svg",
             "language-landscape.svg",
-            "activity-heatmap.svg",
-            "project-constellation.svg",
-            "project-radar.svg",
+            "profile-3d-contrib/profile-night-green.svg",
         )
         for name in expected:
             with self.subTest(asset=name):
                 self.assertTrue((ROOT / name).is_file(), name)
-
+                self.assertIn(name, readme)
+        self.assertLessEqual(readme.count("<img "), 12)
+        self.assertNotIn("project-radar.svg", readme)
+        self.assertNotIn("project-constellation.svg", readme)
+        self.assertNotIn("activity-heatmap.svg", readme)
+        self.assertNotIn("github-contribution-grid-snake", readme)
 
 class UrlDiscoveryTests(unittest.TestCase):
     def test_normalise_url_adds_https_and_removes_punctuation(self):
@@ -141,7 +136,7 @@ class ShowcaseGenerationTests(unittest.TestCase):
             "sample/live-safe": {
                 "demo_url": "https://live-safe.vercel.app",
                 "demo_source": "Repository homepage",
-                "screenshot": "",
+                "screenshot": "https://example.com/preview.png",
             },
             "sample/source-only": {
                 "demo_url": "",
@@ -150,19 +145,20 @@ class ShowcaseGenerationTests(unittest.TestCase):
             },
         }
 
-    def test_cards_have_source_and_correct_demo_fallback(self):
+    def test_project_table_has_all_sources_and_correct_demo_fallback(self):
         generated = sync.build_repository_cards(self.repositories, self.metadata)
-        self.assertEqual(generated.count("SOURCE_CODE-"), 2)
-        self.assertEqual(generated.count("OPEN_LIVE_APP-"), 1)
-        self.assertEqual(generated.count("NO DEPLOYMENT URL DETECTED"), 1)
+        self.assertEqual(generated.count('class="project-source"'), 2)
+        self.assertEqual(generated.count(">Source ↗</a>"), 2)
+        self.assertEqual(generated.count(">Live ↗</a>"), 1)
+        self.assertIn("SOURCE ONLY", generated)
         self.assertIn("2 PUBLIC PROJECTS", generated)
 
-    def test_cards_escape_remote_repository_metadata(self):
+    def test_project_table_escapes_remote_repository_metadata(self):
         generated = sync.build_repository_cards(self.repositories, self.metadata)
         self.assertIn("A &lt;safe&gt; &amp; useful &quot;project&quot;.", generated)
         self.assertNotIn('A <safe> & useful "project".', generated)
 
-    def test_preview_card_is_not_labelled_as_production(self):
+    def test_preview_is_not_labelled_as_a_live_deployment(self):
         metadata = {
             "sample/live-safe": {
                 "demo_url": "https://raw.githack.com/sample/project/main/index.html",
@@ -171,8 +167,15 @@ class ShowcaseGenerationTests(unittest.TestCase):
             }
         }
         generated = sync.build_repository_cards(self.repositories[:1], metadata)
-        self.assertIn("OPEN_PREVIEW-", generated)
-        self.assertNotIn("OPEN_LIVE_APP-", generated)
+        self.assertIn(">Preview ↗</a>", generated)
+        self.assertNotIn(">Live ↗</a>", generated)
+
+    def test_project_table_uses_text_links_instead_of_large_screenshot_tiles(self):
+        generated = sync.build_repository_cards(self.repositories, self.metadata)
+        self.assertIn("<thead>", generated)
+        self.assertIn("<th>PROJECT</th>", generated)
+        self.assertNotIn("<img ", generated)
+        self.assertNotIn("for-the-badge", generated)
 
     def test_generated_project_svgs_are_valid_xml(self):
         gallery = sync.build_project_gallery_svg(self.repositories, self.metadata, "2026-12-18 12:00 UTC")
@@ -181,7 +184,6 @@ class ShowcaseGenerationTests(unittest.TestCase):
             ET.fromstring(document)
         self.assertIn("2 public builds", gallery)
         self.assertIn("DEPLOYED", radar)
-
 
 class TelemetryGenerationTests(unittest.TestCase):
     def test_stats_and_language_svgs_are_valid(self):
