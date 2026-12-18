@@ -88,92 +88,92 @@ New public repositories appear here automatically. Each card includes the reposi
 
 <!-- AUTO_REPOSITORIES_START -->
 
-<div align="center"><b>9 PUBLIC PROJECTS · 9 DEMO LINKS DETECTED</b><br/><sub>Last synchronized: 18 Dec 2026, 14:36 UTC · Automatic hourly sync</sub></div>
+<div align="center"><b>9 PUBLIC PROJECTS · 8 DEPLOYED APPS · 1 BROWSER PREVIEWS</b><br/><sub>Synced 18 Dec 2026, 14:50 UTC · Automatic hourly discovery</sub></div>
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<div align="right"><sub>BUILD 01 / DEMO LINK</sub></div>
+<div align="right"><sub>BUILD 01 / <span>BROWSER PREVIEW</span></sub></div>
 <a href="https://raw.githack.com/SHUBHAMBANSAL58/TaskFlow-Pro/main/index.html"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/TaskFlow-Pro/main/assets/screenshots/01-dashboard.png" width="100%" alt="TaskFlow-Pro project preview"/></a>
 <h3><a href="https://github.com/SHUBHAMBANSAL58/TaskFlow-Pro">TaskFlow-Pro</a></h3>
 <p>Responsive Task Management Application using HTML, CSS and JavaScript</p>
-<p><code>JavaScript</code> &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; Updated 18 Dec 2026 &nbsp;·&nbsp; <sub>DEMO LINK FOUND</sub></p>
-<p><a href="https://github.com/SHUBHAMBANSAL58/TaskFlow-Pro"><img src="https://img.shields.io/badge/VIEW_SOURCE-203149?style=for-the-badge&logo=github&logoColor=white" alt="View source"/></a> &nbsp; <a href="https://raw.githack.com/SHUBHAMBANSAL58/TaskFlow-Pro/main/index.html"><img src="https://img.shields.io/badge/OPEN_DEMO-66F2CF?style=for-the-badge&logo=googlechrome&logoColor=07111C" alt="Open project demo"/></a></p>
+<p><code>JavaScript</code> &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; Updated 18 Dec 2026</p>
+<p><a href="https://raw.githack.com/SHUBHAMBANSAL58/TaskFlow-Pro/main/index.html"><img src="https://img.shields.io/badge/OPEN_PREVIEW-FF835C?style=for-the-badge&logo=googlechrome&logoColor=11151B" alt="Open browser preview"/></a> &nbsp; <a href="https://github.com/SHUBHAMBANSAL58/TaskFlow-Pro"><img src="https://img.shields.io/badge/SOURCE_CODE-222B36?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a></p>
 </td>
 <td width="50%" valign="top">
-<div align="right"><sub>BUILD 02 / DEMO LINK</sub></div>
+<div align="right"><sub>BUILD 02 / <span>DEPLOYED APP</span></sub></div>
 <a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/Shubham-Bansal--Portfolio/main/public/assets/aistudio/Screenshot__2345__35e21970.png" width="100%" alt="Shubham-Bansal--Portfolio project preview"/></a>
 <h3><a href="https://github.com/SHUBHAMBANSAL58/Shubham-Bansal--Portfolio">Shubham-Bansal--Portfolio</a></h3>
-<p>A modern, interactive developer portfolio showcasing my projects, technical skills, experience, certifications, and journey as an aspiring Full Stack Developer and AI enthusiast.</p>
-<p><code>TypeScript</code> &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; Updated 18 Dec 2026 &nbsp;·&nbsp; <sub>DEMO LINK FOUND</sub></p>
-<p><a href="https://github.com/SHUBHAMBANSAL58/Shubham-Bansal--Portfolio"><img src="https://img.shields.io/badge/VIEW_SOURCE-203149?style=for-the-badge&logo=github&logoColor=white" alt="View source"/></a> &nbsp; <a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/"><img src="https://img.shields.io/badge/OPEN_DEMO-66F2CF?style=for-the-badge&logo=googlechrome&logoColor=07111C" alt="Open project demo"/></a></p>
+<p>A modern, interactive developer portfolio showcasing my projects, technical skills, experience, certifications, and journey as an aspiring Full Sta...</p>
+<p><code>TypeScript</code> &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; Updated 18 Dec 2026</p>
+<p><a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/"><img src="https://img.shields.io/badge/OPEN_LIVE_APP-C7F464?style=for-the-badge&logo=googlechrome&logoColor=11151B" alt="Open deployed app"/></a> &nbsp; <a href="https://github.com/SHUBHAMBANSAL58/Shubham-Bansal--Portfolio"><img src="https://img.shields.io/badge/SOURCE_CODE-222B36?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<div align="right"><sub>BUILD 03 / DEMO LINK</sub></div>
+<div align="right"><sub>BUILD 03 / <span>DEPLOYED APP</span></sub></div>
 <a href="https://aethergrid-rouge.vercel.app"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/AETHERGRID/main/docs/screenshots/command-center.png" width="100%" alt="AETHERGRID project preview"/></a>
 <h3><a href="https://github.com/SHUBHAMBANSAL58/AETHERGRID">AETHERGRID</a></h3>
-<p>AI-powered planetary and urban environmental intelligence platform combining live weather, air quality, 3D Earth visualization, explainable risk analytics, ML modeling, and grounded AI de...</p>
-<p><code>TypeScript</code> &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; Updated 18 Dec 2026 &nbsp;·&nbsp; <sub>DEMO LINK FOUND</sub></p>
-<p><a href="https://github.com/SHUBHAMBANSAL58/AETHERGRID"><img src="https://img.shields.io/badge/VIEW_SOURCE-203149?style=for-the-badge&logo=github&logoColor=white" alt="View source"/></a> &nbsp; <a href="https://aethergrid-rouge.vercel.app"><img src="https://img.shields.io/badge/OPEN_DEMO-66F2CF?style=for-the-badge&logo=googlechrome&logoColor=07111C" alt="Open project demo"/></a></p>
+<p>AI-powered planetary and urban environmental intelligence platform combining live weather, air quality, 3D Earth visualization, explainable risk an...</p>
+<p><code>TypeScript</code> &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; Updated 18 Dec 2026</p>
+<p><a href="https://aethergrid-rouge.vercel.app"><img src="https://img.shields.io/badge/OPEN_LIVE_APP-C7F464?style=for-the-badge&logo=googlechrome&logoColor=11151B" alt="Open deployed app"/></a> &nbsp; <a href="https://github.com/SHUBHAMBANSAL58/AETHERGRID"><img src="https://img.shields.io/badge/SOURCE_CODE-222B36?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a></p>
 </td>
 <td width="50%" valign="top">
-<div align="right"><sub>BUILD 04 / DEMO LINK</sub></div>
+<div align="right"><sub>BUILD 04 / <span>DEPLOYED APP</span></sub></div>
 <h3><a href="https://github.com/SHUBHAMBANSAL58/TRACENEST">TRACENEST</a></h3>
 <p>AI-powered Product Safety, Recall Intelligence, and Personal Inventory Management Platform.</p>
-<p><code>TypeScript</code> &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; Updated 14 Dec 2026 &nbsp;·&nbsp; <sub>DEMO LINK FOUND</sub></p>
-<p><a href="https://github.com/SHUBHAMBANSAL58/TRACENEST"><img src="https://img.shields.io/badge/VIEW_SOURCE-203149?style=for-the-badge&logo=github&logoColor=white" alt="View source"/></a> &nbsp; <a href="https://tracenest.ai.studio"><img src="https://img.shields.io/badge/OPEN_DEMO-66F2CF?style=for-the-badge&logo=googlechrome&logoColor=07111C" alt="Open project demo"/></a></p>
+<p><code>TypeScript</code> &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; Updated 14 Dec 2026</p>
+<p><a href="https://tracenest.ai.studio"><img src="https://img.shields.io/badge/OPEN_LIVE_APP-C7F464?style=for-the-badge&logo=googlechrome&logoColor=11151B" alt="Open deployed app"/></a> &nbsp; <a href="https://github.com/SHUBHAMBANSAL58/TRACENEST"><img src="https://img.shields.io/badge/SOURCE_CODE-222B36?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<div align="right"><sub>BUILD 05 / DEMO LINK</sub></div>
+<div align="right"><sub>BUILD 05 / <span>DEPLOYED APP</span></sub></div>
 <a href="https://nexora-v3-ai-multi-vendor-marketpla.vercel.app"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/NEXORA-V3-AI-Multi-Vendor-Marketplace/main/public/assets/aistudio/Screenshot__2303__91cbe140.png" width="100%" alt="NEXORA-V3-AI-Multi-Vendor-Marketplace project preview"/></a>
 <h3><a href="https://github.com/SHUBHAMBANSAL58/NEXORA-V3-AI-Multi-Vendor-Marketplace">NEXORA-V3-AI-Multi-Vendor-Marketplace</a></h3>
-<p>An Indian multi-vendor e-commerce marketplace featuring the NOVA AI shopping concierge, customer/seller/admin portals, INR GST invoicing with PDF export, interactive Razorpay checkout sim...</p>
-<p><code>TypeScript</code> &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; Updated 03 Dec 2026 &nbsp;·&nbsp; <sub>DEMO LINK FOUND</sub></p>
-<p><a href="https://github.com/SHUBHAMBANSAL58/NEXORA-V3-AI-Multi-Vendor-Marketplace"><img src="https://img.shields.io/badge/VIEW_SOURCE-203149?style=for-the-badge&logo=github&logoColor=white" alt="View source"/></a> &nbsp; <a href="https://nexora-v3-ai-multi-vendor-marketpla.vercel.app"><img src="https://img.shields.io/badge/OPEN_DEMO-66F2CF?style=for-the-badge&logo=googlechrome&logoColor=07111C" alt="Open project demo"/></a></p>
+<p>An Indian multi-vendor e-commerce marketplace featuring the NOVA AI shopping concierge, customer/seller/admin portals, INR GST invoicing with PDF e...</p>
+<p><code>TypeScript</code> &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; Updated 03 Dec 2026</p>
+<p><a href="https://nexora-v3-ai-multi-vendor-marketpla.vercel.app"><img src="https://img.shields.io/badge/OPEN_LIVE_APP-C7F464?style=for-the-badge&logo=googlechrome&logoColor=11151B" alt="Open deployed app"/></a> &nbsp; <a href="https://github.com/SHUBHAMBANSAL58/NEXORA-V3-AI-Multi-Vendor-Marketplace"><img src="https://img.shields.io/badge/SOURCE_CODE-222B36?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a></p>
 </td>
 <td width="50%" valign="top">
-<div align="right"><sub>BUILD 06 / DEMO LINK</sub></div>
+<div align="right"><sub>BUILD 06 / <span>DEPLOYED APP</span></sub></div>
 <a href="https://quiz-verse-nexus.vercel.app"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/QuizVerse-Nexus/main/public/assets/aistudio/Screenshot__2324__ff22d807.png" width="100%" alt="QuizVerse-Nexus project preview"/></a>
 <h3><a href="https://github.com/SHUBHAMBANSAL58/QuizVerse-Nexus">QuizVerse-Nexus</a></h3>
 <p>AI-powered quiz, learning, and assessment ecosystem with live multiplayer arena, adaptive analytics, and verified certificates.</p>
-<p><code>TypeScript</code> &nbsp;·&nbsp; ⭐ 0 &nbsp;·&nbsp; Updated 02 Dec 2026 &nbsp;·&nbsp; <sub>DEMO LINK FOUND</sub></p>
-<p><a href="https://github.com/SHUBHAMBANSAL58/QuizVerse-Nexus"><img src="https://img.shields.io/badge/VIEW_SOURCE-203149?style=for-the-badge&logo=github&logoColor=white" alt="View source"/></a> &nbsp; <a href="https://quiz-verse-nexus.vercel.app"><img src="https://img.shields.io/badge/OPEN_DEMO-66F2CF?style=for-the-badge&logo=googlechrome&logoColor=07111C" alt="Open project demo"/></a></p>
+<p><code>TypeScript</code> &nbsp;·&nbsp; ⭐ 0 &nbsp;·&nbsp; Updated 02 Dec 2026</p>
+<p><a href="https://quiz-verse-nexus.vercel.app"><img src="https://img.shields.io/badge/OPEN_LIVE_APP-C7F464?style=for-the-badge&logo=googlechrome&logoColor=11151B" alt="Open deployed app"/></a> &nbsp; <a href="https://github.com/SHUBHAMBANSAL58/QuizVerse-Nexus"><img src="https://img.shields.io/badge/SOURCE_CODE-222B36?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<div align="right"><sub>BUILD 07 / DEMO LINK</sub></div>
+<div align="right"><sub>BUILD 07 / <span>DEPLOYED APP</span></sub></div>
 <h3><a href="https://github.com/SHUBHAMBANSAL58/SKILLSYNC-AI">SKILLSYNC-AI</a></h3>
-<p>AI-powered career intelligence &amp; job readiness platform built with React 19, TypeScript, Gemini API, Firebase, Recharts, and Three.js — featuring ATS resume scoring, 30-day skill growth a...</p>
-<p><code>TypeScript</code> &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; Updated 02 Dec 2026 &nbsp;·&nbsp; <sub>DEMO LINK FOUND</sub></p>
-<p><a href="https://github.com/SHUBHAMBANSAL58/SKILLSYNC-AI"><img src="https://img.shields.io/badge/VIEW_SOURCE-203149?style=for-the-badge&logo=github&logoColor=white" alt="View source"/></a> &nbsp; <a href="https://skillsync-ai-eight-beta.vercel.app"><img src="https://img.shields.io/badge/OPEN_DEMO-66F2CF?style=for-the-badge&logo=googlechrome&logoColor=07111C" alt="Open project demo"/></a></p>
+<p>AI-powered career intelligence &amp; job readiness platform built with React 19, TypeScript, Gemini API, Firebase, Recharts, and Three.js — featuring A...</p>
+<p><code>TypeScript</code> &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; Updated 02 Dec 2026</p>
+<p><a href="https://skillsync-ai-eight-beta.vercel.app"><img src="https://img.shields.io/badge/OPEN_LIVE_APP-C7F464?style=for-the-badge&logo=googlechrome&logoColor=11151B" alt="Open deployed app"/></a> &nbsp; <a href="https://github.com/SHUBHAMBANSAL58/SKILLSYNC-AI"><img src="https://img.shields.io/badge/SOURCE_CODE-222B36?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a></p>
 </td>
 <td width="50%" valign="top">
-<div align="right"><sub>BUILD 08 / DEMO LINK</sub></div>
+<div align="right"><sub>BUILD 08 / <span>DEPLOYED APP</span></sub></div>
 <h3><a href="https://github.com/SHUBHAMBANSAL58/INKWAVE-NEXUS">INKWAVE-NEXUS</a></h3>
-<p>An AI-powered social publishing platform and 4-agent task orchestration workspace featuring dependency graphs, focus tools, creator analytics, and interactive 3D visuals.</p>
-<p><code>TypeScript</code> &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; Updated 02 Dec 2026 &nbsp;·&nbsp; <sub>DEMO LINK FOUND</sub></p>
-<p><a href="https://github.com/SHUBHAMBANSAL58/INKWAVE-NEXUS"><img src="https://img.shields.io/badge/VIEW_SOURCE-203149?style=for-the-badge&logo=github&logoColor=white" alt="View source"/></a> &nbsp; <a href="https://inkwave-nexus.vercel.app"><img src="https://img.shields.io/badge/OPEN_DEMO-66F2CF?style=for-the-badge&logo=googlechrome&logoColor=07111C" alt="Open project demo"/></a></p>
+<p>An AI-powered social publishing platform and 4-agent task orchestration workspace featuring dependency graphs, focus tools, creator analytics, and...</p>
+<p><code>TypeScript</code> &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; Updated 02 Dec 2026</p>
+<p><a href="https://inkwave-nexus.vercel.app"><img src="https://img.shields.io/badge/OPEN_LIVE_APP-C7F464?style=for-the-badge&logo=googlechrome&logoColor=11151B" alt="Open deployed app"/></a> &nbsp; <a href="https://github.com/SHUBHAMBANSAL58/INKWAVE-NEXUS"><img src="https://img.shields.io/badge/SOURCE_CODE-222B36?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<div align="right"><sub>BUILD 09 / DEMO LINK</sub></div>
+<div align="right"><sub>BUILD 09 / <span>DEPLOYED APP</span></sub></div>
 <a href="https://quantum-core-weld.vercel.app"><img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/QUANTUM-CORE/main/public/assets/aistudio/Screenshot__2322__7b207641.png" width="100%" alt="QUANTUM-CORE project preview"/></a>
 <h3><a href="https://github.com/SHUBHAMBANSAL58/QUANTUM-CORE">QUANTUM-CORE</a></h3>
 <p>Beyond Calculation. Into Another Dimension. A futuristic scientific, programmer, graphing, and unit-conversion computational system.</p>
-<p><code>TypeScript</code> &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; Updated 02 Dec 2026 &nbsp;·&nbsp; <sub>DEMO LINK FOUND</sub></p>
-<p><a href="https://github.com/SHUBHAMBANSAL58/QUANTUM-CORE"><img src="https://img.shields.io/badge/VIEW_SOURCE-203149?style=for-the-badge&logo=github&logoColor=white" alt="View source"/></a> &nbsp; <a href="https://quantum-core-weld.vercel.app"><img src="https://img.shields.io/badge/OPEN_DEMO-66F2CF?style=for-the-badge&logo=googlechrome&logoColor=07111C" alt="Open project demo"/></a></p>
+<p><code>TypeScript</code> &nbsp;·&nbsp; ⭐ 1 &nbsp;·&nbsp; Updated 02 Dec 2026</p>
+<p><a href="https://quantum-core-weld.vercel.app"><img src="https://img.shields.io/badge/OPEN_LIVE_APP-C7F464?style=for-the-badge&logo=googlechrome&logoColor=11151B" alt="Open deployed app"/></a> &nbsp; <a href="https://github.com/SHUBHAMBANSAL58/QUANTUM-CORE"><img src="https://img.shields.io/badge/SOURCE_CODE-222B36?style=for-the-badge&logo=github&logoColor=white" alt="Source code"/></a></p>
 </td>
 <td width="50%"></td>
 </tr>
 </table>
 
-<sub>Every public, non-fork repository owned by this account is discovered automatically. Live links are detected from repository homepage settings, enabled GitHub Pages, or deployment links in each repository README. Projects without a detected deployment still appear with their source link; no demo URL is invented.</sub>
+<sub>Public, non-fork repositories are discovered automatically. Deployed app URLs come from repository homepage settings, GitHub Pages or explicit deployment links. Explicit browser previews are labelled separately. No URL is fabricated.</sub>
 
 <!-- AUTO_REPOSITORIES_END -->
 
