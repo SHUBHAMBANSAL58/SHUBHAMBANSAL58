@@ -268,12 +268,12 @@ def build_repository_cards(repositories: list[dict], metadata: dict[str, dict]) 
         )
         source_badge = (
             f'<a href="{html.escape(repo_url, quote=True)}">'
-            '<img src="https://img.shields.io/badge/VIEW_SOURCE-253247?style=for-the-badge&logo=github&logoColor=white" alt="View source"/></a>'
+            '<img src="https://img.shields.io/badge/VIEW_SOURCE-203149?style=for-the-badge&logo=github&logoColor=white" alt="View source"/></a>'
         )
         if demo_url:
             demo_badge = (
                 f'<a href="{html.escape(demo_url, quote=True)}">'
-                '<img src="https://img.shields.io/badge/OPEN_DEMO-D6A84F?style=for-the-badge&logo=googlechrome&logoColor=101827" alt="Open project demo"/></a>'
+                '<img src="https://img.shields.io/badge/OPEN_DEMO-66F2CF?style=for-the-badge&logo=googlechrome&logoColor=07111C" alt="Open project demo"/></a>'
             )
             inner.append(f'<p>{source_badge} &nbsp; {demo_badge}</p>')
         else:
@@ -308,7 +308,7 @@ def build_project_gallery_svg(repositories: list[dict], metadata: dict[str, dict
     rows = max(1, (len(visible) + columns - 1) // columns)
     height = 104 + rows * (card_h + gap_y) + 28
     body = [
-        '<text x="38" y="38" fill="#D6A84F" font-family="Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="3">AUTOMATIC PROJECT DISCOVERY / PUBLIC REPOSITORIES</text>',
+        '<text x="38" y="38" fill="#66F2CF" font-family="Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="3">AUTOMATIC PROJECT DISCOVERY / PUBLIC REPOSITORIES</text>',
         f'<text x="38" y="68" fill="#F4F6F9" font-family="Arial,sans-serif" font-size="20" font-weight="800">{len(repositories)} repositories found · newest updates first</text>',
     ]
     for index, repo in enumerate(visible):
@@ -323,15 +323,15 @@ def build_project_gallery_svg(repositories: list[dict], metadata: dict[str, dict
         info = metadata.get(full_name, {})
         demo = bool(info.get("demo_url"))
         status = "LIVE APP DETECTED" if demo else "SOURCE REPOSITORY"
-        border = "#D6A84F" if demo else "#52647B"
+        border = "#66F2CF" if demo else "#66D9FF"
         stars = int(repo.get("stargazers_count", 0))
         body.append(
-            f'<rect x="{x}" y="{y}" width="{card_w}" height="{card_h}" rx="14" fill="#111C2B" stroke="{border}" stroke-opacity=".8"/>'
-            f'<text x="{x + 16}" y="{y + 25}" fill="#D6A84F" font-family="monospace" font-size="9" letter-spacing="1.4">{index + 1:02d} / REPOSITORY</text>'
+            f'<rect x="{x}" y="{y}" width="{card_w}" height="{card_h}" rx="14" fill="#0D1B30" stroke="{border}" stroke-opacity=".8"/>'
+            f'<text x="{x + 16}" y="{y + 25}" fill="#66F2CF" font-family="monospace" font-size="9" letter-spacing="1.4">{index + 1:02d} / REPOSITORY</text>'
             f'<text x="{x + 16}" y="{y + 53}" fill="#F4F6F9" font-family="Arial,sans-serif" font-size="17" font-weight="800">{html.escape(name[:30])}</text>'
             f'<text x="{x + 16}" y="{y + 75}" fill="#9AABC2" font-family="Arial,sans-serif" font-size="10">{html.escape(description)}</text>'
-            f'<text x="{x + 16}" y="{y + 100}" fill="#58D6FF" font-family="Arial,sans-serif" font-size="9" font-weight="700">{html.escape(lang)}</text>'
-            f'<text x="{x + 176}" y="{y + 100}" fill="#E8D9B8" font-family="Arial,sans-serif" font-size="9">STAR {stars}</text>'
+            f'<text x="{x + 16}" y="{y + 100}" fill="#66D9FF" font-family="Arial,sans-serif" font-size="9" font-weight="700">{html.escape(lang)}</text>'
+            f'<text x="{x + 176}" y="{y + 100}" fill="#B89CFF" font-family="Arial,sans-serif" font-size="9">STAR {stars}</text>'
             f'<text x="{x + 342}" y="{y + 25}" text-anchor="end" fill="{border}" font-family="Arial,sans-serif" font-size="8" font-weight="700">{status}</text>'
         )
     body.append(
@@ -347,7 +347,7 @@ def build_project_radar_svg(repositories: list[dict], metadata: dict[str, dict],
     rows = max(1, (len(visible) + columns - 1) // columns)
     height = 122 + rows * row_h + 28
     body = [
-        '<text x="44" y="42" fill="#D6A84F" font-family="Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="3">REPOSITORY RADAR / GITHUB API</text>',
+        '<text x="44" y="42" fill="#66F2CF" font-family="Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="3">REPOSITORY RADAR / GITHUB API</text>',
         f'<text x="44" y="73" fill="#F4F6F9" font-family="Arial,sans-serif" font-size="20" font-weight="800">Automatic discovery · {len(repositories)} public projects</text>',
     ]
     for index, repo in enumerate(visible):
@@ -360,11 +360,11 @@ def build_project_radar_svg(repositories: list[dict], metadata: dict[str, dict],
         info = metadata.get(str(repo.get("full_name") or ""), {})
         state = "LIVE" if info.get("demo_url") else "SOURCE"
         body.append(
-            f'<rect x="{x}" y="{y}" width="438" height="34" rx="8" fill="#FFFFFF" fill-opacity=".035" stroke="#40516A" stroke-opacity=".8"/>'
+            f'<rect x="{x}" y="{y}" width="438" height="34" rx="8" fill="#FFFFFF" fill-opacity=".035" stroke="#354C6D" stroke-opacity=".8"/>'
             f'<text x="{x + 12}" y="{y + 22}" fill="#F4F6F9" font-family="Arial,sans-serif" font-size="11" font-weight="700">{html.escape(name)}</text>'
-            f'<text x="{x + 238}" y="{y + 22}" fill="#58D6FF" font-family="Arial,sans-serif" font-size="9">{html.escape(language)}</text>'
-            f'<text x="{x + 345}" y="{y + 22}" fill="#E8D9B8" font-family="Arial,sans-serif" font-size="9">★ {stars}</text>'
-            f'<text x="{x + 425}" y="{y + 22}" text-anchor="end" fill="#D6A84F" font-family="Arial,sans-serif" font-size="8" font-weight="700">{state}</text>'
+            f'<text x="{x + 238}" y="{y + 22}" fill="#66D9FF" font-family="Arial,sans-serif" font-size="9">{html.escape(language)}</text>'
+            f'<text x="{x + 345}" y="{y + 22}" fill="#B89CFF" font-family="Arial,sans-serif" font-size="9">★ {stars}</text>'
+            f'<text x="{x + 425}" y="{y + 22}" text-anchor="end" fill="#66F2CF" font-family="Arial,sans-serif" font-size="8" font-weight="700">{state}</text>'
         )
     body.append(
         f'<text x="1380" y="{height - 13}" text-anchor="end" fill="#8294AC" font-family="Arial,sans-serif" font-size="8">REFRESHED {html.escape(updated)} · SHOWING {len(visible)} OF {len(repositories)}</text>'
@@ -384,7 +384,7 @@ def svg_doc(title: str, description: str, width: int, height: int, body: str) ->
 <rect width="{width}" height="{height}" rx="22" fill="url(#bg)"/>
 <rect width="{width}" height="{height}" rx="22" fill="url(#grid)"/>
 {body}
-<rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="21" fill="none" stroke="#D6A84F" stroke-opacity=".28"/>
+<rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="21" fill="none" stroke="#66F2CF" stroke-opacity=".28"/>
 </svg>
 '''
 
