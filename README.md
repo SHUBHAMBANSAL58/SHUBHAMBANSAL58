@@ -187,6 +187,6 @@ I am working toward stronger foundations so I can reason about, build, debug, an
   <a href="https://github.com/SHUBHAMBANSAL58"><strong>⌘ GITHUB</strong></a>
   <br/><br/>
   <sub>Thanks for exploring. Stay curious, build with purpose, and keep shipping. ✦</sub>
-  <br/><br/>
-  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-banner.svg" width="100%" alt="Build, learn, ship and repeat" />
+  <br/>
+  <sub>BUILD / LEARN / SHIP / REPEAT</sub>
 </div>
