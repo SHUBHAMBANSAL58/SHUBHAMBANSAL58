@@ -66,7 +66,7 @@ jobs:
                 echo "Repository showcase pushed successfully."
                 exit 0
               fi
-              echo "Push race detected; retrying (\${attempt}/5)."
+              echo "Push race detected; retrying (${attempt}/5)."
               sleep $((attempt * 2))
             done
             echo "Unable to push the repository showcase after five attempts."
