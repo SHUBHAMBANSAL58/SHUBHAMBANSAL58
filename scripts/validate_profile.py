@@ -31,7 +31,13 @@ def main() -> int:
             errors.append("The generated repository showcase header is missing.")
         if f"https://github.com/{USERNAME}/" not in section:
             errors.append("The generated repository showcase has no source links.")
-        if not any(label in section for label in ("OPEN_DEMO-", "OPEN_LIVE_APP-", "NO DEPLOYMENT URL DETECTED")):
+        source_cards = section.count("SOURCE_CODE-")
+        action_cards = section.count("OPEN_LIVE_APP-") + section.count("OPEN_PREVIEW-") + section.count("NO DEPLOYMENT URL DETECTED")
+        if source_cards and source_cards != action_cards:
+            errors.append(f"Project card action mismatch: {source_cards} source cards but {action_cards} demo/source states.")
+        if "raw.githubusercontent.com" in section and "OPEN_LIVE_APP-" in section:
+            errors.append("A raw source-code URL is incorrectly labelled as a deployed app.")
+        if not any(label in section for label in ("OPEN_LIVE_APP-", "OPEN_PREVIEW-", "NO DEPLOYMENT URL DETECTED")):
             errors.append("The generated showcase has neither demo buttons nor the source-only fallback.")
 
     raw_prefix = f"https://raw.githubusercontent.com/{USERNAME}/{USERNAME}/main/"
@@ -42,6 +48,10 @@ def main() -> int:
     for asset in local_assets:
         if not (ROOT / asset).is_file():
             errors.append(f"README references a missing local asset: {asset}")
+
+    for link in re.findall(r"""href=["']([^"']+)["']""", readme):
+        if link.startswith("http://"):
+            errors.append(f"Non-HTTPS external link found: {link}")
 
     for svg_path in ROOT.rglob("*.svg"):
         try:
