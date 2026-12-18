@@ -9,7 +9,7 @@
     &nbsp;·&nbsp;
     <a href="https://www.linkedin.com/in/shubham-bansal-600099424">LinkedIn ↗</a>
     &nbsp;·&nbsp;
-    <a href="https://github.com/SHUBHAMBANSAL58?tab=repositories">Repositories ↗</a>
+    <a href="https://github.com/SHUBHAMBANSAL58?tab=repositories">All repositories ↗</a>
   </p>
   <p>
     <img src="https://komarev.com/ghpvc/?username=SHUBHAMBANSAL58&label=PROFILE+VIEWS&color=C7F464&style=flat-square" alt="Profile views"/>
@@ -20,10 +20,10 @@
 
 <p align="center">
   <a href="#about">About</a> &nbsp;·&nbsp;
-  <a href="#projects">Projects</a> &nbsp;·&nbsp;
+  <a href="#projects">Project Atlas</a> &nbsp;·&nbsp;
   <a href="#stack">Stack</a> &nbsp;·&nbsp;
   <a href="#engineering">Engineering</a> &nbsp;·&nbsp;
-  <a href="#intelligence">GitHub Intelligence</a> &nbsp;·&nbsp;
+  <a href="#intelligence">Live Intelligence</a> &nbsp;·&nbsp;
   <a href="#connect">Connect</a>
 </p>
 
@@ -31,35 +31,21 @@
 
 ## About <a id="about"></a>
 
-I like turning ideas into useful digital products — thoughtful interfaces, full-stack workflows and practical AI-powered features.
+I enjoy turning ideas into useful digital products — combining thoughtful interfaces, full-stack workflows and practical AI-powered features.
 
-Right now, I am strengthening my engineering fundamentals, learning C++ and DSA, and building a stronger foundation across frontend, backend and applied AI.
+My current focus is strengthening engineering fundamentals, learning C++ and DSA, and growing across frontend, backend and applied AI.
 
 ---
 
-## Projects <a id="projects"></a>
+## Project Atlas <a id="projects"></a>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/project-radar.svg" width="100%" alt="Automatically refreshed project and deployment radar"/>
+  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/project-radar.svg" width="100%" alt="Automatically generated project atlas with public builds, deployment states, languages and stars"/>
 </div>
 
 <!-- AUTO_REPOSITORIES_START -->
 
-<div align="center"><strong>9 PUBLIC PROJECTS · 8 LIVE APPS · 1 PREVIEW</strong><br/><sub>Automatically discovered every hour · No manual project-card edits</sub></div>
-
-<table><thead><tr><th>PROJECT</th><th>STACK</th><th>STATUS</th><th>LINKS</th></tr></thead><tbody>
-<tr><td><strong><a href="https://github.com/SHUBHAMBANSAL58/TaskFlow-Pro">TaskFlow-Pro</a></strong><br/><sub>Responsive Task Management Application using HTML, CSS and JavaScript</sub></td><td><code>JavaScript</code></td><td><sub>PREVIEW</sub></td><td class="project-source"><a href="https://raw.githack.com/SHUBHAMBANSAL58/TaskFlow-Pro/main/index.html">Preview ↗</a> · <a href="https://github.com/SHUBHAMBANSAL58/TaskFlow-Pro">Source ↗</a></td></tr>
-<tr><td><strong><a href="https://github.com/SHUBHAMBANSAL58/Shubham-Bansal--Portfolio">Shubham-Bansal--Portfolio</a></strong><br/><sub>A modern, interactive developer portfolio showcasing my projects, technical skills, experience, certification...</sub></td><td><code>TypeScript</code></td><td><sub>LIVE</sub></td><td class="project-source"><a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/">Live ↗</a> · <a href="https://github.com/SHUBHAMBANSAL58/Shubham-Bansal--Portfolio">Source ↗</a></td></tr>
-<tr><td><strong><a href="https://github.com/SHUBHAMBANSAL58/AETHERGRID">AETHERGRID</a></strong><br/><sub>AI-powered planetary and urban environmental intelligence platform combining live weather, air quality, 3D Ea...</sub></td><td><code>TypeScript</code></td><td><sub>LIVE</sub></td><td class="project-source"><a href="https://aethergrid-rouge.vercel.app">Live ↗</a> · <a href="https://github.com/SHUBHAMBANSAL58/AETHERGRID">Source ↗</a></td></tr>
-<tr><td><strong><a href="https://github.com/SHUBHAMBANSAL58/TRACENEST">TRACENEST</a></strong><br/><sub>AI-powered Product Safety, Recall Intelligence, and Personal Inventory Management Platform.</sub></td><td><code>TypeScript</code></td><td><sub>LIVE</sub></td><td class="project-source"><a href="https://tracenest.ai.studio">Live ↗</a> · <a href="https://github.com/SHUBHAMBANSAL58/TRACENEST">Source ↗</a></td></tr>
-<tr><td><strong><a href="https://github.com/SHUBHAMBANSAL58/NEXORA-V3-AI-Multi-Vendor-Marketplace">NEXORA-V3-AI-Multi-Vendor-Marketplace</a></strong><br/><sub>An Indian multi-vendor e-commerce marketplace featuring the NOVA AI shopping concierge, customer/seller/admin...</sub></td><td><code>TypeScript</code></td><td><sub>LIVE</sub></td><td class="project-source"><a href="https://nexora-v3-ai-multi-vendor-marketpla.vercel.app">Live ↗</a> · <a href="https://github.com/SHUBHAMBANSAL58/NEXORA-V3-AI-Multi-Vendor-Marketplace">Source ↗</a></td></tr>
-<tr><td><strong><a href="https://github.com/SHUBHAMBANSAL58/QuizVerse-Nexus">QuizVerse-Nexus</a></strong><br/><sub>AI-powered quiz, learning, and assessment ecosystem with live multiplayer arena, adaptive analytics, and veri...</sub></td><td><code>TypeScript</code></td><td><sub>LIVE</sub></td><td class="project-source"><a href="https://quiz-verse-nexus.vercel.app">Live ↗</a> · <a href="https://github.com/SHUBHAMBANSAL58/QuizVerse-Nexus">Source ↗</a></td></tr>
-<tr><td><strong><a href="https://github.com/SHUBHAMBANSAL58/SKILLSYNC-AI">SKILLSYNC-AI</a></strong><br/><sub>AI-powered career intelligence &amp; job readiness platform built with React 19, TypeScript, Gemini API, Firebase...</sub></td><td><code>TypeScript</code></td><td><sub>LIVE</sub></td><td class="project-source"><a href="https://skillsync-ai-eight-beta.vercel.app">Live ↗</a> · <a href="https://github.com/SHUBHAMBANSAL58/SKILLSYNC-AI">Source ↗</a></td></tr>
-<tr><td><strong><a href="https://github.com/SHUBHAMBANSAL58/INKWAVE-NEXUS">INKWAVE-NEXUS</a></strong><br/><sub>An AI-powered social publishing platform and 4-agent task orchestration workspace featuring dependency graphs...</sub></td><td><code>TypeScript</code></td><td><sub>LIVE</sub></td><td class="project-source"><a href="https://inkwave-nexus.vercel.app">Live ↗</a> · <a href="https://github.com/SHUBHAMBANSAL58/INKWAVE-NEXUS">Source ↗</a></td></tr>
-<tr><td><strong><a href="https://github.com/SHUBHAMBANSAL58/QUANTUM-CORE">QUANTUM-CORE</a></strong><br/><sub>Beyond Calculation. Into Another Dimension. A futuristic scientific, programmer, graphing, and unit-conversio...</sub></td><td><code>TypeScript</code></td><td><sub>LIVE</sub></td><td class="project-source"><a href="https://quantum-core-weld.vercel.app">Live ↗</a> · <a href="https://github.com/SHUBHAMBANSAL58/QUANTUM-CORE">Source ↗</a></td></tr>
-</tbody></table>
-
-<sub>Only public, non-fork repositories are listed. Live links are discovered from repository settings, GitHub Pages or explicit deployment links; browser previews are labelled separately.</sub>
+<div align="center"><strong>PUBLIC PROJECT INDEX</strong><br/><sub>Automatically discovered every hour · No manual project-card edits</sub></div>
 
 <!-- AUTO_REPOSITORIES_END -->
 
@@ -97,6 +83,12 @@ Right now, I am strengthening my engineering fundamentals, learning C++ and DSA,
   </tr>
 </table>
 
+<div align="center">
+  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/engineering-terminal.svg" width="100%" alt="Engineering terminal with current learning focus"/>
+  <br/>
+  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/build-pipeline.svg" width="100%" alt="Discover, architect, design, build and verify product workflow"/>
+</div>
+
 <details>
   <summary><strong>Current learning roadmap</strong></summary>
   <br/>
@@ -106,10 +98,6 @@ Right now, I am strengthening my engineering fundamentals, learning C++ and DSA,
   - Applied AI: grounded model integration and reliable product workflows.  
   - Creative engineering: motion, Three.js and data visualization.
 </details>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/build-pipeline.svg" width="100%" alt="Discover, architect, design, build and verify workflow"/>
-</div>
 
 ---
 
@@ -123,10 +111,10 @@ Right now, I am strengthening my engineering fundamentals, learning C++ and DSA,
     </tr>
   </table>
   <br/>
-  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/activity-heatmap.svg" width="100%" alt="Recent 90-day public GitHub events snapshot"/>
+  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/activity-heatmap.svg" width="100%" alt="90-day public activity heatmap and recent event timeline"/>
 </div>
 
-### CONTRIBUTION MATRIX
+### Contribution Matrix
 
 <div align="center">
   <picture>
@@ -141,15 +129,13 @@ Right now, I am strengthening my engineering fundamentals, learning C++ and DSA,
   </picture>
 </div>
 
-<details>
-  <summary><strong>More GitHub metrics — contribution streak and achievement trophies</strong></summary>
-  <br/>
-  <div align="center">
-    <img src="https://streak-stats.demolab.com?user=SHUBHAMBANSAL58&theme=transparent&hide_border=true&ring=C7F464&fire=FF835C&currStreakLabel=C7F464&sideLabels=9AA6B5&dates=8793A3&currStreakNum=F4F5F7&sideNums=F4F5F7" width="90%" alt="GitHub contribution streak"/>
-    <br/><br/>
-    <img src="https://github-profile-trophy.vercel.app/?username=SHUBHAMBANSAL58&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" width="100%" alt="GitHub achievement trophies"/>
-  </div>
-</details>
+### Contribution Streak & Achievements
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=SHUBHAMBANSAL58&theme=transparent&hide_border=true&ring=C7F464&fire=FF835C&currStreakLabel=C7F464&sideLabels=9AA6B5&dates=8793A3&currStreakNum=F4F5F7&sideNums=F4F5F7" width="90%" alt="GitHub contribution streak"/>
+  <br/><br/>
+  <img src="https://github-profile-trophy.vercel.app/?username=SHUBHAMBANSAL58&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" width="100%" alt="GitHub achievement trophies"/>
+</div>
 
 ---
 
@@ -171,4 +157,6 @@ Right now, I am strengthening my engineering fundamentals, learning C++ and DSA,
   <a href="https://github.com/SHUBHAMBANSAL58">GitHub ↗</a>
   <br/><br/>
   <sub>Stay curious. Build useful things. Keep improving.</sub>
+  <br/><br/>
+  <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-footer.svg" width="100%" alt="Stay curious. Ship the work."/>
 </div>
