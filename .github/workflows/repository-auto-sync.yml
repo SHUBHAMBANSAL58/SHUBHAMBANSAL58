@@ -38,6 +38,11 @@ jobs:
           PROFILE_GITHUB_USERNAME: SHUBHAMBANSAL58
         run: python scripts/sync_repositories.py
 
+      - name: Validate generated profile and SVG assets
+        run: |
+          python -m compileall -q scripts
+          python scripts/validate_profile.py
+
       - name: Commit automatically refreshed showcase
         run: |
           git config user.name "github-actions[bot]"
