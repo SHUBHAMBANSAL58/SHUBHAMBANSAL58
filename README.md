@@ -3,9 +3,9 @@
     <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-banner.svg" width="100%" alt="Shubham Bansal — Full-Stack Development and Applied AI"/>
   </a>
   <br/>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=C7F464&center=true&vCenter=true&width=850&height=42&lines=Hi+there%2C+I%27m+Shubham+Bansal+%F0%9F%91%8B;Computer+Science+Student;Full-Stack+Development+%7C+Applied+AI;Learn+%7C+Build+%7C+Improve" alt="Typing introduction"/>
-  <p><strong>Computer Science Student · Full-Stack Development · Applied AI</strong></p>
-  <p>Ghaziabad, India · B.Tech in Computer Science · IMS Engineering College</p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=C7F464&center=true&vCenter=true&width=850&height=42&lines=Hi+there%2C+I%27m+Shubham+Bansal+%F0%9F%91%8B;CSE+Student;Full-Stack+Development+%7C+Applied+AI;Learn+%7C+Build+%7C+Improve" alt="Typing introduction"/>
+  <p><strong>CSE Student · Full-Stack Development · Applied AI</strong></p>
+  <p>Ghaziabad, India · B.Tech in Computer Science & Engineering (CSE) · IMS Engineering College</p>
   <p>
     <a href="https://shubham-bansal-full-stack-developer-portfolio.ai.studio/">Portfolio ↗</a>
     &nbsp;·&nbsp;
@@ -25,7 +25,7 @@
 
 ## 🧑‍💻 About Me
 
-- 🎓 Pursuing **B.Tech in Computer Science** at **IMS Engineering College**, Ghaziabad.
+- 🎓 Pursuing **B.Tech in Computer Science & Engineering (CSE)** at **IMS Engineering College**, Ghaziabad.
 - 💻 Interested in **full-stack development**, practical software engineering and applied AI.
 - 🚀 Building product-focused projects that combine useful features, thoughtful interfaces and intelligent workflows.
 - 🌱 Currently strengthening **C++**, **Data Structures & Algorithms**, and core computer science fundamentals.
