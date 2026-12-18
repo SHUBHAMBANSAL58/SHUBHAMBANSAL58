@@ -22,7 +22,7 @@ from urllib.request import Request, urlopen
 
 USERNAME = os.environ.get("PROFILE_GITHUB_USERNAME", "SHUBHAMBANSAL58")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
-PALETTE = ["#66F2CF", "#66D9FF", "#B89CFF", "#D1FF70", "#FFB86B", "#86A8FF", "#F4F7FF", "#6CC6BD"]
+PALETTE = ["#C7F464", "#73E3FF", "#A78BFA", "#FF835C", "#E9C46A", "#9EABBE", "#F4F5F7", "#8DBB9A"]
 
 
 def github_get(url: str):
@@ -62,9 +62,9 @@ def svg_shell(title: str, description: str, width: int, height: int, body: str) 
 <title id="title">{escape(title)}</title>
 <desc id="desc">{escape(description)}</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080D16"/><stop offset=".52" stop-color="#111827"/><stop offset="1" stop-color="#172235"/></linearGradient>
- <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#D1FF70"/><stop offset=".5" stop-color="#8FE7BD"/><stop offset="1" stop-color="#D1FF70"/></linearGradient>
- <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#A8B7C9" stroke-opacity=".055"/></pattern>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090C12"/><stop offset=".52" stop-color="#111722"/><stop offset="1" stop-color="#171D28"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#FF835C"/><stop offset=".5" stop-color="#73E3FF"/><stop offset="1" stop-color="#FF835C"/></linearGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#A5B0C0" stroke-opacity=".055"/></pattern>
 </defs>
 <rect width="{width}" height="{height}" rx="24" fill="url(#bg)"/>
 <rect width="{width}" height="{height}" rx="24" fill="url(#grid)"/>
@@ -76,10 +76,10 @@ def svg_shell(title: str, description: str, width: int, height: int, body: str) 
 
 def build_stats_svg(projects: int, stars: int, forks: int, followers: int, updated: str) -> str:
     metrics = [
-        ("PUBLIC REPOSITORIES", compact(projects), "#66F2CF"),
-        ("TOTAL STARS", compact(stars), "#66D9FF"),
-        ("FORKS", compact(forks), "#B89CFF"),
-        ("FOLLOWERS", compact(followers), "#D1FF70"),
+        ("PUBLIC REPOSITORIES", compact(projects), "#C7F464"),
+        ("TOTAL STARS", compact(stars), "#73E3FF"),
+        ("FORKS", compact(forks), "#A78BFA"),
+        ("FOLLOWERS", compact(followers), "#FF835C"),
     ]
     cards = []
     positions = [180, 540, 900, 1260]
@@ -87,14 +87,14 @@ def build_stats_svg(projects: int, stars: int, forks: int, followers: int, updat
         cards.append(
             f'<g transform="translate({x} 128)">'
             f'<rect x="-145" y="-55" width="290" height="108" rx="16" fill="#FFFFFF" fill-opacity=".035" stroke="{color}" stroke-opacity=".52"/>'
-            f'<text x="0" y="-8" text-anchor="middle" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="39" font-weight="850">{escape(value)}</text>'
-            f'<text x="0" y="23" text-anchor="middle" fill="#AFC3E7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="800" letter-spacing="1.1">{escape(label)}</text>'
+            f'<text x="0" y="-8" text-anchor="middle" fill="#F4F5F7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="39" font-weight="850">{escape(value)}</text>'
+            f'<text x="0" y="23" text-anchor="middle" fill="#A5B0C0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="800" letter-spacing="1.1">{escape(label)}</text>'
             f'</g>'
         )
     body = (
-        '<text x="48" y="40" fill="#B89CFF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="3">LIVE PROFILE TELEMETRY / GITHUB API</text>'
+        '<text x="48" y="40" fill="#A78BFA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="3">LIVE PROFILE TELEMETRY / GITHUB API</text>'
         + "".join(cards)
-        + f'<text x="1390" y="204" text-anchor="end" fill="#7F91B7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9">UPDATED {escape(updated)} • AUTO-REFRESH DAILY</text>'
+        + f'<text x="1390" y="204" text-anchor="end" fill="#7F8B9B" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9">UPDATED {escape(updated)} • AUTO-REFRESH DAILY</text>'
     )
     return svg_shell(
         f"Live GitHub statistics for {USERNAME}",
@@ -106,13 +106,13 @@ def build_stats_svg(projects: int, stars: int, forks: int, followers: int, updat
 def build_languages_svg(language_bytes: Counter[str], repo_count: int, updated: str) -> str:
     total = sum(language_bytes.values())
     body = [
-        '<text x="54" y="48" fill="#B89CFF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="3">LANGUAGE LANDSCAPE / PUBLIC REPOSITORIES</text>',
-        '<text x="54" y="78" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="800">What the repositories are built with</text>',
+        '<text x="54" y="48" fill="#A78BFA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="3">LANGUAGE LANDSCAPE / PUBLIC REPOSITORIES</text>',
+        '<text x="54" y="78" fill="#F4F5F7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="800">What the repositories are built with</text>',
         f'<text x="1380" y="78" text-anchor="end" fill="#93A9CA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">{repo_count} PUBLIC REPOSITORIES SCANNED</text>',
     ]
     top = language_bytes.most_common(8)
     if not top or total == 0:
-        body.append('<text x="70" y="180" fill="#AFC3E7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">Language data is not available from the GitHub API yet.</text>')
+        body.append('<text x="70" y="180" fill="#A5B0C0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">Language data is not available from the GitHub API yet.</text>')
     else:
         max_bytes = max(value for _, value in top)
         for index, (language, value) in enumerate(top):
@@ -127,14 +127,14 @@ def build_languages_svg(language_bytes: Counter[str], repo_count: int, updated: 
                 f'<text x="1040" y="{y + 5}" fill="#C7D2FE" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700">{pct:.1f}%</text>'
             )
         body.append(
-            f'<rect x="1150" y="130" width="220" height="220" rx="18" fill="#FFFFFF" fill-opacity=".035" stroke="#A8B7C9" stroke-opacity=".25"/>'
+            f'<rect x="1150" y="130" width="220" height="220" rx="18" fill="#FFFFFF" fill-opacity=".035" stroke="#A5B0C0" stroke-opacity=".25"/>'
             f'<text x="1175" y="177" fill="#8FA8D0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="800" letter-spacing="1.5">TOTAL CODE BYTES</text>'
-            f'<text x="1175" y="222" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="34" font-weight="850">{compact(total)}</text>'
+            f'<text x="1175" y="222" fill="#F4F5F7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="34" font-weight="850">{compact(total)}</text>'
             f'<text x="1175" y="256" fill="#8FA8D0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">TOP {len(top)} LANGUAGES</text>'
             f'<text x="1175" y="277" fill="#8FA8D0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">ACROSS PUBLIC REPOS</text>'
         )
     body.append(
-        f'<text x="1380" y="505" text-anchor="end" fill="#7F91B7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9">SOURCE: GITHUB LANGUAGES API • UPDATED {escape(updated)}</text>'
+        f'<text x="1380" y="505" text-anchor="end" fill="#7F8B9B" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9">SOURCE: GITHUB LANGUAGES API • UPDATED {escape(updated)}</text>'
     )
     return svg_shell(
         "Programming language distribution",
@@ -179,36 +179,36 @@ def build_activity_svg(events, updated: str) -> str:
         if day > today:
             fill = "#0A1428"
         elif amount == 0:
-            fill = "#13223A"
+            fill = "#1D2632"
         elif amount == 1:
-            fill = "#164F51"
+            fill = "#3B5940"
         elif amount <= 3:
-            fill = "#16786D"
+            fill = "#729A42"
         elif amount <= 6:
-            fill = "#26B99C"
+            fill = "#C7F464"
         else:
-            fill = "#D1FF70"
+            fill = "#FF835C"
         x = grid_x + week * (cell + gap)
         y = grid_y + weekday * (cell + gap)
         title = f"{day.isoformat()}: {amount} public event(s)"
         cells.append(
-            f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="5" fill="{fill}" stroke="#A8B7C9" stroke-opacity=".12"><title>{escape(title)}</title></rect>'
+            f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="5" fill="{fill}" stroke="#A5B0C0" stroke-opacity=".12"><title>{escape(title)}</title></rect>'
         )
 
     body = [
-        '<text x="54" y="45" fill="#B89CFF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="3">ACTIVITY SIGNAL / PUBLIC EVENTS FEED</text>',
-        '<text x="54" y="76" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="800">Recent public activity</text>',
+        '<text x="54" y="45" fill="#A78BFA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="3">ACTIVITY SIGNAL / PUBLIC EVENTS FEED</text>',
+        '<text x="54" y="76" fill="#F4F5F7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="800">Recent public activity</text>',
         '<text x="54" y="96" fill="#93A9CA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">90-DAY WINDOW • DAILY EVENT SNAPSHOT</text>',
         "".join(cells),
         '<text x="76" y="344" fill="#8FA8D0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9">OLDER</text>',
         '<text x="530" y="344" text-anchor="end" fill="#8FA8D0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9">RECENT</text>',
-        '<rect x="650" y="110" width="700" height="225" rx="18" fill="#FFFFFF" fill-opacity=".025" stroke="#A8B7C9" stroke-opacity=".22"/>',
+        '<rect x="650" y="110" width="700" height="225" rx="18" fill="#FFFFFF" fill-opacity=".025" stroke="#A5B0C0" stroke-opacity=".22"/>',
         '<text x="685" y="150" fill="#8FA8D0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="800" letter-spacing="1.5">VISIBLE PUBLIC EVENTS</text>',
-        f'<text x="685" y="198" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="37" font-weight="850">{events_total if available else "N/A"}</text>',
+        f'<text x="685" y="198" fill="#F4F5F7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="37" font-weight="850">{events_total if available else "N/A"}</text>',
         '<text x="920" y="150" fill="#8FA8D0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="800" letter-spacing="1.5">ACTIVE DAYS</text>',
-        f'<text x="920" y="198" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="37" font-weight="850">{active_days if available else "N/A"}</text>',
+        f'<text x="920" y="198" fill="#F4F5F7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="37" font-weight="850">{active_days if available else "N/A"}</text>',
         '<text x="1150" y="150" fill="#8FA8D0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="800" letter-spacing="1.5">BUSIEST DAY</text>',
-        f'<text x="1150" y="198" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="37" font-weight="850">{busiest if available else "N/A"}</text>',
+        f'<text x="1150" y="198" fill="#F4F5F7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="37" font-weight="850">{busiest if available else "N/A"}</text>',
     ]
     if not available:
         body.append('<text x="685" y="250" fill="#FCA5A5" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12">GitHub public events endpoint unavailable during this refresh.</text>')
@@ -216,12 +216,12 @@ def build_activity_svg(events, updated: str) -> str:
         top_type = event_types.most_common(1)
         most_common = top_type[0][0].replace("Event", "") if top_type else "No events"
         body.append(
-            f'<text x="685" y="250" fill="#AFC3E7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12">Most common visible event: {escape(most_common)}</text>'
+            f'<text x="685" y="250" fill="#A5B0C0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12">Most common visible event: {escape(most_common)}</text>'
         )
     body.extend([
-        '<text x="685" y="285" fill="#7F91B7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">GitHub public events API returns a limited recent feed.</text>',
-        '<text x="685" y="303" fill="#7F91B7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">This is not the complete private contribution calendar.</text>',
-        f'<text x="1380" y="378" text-anchor="end" fill="#7F91B7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9">REFRESHED {escape(updated)}</text>',
+        '<text x="685" y="285" fill="#7F8B9B" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">GitHub public events API returns a limited recent feed.</text>',
+        '<text x="685" y="303" fill="#7F8B9B" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">This is not the complete private contribution calendar.</text>',
+        f'<text x="1380" y="378" text-anchor="end" fill="#7F8B9B" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9">REFRESHED {escape(updated)}</text>',
     ])
     return svg_shell(
         "Recent public GitHub activity",
@@ -281,21 +281,21 @@ def build_project_radar_svg(repositories, updated: str) -> str:
             status = "HOMEPAGE SET" if repo.get("homepage") else "SOURCE + PREVIEW"
         cards.append(
             f'<a href="{escape(href, quote=True)}">'
-            f'<rect x="{x}" y="{y}" width="430" height="132" rx="15" fill="#FFFFFF" fill-opacity=".035" stroke="#66F2CF" stroke-opacity=".38"/>'
-            f'<text x="{x + 20}" y="{y + 27}" fill="#66F2CF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="800" letter-spacing="1.8">{index + 1:02d} / PROJECT</text>'
-            f'<text x="{x + 20}" y="{y + 57}" fill="#F4F6F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" font-weight="800">{escape(name)}</text>'
-            f'<text x="{x + 20}" y="{y + 79}" fill="#9AABC2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5">{escape(description)}</text>'
-            f'<text x="{x + 20}" y="{y + 108}" fill="#66D9FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700">{escape(language.upper())}</text>'
-            f'<text x="{x + 167}" y="{y + 108}" fill="#B89CFF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">★ {stars}</text>'
-            f'<text x="{x + 238}" y="{y + 108}" fill="#9AABC2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">{escape(age)}</text>'
-            f'<text x="{x + 410}" y="{y + 27}" text-anchor="end" fill="#9AABC2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="8.5" font-weight="700">{escape(status)}</text>'
+            f'<rect x="{x}" y="{y}" width="430" height="132" rx="15" fill="#FFFFFF" fill-opacity=".035" stroke="#C7F464" stroke-opacity=".38"/>'
+            f'<text x="{x + 20}" y="{y + 27}" fill="#C7F464" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="800" letter-spacing="1.8">{index + 1:02d} / PROJECT</text>'
+            f'<text x="{x + 20}" y="{y + 57}" fill="#F4F5F7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" font-weight="800">{escape(name)}</text>'
+            f'<text x="{x + 20}" y="{y + 79}" fill="#A5B0C0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5">{escape(description)}</text>'
+            f'<text x="{x + 20}" y="{y + 108}" fill="#73E3FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700">{escape(language.upper())}</text>'
+            f'<text x="{x + 167}" y="{y + 108}" fill="#A78BFA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">★ {stars}</text>'
+            f'<text x="{x + 238}" y="{y + 108}" fill="#A5B0C0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">{escape(age)}</text>'
+            f'<text x="{x + 410}" y="{y + 27}" text-anchor="end" fill="#A5B0C0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="8.5" font-weight="700">{escape(status)}</text>'
             f'</a>'
         )
     body = (
-        '<text x="44" y="45" fill="#66F2CF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="3">PROJECT RADAR / AUTO-REFRESHED FROM GITHUB</text>'
-        '<text x="44" y="76" fill="#F4F6F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="800">Repository pulse — source, language, stars and last push</text>'
+        '<text x="44" y="45" fill="#C7F464" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="3">PROJECT RADAR / AUTO-REFRESHED FROM GITHUB</text>'
+        '<text x="44" y="76" fill="#F4F5F7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="800">Repository pulse — source, language, stars and last push</text>'
         + "".join(cards)
-        + f'<text x="1380" y="590" text-anchor="end" fill="#8294AC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9">UPDATED {escape(updated)} · CLICK ANY CARD TO OPEN ITS REPOSITORY</text>'
+        + f'<text x="1380" y="590" text-anchor="end" fill="#7F8B9B" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9">UPDATED {escape(updated)} · CLICK ANY CARD TO OPEN ITS REPOSITORY</text>'
     )
     return svg_shell(
         "Live project radar",
@@ -325,7 +325,7 @@ def main() -> int:
         if page > 20:
             raise RuntimeError("Repository pagination exceeded the safety limit.")
 
-    public_owned = [repo for repo in repositories if not repo.get("fork", False) and not repo.get("private", False)]
+    public_owned = [repo for repo in repositories if not repo.get("fork", False) and not repo.get("private", False) and str(repo.get("name", "")).lower() != USERNAME.lower()]
     stars = sum(int(repo.get("stargazers_count", 0)) for repo in public_owned)
     forks = sum(int(repo.get("forks_count", 0)) for repo in public_owned)
     followers = int(profile.get("followers", 0))
