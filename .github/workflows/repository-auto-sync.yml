@@ -50,25 +50,39 @@ jobs:
         run: python scripts/validate_profile.py
 
       - name: Commit automatically refreshed showcase
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PROFILE_GITHUB_USERNAME: SHUBHAMBANSAL58
         run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md project-constellation.svg project-radar.svg
-          if git diff --cached --quiet; then
-            echo "Repository showcase is already up to date."
-          else
+
+          # Regenerate against the newest main on every attempt. This avoids
+          # replaying stale generated README/SVG commits and creating conflicts.
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            python scripts/sync_repositories.py
+            python -m compileall -q scripts tests
+            python -m unittest discover -s tests -v
+            python scripts/validate_profile.py
+
+            git add README.md project-constellation.svg project-radar.svg
+            if git diff --cached --quiet; then
+              echo "Repository showcase is already up to date."
+              exit 0
+            fi
+
             git commit -m "chore(profile): auto-sync public repositories and demos"
-            # Rebase and retry to tolerate a concurrent profile update.
-            for attempt in 1 2 3 4 5; do
-              git fetch origin main
-              git rebase origin/main
-              if git push; then
-                echo "Repository showcase pushed successfully."
-                exit 0
-              fi
-              echo "Push race detected; retrying (${attempt}/5)."
-              sleep $((attempt * 2))
-            done
-            echo "Unable to push the repository showcase after five attempts."
-            exit 1
-          fi
+            if git push origin HEAD:main; then
+              echo "Repository showcase pushed successfully."
+              exit 0
+            fi
+
+            echo "Concurrent update detected; rebuilding from latest main (attempt ${attempt}/5)."
+            sleep $((attempt * 2))
+          done
+
+          echo "Unable to publish the repository showcase after five fresh rebuilds."
+          exit 1
