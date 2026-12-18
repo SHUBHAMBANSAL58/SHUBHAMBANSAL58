@@ -115,16 +115,25 @@ def fetch_readme(repo: dict) -> str:
 
 
 def normalise_url(value: str) -> str:
-    value = value.strip().rstrip(".,;:!?)\\]}")
+    """Return a safe HTTP(S) URL; reject javascript:, mailto: and malformed hosts."""
+    value = value.strip().rstrip(".,;:!?)\\\\]}")
     if not value:
         return ""
-    if not re.match(r"^https?://", value, re.IGNORECASE):
+    if re.match(r"^[a-z][a-z0-9+.-]*:", value, re.IGNORECASE):
+        if not re.match(r"^https?://", value, re.IGNORECASE):
+            return ""
+    else:
         value = "https://" + value
     parsed = urlparse(value)
-    if parsed.scheme not in ("http", "https") or not parsed.netloc:
+    if parsed.scheme.lower() not in ("http", "https") or not parsed.netloc:
+        return ""
+    if parsed.username or parsed.password or any(char.isspace() for char in parsed.netloc):
+        return ""
+    try:
+        _ = parsed.port
+    except ValueError:
         return ""
     return value
-
 
 def host_is_deployment(host: str) -> bool:
     host = host.lower().split(":", 1)[0]
