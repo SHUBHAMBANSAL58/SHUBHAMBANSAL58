@@ -9,7 +9,9 @@ on:
     paths:
       - "README.md"
       - "scripts/sync_repositories.py"
+      - "scripts/validate_profile.py"
       - ".github/workflows/repository-auto-sync.yml"
+      - ".github/workflows/profile-quality-gate.yml"
 
 permissions:
   contents: write
