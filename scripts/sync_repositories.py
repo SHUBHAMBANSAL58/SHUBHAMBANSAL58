@@ -139,10 +139,11 @@ def detect_demo_url(repo: dict, readme: str) -> tuple[str, str]:
             return homepage, "Repository homepage"
 
     if repo.get("has_pages"):
-        name = str(repo.get("name", ""))
-        if name.lower() == f"{USERNAME}.github.io".lower():
-            return f"https://{USERNAME}.github.io/", "GitHub Pages"
-        return f"https://{USERNAME}.github.io/{quote(name)}/", "GitHub Pages"
+        pages = github_json_optional(f"https://api.github.com/repos/{repo.get('full_name')}/pages")
+        if isinstance(pages, dict):
+            pages_url = normalise_url(str(pages.get("html_url") or ""))
+            if pages_url:
+                return pages_url, "GitHub Pages"
 
     candidates: list[tuple[int, str, str]] = []
     markdown_link = re.compile(r"\[([^\]]{1,100})\]\((https?://[^)\s]+)\)", re.IGNORECASE)
@@ -206,8 +207,6 @@ def detect_screenshot(repo: dict) -> str:
         # Do not mistake ordinary product imagery for a screenshot.
         if score <= 0:
             continue
-        if score <= 0:
-            continue
         choices.append((score, len(path), path))
     if not choices:
         return ""
@@ -232,7 +231,7 @@ def short_date(value: str) -> str:
 def build_repository_cards(repositories: list[dict], metadata: dict[str, dict]) -> str:
     updated = datetime.now(timezone.utc).strftime("%d %b %Y, %H:%M UTC")
     cards = []
-    for repo in repositories:
+    for index, repo in enumerate(repositories, start=1):
         name = str(repo.get("name") or "Untitled repository")
         full_name = str(repo.get("full_name") or f"{USERNAME}/{name}")
         repo_url = str(repo.get("html_url") or f"https://github.com/{full_name}")
@@ -246,9 +245,11 @@ def build_repository_cards(repositories: list[dict], metadata: dict[str, dict]) 
         demo_url = info.get("demo_url", "")
         screenshot = info.get("screenshot", "")
         archived = bool(repo.get("archived", False))
-        status = "ARCHIVED" if archived else ("LIVE DEMO FOUND" if demo_url else "SOURCE AVAILABLE")
+        status = "ARCHIVED" if archived else ("DEMO LINK FOUND" if demo_url else "SOURCE AVAILABLE")
 
-        inner = []
+        inner = [
+            f'<div align="right"><sub>BUILD {index:02d} / {"ARCHIVED" if archived else ("DEMO LINK" if demo_url else "SOURCE ONLY")}</sub></div>'
+        ]
         if screenshot:
             preview_target = demo_url or repo_url
             inner.append(
@@ -272,7 +273,7 @@ def build_repository_cards(repositories: list[dict], metadata: dict[str, dict]) 
         if demo_url:
             demo_badge = (
                 f'<a href="{html.escape(demo_url, quote=True)}">'
-                '<img src="https://img.shields.io/badge/OPEN_LIVE_APP-D6A84F?style=for-the-badge&logo=googlechrome&logoColor=101827" alt="Open live app"/></a>'
+                '<img src="https://img.shields.io/badge/OPEN_DEMO-D6A84F?style=for-the-badge&logo=googlechrome&logoColor=101827" alt="Open project demo"/></a>'
             )
             inner.append(f'<p>{source_badge} &nbsp; {demo_badge}</p>')
         else:
@@ -290,7 +291,7 @@ def build_repository_cards(repositories: list[dict], metadata: dict[str, dict]) 
     )
 
     return (
-        f'<div align="center"><b>{len(repositories)} PUBLIC REPOSITORIES DISCOVERED</b>'
+        f'<div align="center"><b>{len(repositories)} PUBLIC PROJECTS · {sum(1 for item in metadata.values() if item.get("demo_url"))} DEMO LINKS DETECTED</b>'
         f'<br/><sub>Last synchronized: {updated} · Automatic hourly sync</sub></div>\n\n'
         + table
         + "\n\n<sub>Every public, non-fork repository owned by this account is discovered automatically. "
