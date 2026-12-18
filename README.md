@@ -77,7 +77,7 @@ I am interested in the complete product journey: understanding a problem, design
 I have included a live destination wherever a project has a configured public deployment. A source link is provided for every repository. I have not invented a deployment URL for TaskFlow Pro because its repository currently does not publish a live homepage.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/project-wall.svg" width="100%" alt="Eight featured projects visual gallery"/>
+<img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/project-constellation.svg" width="100%" alt="Eight featured projects visual gallery"/>
 </div>
 
 ### ✦ Flagship & featured builds
