@@ -74,7 +74,7 @@ def main() -> int:
         section = ""
     else:
         section = readme[readme.index(START) + len(START):readme.index(END)]
-        if "PUBLIC PROJECTS" not in section and "PUBLIC REPOSITORIES" not in section:
+        if not any(label in section for label in ("PUBLIC PROJECTS", "PUBLIC REPOSITORIES", "PUBLIC PROJECT INDEX")):
             errors.append("The generated repository showcase header is missing.")
         if f"https://github.com/{USERNAME}/" not in section:
             errors.append("The generated repository showcase has no source links.")
