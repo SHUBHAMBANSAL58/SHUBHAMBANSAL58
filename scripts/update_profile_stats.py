@@ -1,37 +1,52 @@
 #!/usr/bin/env python3
-"""Generate a self-hosted SVG with live public GitHub account/repository metrics.
+"""Generate self-hosted GitHub profile analytics from public GitHub API data.
 
-No third-party stats service is used. The scheduled GitHub Actions workflow
-provides GITHUB_TOKEN and refreshes profile-stats.svg daily.
+Outputs:
+  profile-stats.svg       Public repository, star, fork and follower metrics.
+  language-landscape.svg Aggregated language bytes across owned public repos.
+  activity-heatmap.svg   A 90-day snapshot of GitHub's public events feed.
+
+The activity panel is explicitly a public-events snapshot, not a claim about
+the account's full GitHub contribution history.
 """
 from __future__ import annotations
 
 import json
 import os
 import sys
-from datetime import datetime, timezone
+from collections import Counter
+from datetime import date, datetime, timedelta, timezone
 from html import escape
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
 USERNAME = os.environ.get("PROFILE_GITHUB_USERNAME", "SHUBHAMBANSAL58")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
+PALETTE = ["#22D3EE", "#60A5FA", "#818CF8", "#C084FC", "#F472B6", "#34D399", "#FBBF24", "#FB7185"]
 
 
 def github_get(url: str):
     headers = {
         "Accept": "application/vnd.github+json",
-        "User-Agent": "shubham-bansal-profile-metrics",
+        "User-Agent": "shubham-bansal-profile-analytics",
         "X-GitHub-Api-Version": "2022-11-28",
     }
     if TOKEN:
         headers["Authorization"] = f"Bearer {TOKEN}"
     request = Request(url, headers=headers)
     try:
-        with urlopen(request, timeout=20) as response:
+        with urlopen(request, timeout=25) as response:
             return json.loads(response.read().decode("utf-8"))
     except (HTTPError, URLError, TimeoutError) as exc:
         raise RuntimeError(f"GitHub API request failed for {url}: {exc}") from exc
+
+
+def github_get_optional(url: str):
+    try:
+        return github_get(url)
+    except RuntimeError as exc:
+        print(f"WARNING: Optional endpoint unavailable: {exc}", file=sys.stderr)
+        return None
 
 
 def compact(value: int) -> str:
@@ -42,10 +57,27 @@ def compact(value: int) -> str:
     return str(value)
 
 
-def build_svg(projects: int, stars: int, forks: int, followers: int, updated: str) -> str:
+def svg_shell(title: str, description: str, width: int, height: int, body: str) -> str:
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc">
+<title id="title">{escape(title)}</title>
+<desc id="desc">{escape(description)}</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050A17"/><stop offset=".52" stop-color="#0B1730"/><stop offset="1" stop-color="#1B1034"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22D3EE"/><stop offset=".5" stop-color="#818CF8"/><stop offset="1" stop-color="#C084FC"/></linearGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#A5B4FC" stroke-opacity=".055"/></pattern>
+</defs>
+<rect width="{width}" height="{height}" rx="24" fill="url(#bg)"/>
+<rect width="{width}" height="{height}" rx="24" fill="url(#grid)"/>
+{body}
+<rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="23" fill="none" stroke="url(#accent)" stroke-opacity=".22"/>
+</svg>
+'''
+
+
+def build_stats_svg(projects: int, stars: int, forks: int, followers: int, updated: str) -> str:
     metrics = [
-        ("PUBLIC PROJECTS", compact(projects), "#22D3EE"),
-        ("COMMUNITY STARS", compact(stars), "#60A5FA"),
+        ("PUBLIC REPOSITORIES", compact(projects), "#22D3EE"),
+        ("TOTAL STARS", compact(stars), "#60A5FA"),
         ("FORKS", compact(forks), "#818CF8"),
         ("FOLLOWERS", compact(followers), "#C084FC"),
     ]
@@ -53,26 +85,149 @@ def build_svg(projects: int, stars: int, forks: int, followers: int, updated: st
     positions = [180, 540, 900, 1260]
     for (label, value, color), x in zip(metrics, positions):
         cards.append(
-            f'<g transform="translate({x} 126)">'
-            f'<rect x="-145" y="-55" width="290" height="108" rx="16" fill="#FFFFFF" fill-opacity=".035" stroke="{color}" stroke-opacity=".48"/>'
+            f'<g transform="translate({x} 128)">'
+            f'<rect x="-145" y="-55" width="290" height="108" rx="16" fill="#FFFFFF" fill-opacity=".035" stroke="{color}" stroke-opacity=".52"/>'
             f'<text x="0" y="-8" text-anchor="middle" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="39" font-weight="850">{escape(value)}</text>'
-            f'<text x="0" y="23" text-anchor="middle" fill="#AFC3E7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="1.4">{escape(label)}</text>'
+            f'<text x="0" y="23" text-anchor="middle" fill="#AFC3E7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10.5" font-weight="800" letter-spacing="1.1">{escape(label)}</text>'
             f'</g>'
         )
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="220" viewBox="0 0 1440 220" role="img" aria-labelledby="title desc">
-<title id="title">Live GitHub profile statistics for {escape(USERNAME)}</title>
-<desc id="desc">GitHub API data: {projects} public projects, {stars} stars, {forks} forks and {followers} followers. Last updated {escape(updated)}.</desc>
-<defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07101E"/><stop offset="1" stop-color="#17112F"/></linearGradient>
- <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22D3EE"/><stop offset=".5" stop-color="#818CF8"/><stop offset="1" stop-color="#C084FC"/></linearGradient>
-</defs>
-<rect width="1440" height="220" rx="22" fill="url(#bg)"/>
-<text x="48" y="39" fill="#67E8F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="3">LIVE PROFILE TELEMETRY / GITHUB API</text>
-{''.join(cards)}
-<text x="1390" y="202" text-anchor="end" fill="#7F91B7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9">UPDATED {escape(updated)} • AUTO-REFRESH DAILY</text>
-<rect x="1" y="1" width="1438" height="218" rx="21" fill="none" stroke="url(#accent)" stroke-opacity=".22"/>
-</svg>
-'''
+    body = (
+        '<text x="48" y="40" fill="#67E8F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="3">LIVE PROFILE TELEMETRY / GITHUB API</text>'
+        + "".join(cards)
+        + f'<text x="1390" y="204" text-anchor="end" fill="#7F91B7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9">UPDATED {escape(updated)} • AUTO-REFRESH DAILY</text>'
+    )
+    return svg_shell(
+        f"Live GitHub statistics for {USERNAME}",
+        f"{projects} public repositories, {stars} stars, {forks} forks and {followers} followers. Updated {updated}.",
+        1440, 220, body
+    )
+
+
+def build_languages_svg(language_bytes: Counter[str], repo_count: int, updated: str) -> str:
+    total = sum(language_bytes.values())
+    body = [
+        '<text x="54" y="48" fill="#67E8F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="3">LANGUAGE LANDSCAPE / PUBLIC REPOSITORIES</text>',
+        '<text x="54" y="78" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="800">What the repositories are built with</text>',
+        f'<text x="1380" y="78" text-anchor="end" fill="#93A9CA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">{repo_count} PUBLIC REPOSITORIES SCANNED</text>',
+    ]
+    top = language_bytes.most_common(8)
+    if not top or total == 0:
+        body.append('<text x="70" y="180" fill="#AFC3E7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">Language data is not available from the GitHub API yet.</text>')
+    else:
+        max_bytes = max(value for _, value in top)
+        for index, (language, value) in enumerate(top):
+            y = 132 + index * 43
+            pct = value / total * 100
+            bar_width = 750 * value / max_bytes
+            color = PALETTE[index % len(PALETTE)]
+            body.append(
+                f'<text x="70" y="{y + 5}" fill="#E6EEFF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700">{escape(language)}</text>'
+                f'<rect x="265" y="{y - 10}" width="750" height="16" rx="8" fill="#FFFFFF" fill-opacity=".07"/>'
+                f'<rect x="265" y="{y - 10}" width="{bar_width:.1f}" height="16" rx="8" fill="{color}"/>'
+                f'<text x="1040" y="{y + 5}" fill="#C7D2FE" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700">{pct:.1f}%</text>'
+            )
+        body.append(
+            f'<rect x="1150" y="130" width="220" height="220" rx="18" fill="#FFFFFF" fill-opacity=".035" stroke="#A5B4FC" stroke-opacity=".25"/>'
+            f'<text x="1175" y="177" fill="#8FA8D0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="800" letter-spacing="1.5">TOTAL CODE BYTES</text>'
+            f'<text x="1175" y="222" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="34" font-weight="850">{compact(total)}</text>'
+            f'<text x="1175" y="256" fill="#8FA8D0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">TOP {len(top)} LANGUAGES</text>'
+            f'<text x="1175" y="277" fill="#8FA8D0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">ACROSS PUBLIC REPOS</text>'
+        )
+    body.append(
+        f'<text x="1380" y="505" text-anchor="end" fill="#7F91B7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9">SOURCE: GITHUB LANGUAGES API • UPDATED {escape(updated)}</text>'
+    )
+    return svg_shell(
+        "Programming language distribution",
+        f"Programming language byte totals aggregated across {repo_count} owned public repositories. Updated {updated}.",
+        1440, 530, "".join(body)
+    )
+
+
+def build_activity_svg(events, updated: str) -> str:
+    today = datetime.now(timezone.utc).date()
+    start = today - timedelta(days=89)
+    counts: Counter[date] = Counter()
+    event_types: Counter[str] = Counter()
+    available = events is not None
+
+    if available:
+        for event in events:
+            stamp = event.get("created_at")
+            if not stamp:
+                continue
+            try:
+                event_date = datetime.fromisoformat(stamp.replace("Z", "+00:00")).date()
+            except ValueError:
+                continue
+            if start <= event_date <= today:
+                counts[event_date] += 1
+                event_types[event.get("type", "Other")] += 1
+
+    events_total = sum(counts.values())
+    active_days = sum(1 for amount in counts.values() if amount > 0)
+    busiest = max(counts.values(), default=0)
+    cell = 23
+    gap = 7
+    grid_x = 76
+    grid_y = 105
+    cells = []
+    for index in range(91):
+        day = start + timedelta(days=index)
+        week = index // 7
+        weekday = index % 7
+        amount = counts.get(day, 0)
+        if day > today:
+            fill = "#0A1428"
+        elif amount == 0:
+            fill = "#18243A"
+        elif amount == 1:
+            fill = "#164E63"
+        elif amount <= 3:
+            fill = "#0E7490"
+        elif amount <= 6:
+            fill = "#0891B2"
+        else:
+            fill = "#67E8F9"
+        x = grid_x + week * (cell + gap)
+        y = grid_y + weekday * (cell + gap)
+        title = f"{day.isoformat()}: {amount} public event(s)"
+        cells.append(
+            f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="5" fill="{fill}" stroke="#A5B4FC" stroke-opacity=".12"><title>{escape(title)}</title></rect>'
+        )
+
+    body = [
+        '<text x="54" y="45" fill="#67E8F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="3">ACTIVITY SIGNAL / PUBLIC EVENTS FEED</text>',
+        '<text x="54" y="76" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="800">Recent public activity</text>',
+        '<text x="54" y="96" fill="#93A9CA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">90-DAY WINDOW • DAILY EVENT SNAPSHOT</text>',
+        "".join(cells),
+        '<text x="76" y="344" fill="#8FA8D0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9">OLDER</text>',
+        '<text x="530" y="344" text-anchor="end" fill="#8FA8D0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9">RECENT</text>',
+        '<rect x="650" y="110" width="700" height="225" rx="18" fill="#FFFFFF" fill-opacity=".025" stroke="#A5B4FC" stroke-opacity=".22"/>',
+        '<text x="685" y="150" fill="#8FA8D0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="800" letter-spacing="1.5">VISIBLE PUBLIC EVENTS</text>',
+        f'<text x="685" y="198" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="37" font-weight="850">{events_total if available else "N/A"}</text>',
+        '<text x="920" y="150" fill="#8FA8D0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="800" letter-spacing="1.5">ACTIVE DAYS</text>',
+        f'<text x="920" y="198" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="37" font-weight="850">{active_days if available else "N/A"}</text>',
+        '<text x="1150" y="150" fill="#8FA8D0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="800" letter-spacing="1.5">BUSIEST DAY</text>',
+        f'<text x="1150" y="198" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="37" font-weight="850">{busiest if available else "N/A"}</text>',
+    ]
+    if not available:
+        body.append('<text x="685" y="250" fill="#FCA5A5" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12">GitHub public events endpoint unavailable during this refresh.</text>')
+    else:
+        top_type = event_types.most_common(1)
+        most_common = top_type[0][0].replace("Event", "") if top_type else "No events"
+        body.append(
+            f'<text x="685" y="250" fill="#AFC3E7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12">Most common visible event: {escape(most_common)}</text>'
+        )
+    body.extend([
+        '<text x="685" y="285" fill="#7F91B7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">GitHub public events API returns a limited recent feed.</text>',
+        '<text x="685" y="303" fill="#7F91B7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">This is not the complete private contribution calendar.</text>',
+        f'<text x="1380" y="378" text-anchor="end" fill="#7F91B7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9">REFRESHED {escape(updated)}</text>',
+    ])
+    return svg_shell(
+        "Recent public GitHub activity",
+        f"{events_total} visible public events across {active_days} active days in the recent 90-day window." if available else "GitHub public events feed could not be retrieved.",
+        1440, 400, "".join(body)
+    )
 
 
 def main() -> int:
@@ -80,8 +235,8 @@ def main() -> int:
     if profile.get("login", "").lower() != USERNAME.lower():
         raise RuntimeError("GitHub API returned a different account than requested.")
 
-    page = 1
     repositories = []
+    page = 1
     while True:
         batch = github_get(
             f"https://api.github.com/users/{USERNAME}/repos"
@@ -102,12 +257,33 @@ def main() -> int:
     followers = int(profile.get("followers", 0))
     updated = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
 
-    output = build_svg(len(public_owned), stars, forks, followers, updated)
-    with open("profile-stats.svg", "w", encoding="utf-8", newline="\n") as file:
-        file.write(output)
+    language_bytes: Counter[str] = Counter()
+    language_requests = 0
+    for repo in public_owned:
+        full_name = repo.get("full_name")
+        if not full_name:
+            continue
+        language_data = github_get_optional(f"https://api.github.com/repos/{full_name}/languages")
+        if isinstance(language_data, dict):
+            language_bytes.update({str(key): int(value) for key, value in language_data.items()})
+            language_requests += 1
+
+    events = github_get_optional(f"https://api.github.com/users/{USERNAME}/events/public?per_page=100")
+
+    outputs = {
+        "profile-stats.svg": build_stats_svg(len(public_owned), stars, forks, followers, updated),
+        "language-landscape.svg": build_languages_svg(language_bytes, language_requests, updated),
+        "activity-heatmap.svg": build_activity_svg(events if isinstance(events, list) else None, updated),
+    }
+    for filename, output in outputs.items():
+        with open(filename, "w", encoding="utf-8", newline="\n") as file:
+            file.write(output)
+
     print(
-        f"Updated profile stats: projects={len(public_owned)}, "
-        f"stars={stars}, forks={forks}, followers={followers}, updated={updated}"
+        f"Updated profile visuals: public_repositories={len(public_owned)}, "
+        f"stars={stars}, forks={forks}, followers={followers}, "
+        f"language_repositories={language_requests}, "
+        f"public_events={len(events) if isinstance(events, list) else 'unavailable'}, updated={updated}"
     )
     return 0
 
