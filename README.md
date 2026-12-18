@@ -183,7 +183,7 @@ Ghaziabad, India · B.Tech CSE
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-3d-contrib/profile-night-rainbow.svg"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-3d-contrib/profile-night-green.svg"/>
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-3d-contrib/profile-green-animate.svg"/>
     <img src="https://raw.githubusercontent.com/SHUBHAMBANSAL58/SHUBHAMBANSAL58/main/profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D contribution calendar"/>
   </picture>
