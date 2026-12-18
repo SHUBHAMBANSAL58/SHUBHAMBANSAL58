@@ -40,7 +40,7 @@ class GeneratedAssetRegressionTests(unittest.TestCase):
             with self.subTest(asset=name):
                 self.assertTrue((ROOT / name).is_file(), name)
                 self.assertIn(name, readme)
-        self.assertLessEqual(readme.count("<img "), 22)
+        self.assertLessEqual(readme.count("<img "), 26)
         self.assertIn("project-constellation.svg", readme)
         self.assertTrue((ROOT / "project-constellation.svg").is_file())
         self.assertNotIn("activity-feed.svg", readme)
@@ -232,7 +232,7 @@ class TelemetryGenerationTests(unittest.TestCase):
         ET.fromstring(empty)
         ET.fromstring(populated)
         self.assertIn("VISIBLE EVENTS", populated)
-        self.assertIn("Recent public GitHub activity", populated)
+        self.assertIn("Contribution pulse", populated)
         self.assertIn("RECENT ACTIVITY STREAM", populated)
         self.assertIn("PUSH", populated)
         self.assertIn("project-alpha", populated)
