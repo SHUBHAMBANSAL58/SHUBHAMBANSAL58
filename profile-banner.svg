@@ -1,35 +1,101 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
-<title id="title">Shubham Bansal — Engineering, AI and Creative Technology</title>
-<desc id="desc">Dark futuristic profile banner with layered orbital geometry, a luminous SB monogram, technical grid and developer introduction.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560" role="img" aria-labelledby="title desc">
+<title id="title">Shubham Bansal — Developer Command Deck</title>
+<desc id="desc">A cinematic midnight-blue developer profile banner with a luminous 3D-inspired orbital core, animated signal paths, and a personal engineering identity.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050816"/><stop offset=".48" stop-color="#0A1530"/><stop offset="1" stop-color="#160D32"/></linearGradient>
- <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22D3EE"/><stop offset=".48" stop-color="#60A5FA"/><stop offset="1" stop-color="#C084FC"/></linearGradient>
- <linearGradient id="orb" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#67E8F9" stop-opacity=".9"/><stop offset=".52" stop-color="#818CF8" stop-opacity=".64"/><stop offset="1" stop-color="#E879F9" stop-opacity=".86"/></linearGradient>
- <radialGradient id="blueGlow"><stop stop-color="#2563EB" stop-opacity=".44"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/></radialGradient>
- <radialGradient id="violetGlow"><stop stop-color="#9333EA" stop-opacity=".3"/><stop offset="1" stop-color="#9333EA" stop-opacity="0"/></radialGradient>
- <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#A5B4FC" stroke-opacity=".075"/><circle cx="0" cy="0" r="1.2" fill="#A5B4FC" fill-opacity=".17"/></pattern>
- <filter id="blur40" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
- <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <clipPath id="clip"><rect width="1600" height="520" rx="30"/></clipPath>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#030611"/><stop offset=".48" stop-color="#08152B"/><stop offset="1" stop-color="#170D31"/></linearGradient>
+  <linearGradient id="cyanViolet" x1="0" y1="0" x2="1" y2=".2"><stop stop-color="#22D3EE"/><stop offset=".5" stop-color="#818CF8"/><stop offset="1" stop-color="#E879F9"/></linearGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFFFF" stop-opacity=".12"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".018"/></linearGradient>
+  <radialGradient id="core"><stop stop-color="#C4B5FD" stop-opacity=".96"/><stop offset=".18" stop-color="#818CF8" stop-opacity=".85"/><stop offset=".48" stop-color="#2563EB" stop-opacity=".34"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/></radialGradient>
+  <radialGradient id="ambient"><stop stop-color="#2563EB" stop-opacity=".34"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/></radialGradient>
+  <radialGradient id="pinkGlow"><stop stop-color="#C026D3" stop-opacity=".22"/><stop offset="1" stop-color="#C026D3" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#9FB5FF" stroke-opacity=".075" stroke-width="1"/><circle cx="0" cy="0" r="1" fill="#9FB5FF" fill-opacity=".16"/></pattern>
+  <filter id="blur32" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="32"/></filter>
+  <filter id="blur10" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="10"/></filter>
+  <filter id="neon" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="clip"><rect width="1600" height="560" rx="28"/></clipPath>
 </defs>
 <g clip-path="url(#clip)">
- <rect width="1600" height="520" fill="url(#bg)"/><rect width="1600" height="520" fill="url(#grid)"/>
- <ellipse cx="1240" cy="250" rx="460" ry="340" fill="url(#blueGlow)" filter="url(#blur40)"/><ellipse cx="1430" cy="420" rx="310" ry="250" fill="url(#violetGlow)" filter="url(#blur40)"/>
- <path d="M0 430 C300 350 440 540 760 440 S1270 340 1600 415" fill="none" stroke="url(#edge)" stroke-opacity=".19" stroke-width="1.5"/>
- <g fill="none" stroke="url(#edge)" transform="translate(1235 240)">
-  <ellipse rx="260" ry="96" transform="rotate(-28)" stroke-width="1.5" stroke-opacity=".52"/><ellipse rx="220" ry="80" transform="rotate(33)" stroke-width="1.3" stroke-opacity=".4"/><ellipse rx="175" ry="58" transform="rotate(76)" stroke-width="1.2" stroke-opacity=".35"/><circle r="148" stroke-opacity=".2"/><circle r="112" stroke-opacity=".3"/><circle r="76" stroke-opacity=".42"/>
- </g>
- <g class="orbit" fill="none" stroke="url(#edge)" transform="translate(1235 240)"><ellipse rx="260" ry="96" transform="rotate(-28)" stroke-width="2" stroke-dasharray="4 18" stroke-opacity=".85"/></g>
- <g filter="url(#glow)"><circle cx="1007" cy="122" r="4" fill="#67E8F9"/><circle cx="1435" cy="130" r="3.5" fill="#C084FC"/><circle cx="1454" cy="348" r="4" fill="#60A5FA"/><circle cx="1085" cy="390" r="3" fill="#A5B4FC"/><circle cx="1325" cy="62" r="2.5" fill="#67E8F9"/></g>
- <g transform="translate(1235 240)"><circle r="88" fill="#0B1632" fill-opacity=".8" stroke="#C4B5FD" stroke-opacity=".48"/><circle r="75" fill="none" stroke="url(#orb)" stroke-width="2.6"/><circle r="63" fill="none" stroke="#67E8F9" stroke-opacity=".2" stroke-dasharray="2 8"/><text x="0" y="17" text-anchor="middle" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="58" font-weight="800" letter-spacing="-3">SB</text></g>
- <g transform="translate(88 78)"><rect width="310" height="40" rx="20" fill="#FFFFFF" fill-opacity=".055" stroke="#93C5FD" stroke-opacity=".3"/><circle cx="22" cy="20" r="5" fill="#34D399"/><text x="41" y="25" fill="#C7D2FE" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2.5">ENGINEERING × CREATIVE TECH</text></g>
- <text x="84" y="220" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="79" font-weight="850" letter-spacing="-3">SHUBHAM BANSAL</text>
- <rect x="90" y="247" width="150" height="5" rx="2.5" fill="url(#edge)"/>
- <text x="90" y="310" fill="#E0F2FE" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="29" font-weight="650">CSE Student  /  Full-Stack &amp; AI Project Builder</text>
- <text x="90" y="356" fill="#AFC7E8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20">Building useful systems with code, intelligence and thoughtful design.</text>
- <g transform="translate(90 405)" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2"><text x="0" y="0" fill="#67E8F9">FULL-STACK</text><circle cx="112" cy="-4" r="2" fill="#818CF8"/><text x="130" y="0" fill="#A5B4FC">AI SYSTEMS</text><circle cx="244" cy="-4" r="2" fill="#818CF8"/><text x="263" y="0" fill="#D8B4FE">CREATIVE TECH</text></g>
- <text x="1510" y="486" text-anchor="end" fill="#93C5FD" fill-opacity=".8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="3">BUILD / LEARN / CREATE</text>
- <rect x="1" y="1" width="1598" height="518" rx="29" fill="none" stroke="#A5B4FC" stroke-opacity=".17"/>
+  <rect width="1600" height="560" fill="url(#bg)"/>
+  <rect width="1600" height="560" fill="url(#grid)"/>
+  <ellipse cx="1190" cy="265" rx="500" ry="370" fill="url(#ambient)" filter="url(#blur32)"/>
+  <ellipse cx="1460" cy="420" rx="350" ry="270" fill="url(#pinkGlow)" filter="url(#blur32)"/>
+  <path d="M0 455 C240 390 405 520 670 462 S1110 375 1600 435" fill="none" stroke="url(#cyanViolet)" stroke-opacity=".14" stroke-width="1.5"/>
+  <path d="M0 478 C270 415 455 535 730 482 S1190 402 1600 462" fill="none" stroke="#67E8F9" stroke-opacity=".09"/>
+  <g opacity=".76" fill="none" stroke="url(#cyanViolet)">
+    <path d="M875 90 H1020 Q1045 90 1045 115 V145" stroke-opacity=".24" stroke-width="1.2"/>
+    <path d="M1045 145 l-7 -12 m7 12 l7 -12" stroke-opacity=".5"/>
+    <path d="M1395 110 H1510 V190" stroke-opacity=".22" stroke-width="1.2"/>
+    <path d="M1510 190 l-7 -12 m7 12 l7 -12" stroke-opacity=".5"/>
+  </g>
+  <g fill="#A5B4FC" opacity=".8">
+    <circle cx="930" cy="72" r="1.8"/><circle cx="980" cy="500" r="1.7"/><circle cx="1510" cy="85" r="2"/><circle cx="1535" cy="315" r="1.5"/>
+    <circle cx="1110" cy="470" r="1.7"/><circle cx="1410" cy="495" r="1.6"/><circle cx="870" cy="310" r="1.5"/><circle cx="1300" cy="70" r="1.4"/>
+  </g>
+
+  <!-- Identity panel -->
+  <g transform="translate(82 70)">
+    <rect width="300" height="38" rx="19" fill="url(#glass)" stroke="#A5B4FC" stroke-opacity=".28"/>
+    <circle cx="21" cy="19" r="4.5" fill="#4ADE80" filter="url(#neon)"/>
+    <text x="39" y="24" fill="#C7D2FE" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2.5">PERSONAL ENGINEERING DECK</text>
+  </g>
+  <text x="76" y="220" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="88" font-weight="850" letter-spacing="-4">SHUBHAM</text>
+  <text x="76" y="310" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="88" font-weight="850" letter-spacing="-4">BANSAL<tspan fill="url(#cyanViolet)">.</tspan></text>
+  <rect x="83" y="344" width="150" height="5" rx="2.5" fill="url(#cyanViolet)"/>
+  <text x="82" y="394" fill="#E0F2FE" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" font-weight="650">CSE Student  /  Full-Stack &amp; AI Builder</text>
+  <text x="82" y="432" fill="#9FB5D5" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">Engineering useful ideas into thoughtful digital experiences.</text>
+  <g transform="translate(82 474)" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="2">
+    <rect x="0" y="-18" width="116" height="30" rx="15" fill="#22D3EE" fill-opacity=".09" stroke="#22D3EE" stroke-opacity=".35"/>
+    <text x="58" y="1" text-anchor="middle" fill="#A5F3FC">FULL-STACK</text>
+    <rect x="128" y="-18" width="103" height="30" rx="15" fill="#818CF8" fill-opacity=".1" stroke="#818CF8" stroke-opacity=".36"/>
+    <text x="179" y="1" text-anchor="middle" fill="#C7D2FE">AI SYSTEMS</text>
+    <rect x="243" y="-18" width="112" height="30" rx="15" fill="#C084FC" fill-opacity=".09" stroke="#C084FC" stroke-opacity=".35"/>
+    <text x="299" y="1" text-anchor="middle" fill="#E9D5FF">3D / CREATIVE</text>
+  </g>
+
+  <!-- Holographic orbital core -->
+  <g transform="translate(1225 258)">
+    <circle r="250" fill="url(#core)" filter="url(#blur32)" opacity=".9"/>
+    <g fill="none" stroke="url(#cyanViolet)">
+      <ellipse rx="260" ry="90" transform="rotate(-27)" stroke-width="1.6" stroke-opacity=".58"/>
+      <ellipse rx="235" ry="78" transform="rotate(35)" stroke-width="1.4" stroke-opacity=".48"/>
+      <ellipse rx="205" ry="70" transform="rotate(78)" stroke-width="1.2" stroke-opacity=".32"/>
+      <circle r="175" stroke-width="1.1" stroke-opacity=".24"/>
+      <circle r="140" stroke-width="1.1" stroke-opacity=".33"/>
+      <circle r="105" stroke-width="1.2" stroke-opacity=".4"/>
+    </g>
+    <g class="orbit orbit-one" fill="none" stroke="#67E8F9" stroke-width="2" stroke-dasharray="3 17" stroke-linecap="round">
+      <ellipse rx="260" ry="90" transform="rotate(-27)" stroke-opacity=".9"/>
+    </g>
+    <g class="orbit orbit-two" fill="none" stroke="#C084FC" stroke-width="2" stroke-dasharray="2 13" stroke-linecap="round">
+      <ellipse rx="235" ry="78" transform="rotate(35)" stroke-opacity=".8"/>
+    </g>
+    <circle r="88" fill="#070F25" fill-opacity=".72" stroke="#C4B5FD" stroke-opacity=".48" stroke-width="1.5"/>
+    <circle r="76" fill="none" stroke="url(#cyanViolet)" stroke-width="2.5"/>
+    <circle r="65" fill="none" stroke="#67E8F9" stroke-opacity=".22" stroke-dasharray="2 7"/>
+    <text x="0" y="17" text-anchor="middle" fill="#FFFFFF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="57" font-weight="850" letter-spacing="-3">SB</text>
+    <circle cx="-185" cy="-140" r="5" fill="#67E8F9" filter="url(#neon)"/>
+    <circle cx="215" cy="-96" r="4" fill="#C084FC" filter="url(#neon)"/>
+    <circle cx="140" cy="175" r="5" fill="#60A5FA" filter="url(#neon)"/>
+    <circle cx="-220" cy="90" r="3.5" fill="#A5B4FC" filter="url(#neon)"/>
+  </g>
+
+  <!-- Floating system panel -->
+  <g transform="translate(1325 360)">
+    <rect width="215" height="105" rx="14" fill="#071224" fill-opacity=".9" stroke="#93C5FD" stroke-opacity=".35"/>
+    <path d="M0 31H215" stroke="#93C5FD" stroke-opacity=".2"/>
+    <circle cx="17" cy="16" r="3" fill="#F87171"/><circle cx="29" cy="16" r="3" fill="#FBBF24"/><circle cx="41" cy="16" r="3" fill="#4ADE80"/>
+    <text x="15" y="53" fill="#67E8F9" font-family="ui-monospace,Consolas,monospace" font-size="10">const mission =</text>
+    <text x="15" y="70" fill="#E9D5FF" font-family="ui-monospace,Consolas,monospace" font-size="10">"build something</text>
+    <text x="15" y="87" fill="#E9D5FF" font-family="ui-monospace,Consolas,monospace" font-size="10">meaningful";</text>
+  </g>
+  <text x="1510" y="520" text-anchor="end" fill="#93C5FD" fill-opacity=".7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="3">BUILD / LEARN / SHIP / REPEAT</text>
+  <rect x="1" y="1" width="1598" height="558" rx="27" fill="none" stroke="#A5B4FC" stroke-opacity=".2"/>
 </g>
-<style>.orbit{transform-origin:1235px 240px;animation:orbitSpin 90s linear infinite}@keyframes orbitSpin{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.orbit{animation:none}}</style>
+<style>
+.orbit-one{transform-origin:1225px 258px;animation:spinA 70s linear infinite}
+.orbit-two{transform-origin:1225px 258px;animation:spinB 95s linear infinite}
+@keyframes spinA{to{transform:rotate(360deg)}}
+@keyframes spinB{to{transform:rotate(-360deg)}}
+@media(prefers-reduced-motion:reduce){.orbit-one,.orbit-two{animation:none}}
+</style>
 </svg>
